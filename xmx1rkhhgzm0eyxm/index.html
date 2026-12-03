@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b6b3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Slate Card">
+</head><body>
+<title>Slate Card</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a tool read on a phone minutes before kickoff
+   IDEA a scoreboard header over a stack of bet slips (combo tickets) and a leg board
+   PICTURE the combo tickets themselves: legs, chance, take-it price, game-flip bars
+   COLOUR white / deep pitch at night, field green leads, first-down yellow marks prices, red marks script risk
+   TYPE Barlow Condensed (scoreboard) + Inter
+   LAYOUT one column up to 720px: game band, combos, legs; same order on phone and laptop */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1611);--ink:light-dark(#111611,#eef3ef);--soft:light-dark(#5b665e,#a3b2a8);--line:light-dark(#e3e8e4,#24352b);--card:light-dark(#ffffff,#122119);--tint:light-dark(#f3f7f4,#16281e);--field:#0b6b3a;--field2:light-dark(#0b6b3a,#1f9a5a);--yel:#f5c400;--yelink:#3a2e00;--red:light-dark(#c8352b,#ff7a6e);--no:light-dark(#4b5563,#b9c3bd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--field);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:16px}
+.top .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brand{font:700 15px/1 'Barlow Condensed',sans-serif;letter-spacing:.02em;opacity:.85}
+.upd{font-size:13px;opacity:.85}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-top:12px;padding-bottom:2px}
+.tab{flex:none;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:999px;padding:7px 14px;font:600 14px Inter,sans-serif;min-height:36px;cursor:pointer}
+.tab[aria-pressed=true]{background:#fff;color:var(--field);border-color:#fff}
+.game{background:var(--field);color:#fff;padding-bottom:20px}
+.match{font:700 clamp(44px,13vw,64px)/.95 'Barlow Condensed',sans-serif;letter-spacing:-.01em;margin:6px 0 4px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;opacity:.95}
+.pill{display:flex;gap:10px;align-items:flex-start;margin-top:14px;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.4}
+.pill.ok{background:rgba(255,255,255,.14)}
+.pill.wait{background:var(--yel);color:var(--yelink)}
+.pill b{white-space:nowrap}
+.note{font-size:13px;margin-top:8px;opacity:.9}
+h2{font:700 26px/1 'Barlow Condensed',sans-serif;margin:26px 0 4px}
+.sub{color:var(--soft);font-size:13px;margin:0 0 12px}
+.ticket{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+.thead{display:flex;justify-content:space-between;align-items:center;padding:12px 14px 8px;gap:10px}
+.tier{font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.03em;padding:3px 9px;border-radius:6px;background:var(--tint);color:var(--field2)}
+.chance{font:700 30px/1 'Barlow Condensed',sans-serif;white-space:nowrap}
+.chance small{font:500 12px Inter,sans-serif;color:var(--soft);margin-left:4px}
+.legs{list-style:none;margin:0;padding:0 14px}
+.legs li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.side{flex:none;width:38px;text-align:center;font:700 13px Inter,sans-serif;border-radius:5px;padding:3px 0}
+.side.YES{background:var(--field2);color:#fff}.side.NO{background:var(--tint);color:var(--no);border:1px solid var(--line)}
+.lname{flex:1;font-weight:600}
+.lcost{color:var(--soft);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.take{margin:10px 14px 0;background:var(--yel);color:var(--yelink);border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.take b{font:700 28px/1 'Barlow Condensed',sans-serif;white-space:nowrap}
+.take span{font-size:13px;line-height:1.3}
+.facts{padding:8px 14px 0;font-size:13px;color:var(--soft)}
+.flip{padding:10px 14px 4px}
+.fliphead{display:flex;justify-content:space-between;font-size:13px;gap:8px;flex-wrap:wrap}
+.verdict{font-weight:600}.verdict.bad{color:var(--red)}.verdict.good{color:var(--field2)}
+.bars{margin-top:6px;display:grid;grid-template-columns:max-content minmax(0,1fr) 3.2em;gap:4px 8px;align-items:center;font-size:12.5px}
+.bar{height:10px;background:var(--tint);border-radius:5px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--field2)}
+.bar i.low{background:var(--red)}
+.bar u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.55}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.acts{display:flex;gap:8px;padding:10px 14px 14px}
+.btn{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--tint);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.btn.on{background:var(--field2);color:#fff;border-color:transparent}
+.ticket.placed{border-color:var(--field2);box-shadow:inset 4px 0 0 var(--field2)}
+.quote{margin:4px 14px 0;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}
+.quote label{display:block;font-size:13px;color:var(--soft);margin-bottom:6px}
+.qrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.qin{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px;min-height:44px}
+.qin span{color:var(--soft);font-weight:600}
+.qin input{width:5.5em;border:0;background:transparent;color:var(--ink);font:600 16px Inter,sans-serif;padding:8px 4px;outline:none}
+.qin.stake input{width:3.2em}
+.qsave{min-height:44px;padding:0 16px;border-radius:8px;border:0;background:var(--field2);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+.qmsg{font-size:13px;margin-top:6px;min-height:1.2em}
+.qmsg.good{color:var(--field2);font-weight:600}.qmsg.bad{color:var(--red);font-weight:600}
+.sync{font-size:12.5px;color:var(--soft);margin:2px 0 10px}
+.ol-head{font-size:15.5px;line-height:1.45;margin:0 0 12px}
+.ol-table{display:grid;grid-template-columns:minmax(0,1fr) 3.2em 3.2em;gap:6px 10px;align-items:center;font-size:13.5px;margin-bottom:6px}
+.ol-table .h{font-size:12px;color:var(--soft);text-align:right}
+.ol-table .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ol-table .v.sim{font-weight:400;color:var(--soft)}
+.ol-bar{height:6px;background:var(--tint);border-radius:3px;margin-top:3px;position:relative}
+.ol-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--field2)}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px;margin:14px 0 4px}
+.tcard{background:var(--tint);border-radius:12px;padding:12px}
+.tcard h3{font:700 22px/1 'Barlow Condensed',sans-serif;margin:0 0 8px}
+.tstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px}
+.tstats div{background:var(--card);border-radius:8px;padding:6px;text-align:center}
+.tstats b{display:block;font:700 18px 'Barlow Condensed',sans-serif}
+.tstats span{font-size:11.5px;color:var(--soft)}
+.tcard p{font-size:13px;margin:6px 0 0;line-height:1.4}
+.tcard .tonight{color:var(--soft)}
+.flag{border-left:3px solid var(--yel);padding:6px 10px;background:color-mix(in srgb,var(--yel) 14%,transparent);border-radius:0 8px 8px 0;font-size:13.5px;margin:10px 0}
+.small{font-size:12.5px;color:var(--soft)}
+.missing{font-size:13px;color:var(--soft);margin:6px 0}
+.seg{display:flex;background:var(--tint);border-radius:10px;padding:4px;gap:4px;margin:8px 0 6px}
+.seg button{flex:1;min-height:38px;border:0;border-radius:8px;background:transparent;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+details.leg{border-bottom:1px solid var(--line)}
+details.leg summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:11px 2px;cursor:pointer}
+details.leg summary::-webkit-details-marker{display:none}
+.lt{font-weight:600}
+.lp{font:700 24px/1 'Barlow Condensed',sans-serif;text-align:right;white-space:nowrap}
+.ls{font-size:13px;color:var(--soft)}
+.ls .edge{color:var(--field2);font-weight:600}
+.lr{font-size:12.5px;color:var(--soft);text-align:right;white-space:nowrap}
+.status{color:var(--red);font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:5px;padding:1px 7px;margin-top:3px}
+.tag.lean{background:var(--field2);color:#fff}.tag.fair{background:var(--tint);color:var(--soft)}
+.tag.pricey{background:color-mix(in srgb,var(--yel) 30%,transparent);color:var(--ink)}.tag.warn{background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red)}
+.lift{font-size:13px;padding:2px 14px 0;color:var(--field2);font-weight:600}
+.intro{font-size:13.5px;line-height:1.45;background:var(--tint);border-radius:10px;padding:10px 12px;margin:16px 0 0}
+.more{padding:0 2px 12px;font-size:13.5px}
+.hist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:4px 0 10px}
+.hist div{background:var(--tint);border-radius:8px;padding:6px;text-align:center}
+.hist b{display:block;font:700 18px 'Barlow Condensed',sans-serif}
+.hist span{font-size:11.5px;color:var(--soft)}
+.more p{margin:4px 0}
+.foot{color:var(--soft);font-size:12.5px;margin:28px 0 40px;line-height:1.5}
+.empty{padding:40px 0;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="row"><span class="brand">SLATE CARD</span><span class="upd" id="upd"></span></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Games"></div>
+</div></header>
+<main id="main"></main>
+<div class="wrap"><p class="foot" id="foot">Chance = Kalshi's own price: in a test on 28,635 past props it was a better forecast than our model. For combos it is Kalshi's leg prices adjusted for how the legs move together in our simulation (that adjustment isn't tested against real combos yet). "Fair payout" is what the combo should pay at that chance after fees: only place it if Kalshi's quote beats it. Game flip shows the chance if the game goes a particular way; the thin line is the overall chance. Data-backed picks, not a money-maker: apart from receptions leans, expect to lose about the fee over time. Small flat stakes.</p></div>
+
+<script>
+{
+const DATA = {"date":"2026-12-03","stake":5.0,"generated_at":"2026-12-03T18:40:41.841181+00:00","has_sim":true,"games":[{"matchup":"KCLAR","away":"KC","home":"LA","kickoff":"Thu Dec 03, 08:15 PM ET","kickoff_utc":"2026-12-04T01:15:00+00:00","line":"KC by 1.5, total 43.5","inactives":{"posted":true,"teams":{"LA":["Coleman Shelton","Larrell Murchison","Stetson Bennett","Desjuan Johnson","Steve Avila","Darryl Peterson III","Ty Simpson"],"KC":["Jaylon Moore","Kenneth Walker III","Garrett Nussmeier","Marcus Harris","Omarr Norman-Lott","Diego Pounds","Melvin Smith Jr."]}},"notes":[],"legs":[{"label":"Rice 5+ rec YES","player":"Rashee Rice","side":"YES","ticker":"KXNFLREC-26DEC03KCLAR-KCRRICE4-5","l5":[4,5],"l10":[6,10],"season":[5,8],"vs_opp":[0,0],"opp":null,"avg":4.8,"hist":0.6719770286725628,"sim":0.37299999594688416,"blend":0.4626931057645878,"cost":0.39,"edge":0.07269310576458776,"pays":12.82,"chance":0.385,"tag":"Lean: his games say 67% vs 39c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"vs tough D -2%","splits":"on the road 5/7, vs tough D 4/6"},{"label":"Williams 2+ rec YES","player":"Kyren Williams","side":"YES","ticker":"KXNFLREC-26DEC03KCLAR-LARKWILLIAMS23-2","l5":[4,5],"l10":[9,10],"season":[10,11],"vs_opp":[0,0],"opp":null,"avg":3.8,"hist":0.8327004353823625,"sim":0.8775500059127808,"blend":0.8640951347536552,"cost":0.84,"edge":0.024095134753655212,"pays":5.95,"chance":0.835,"tag":"Fair price","tag_kind":"fair","status":"","factors":"at home +3%, vs tough D -1%","splits":"at home 8/14, vs tough D 6/7"},{"label":"Higbee 10+ rec yds YES","player":"Tyler Higbee","side":"YES","ticker":"KXNFLRECYDSPROT-26DEC03KCLAR-LARTHIGBEE89-10","l5":[5,5],"l10":[10,10],"season":[10,10],"vs_opp":[0,0],"opp":null,"avg":31.8,"hist":0.9295175904868288,"sim":0.8409500122070312,"blend":0.8675202856909705,"cost":0.85,"edge":0.017520285690970527,"pays":5.88,"chance":0.835,"tag":"Fair price","tag_kind":"fair","status":"","factors":"at home +2%, vs soft D +8%","splits":"at home 9/10, vs soft D 8/8"},{"label":"Mahomes 18+ completions YES","player":"Patrick Mahomes","side":"YES","ticker":"KXNFLPASSCOMP-26DEC03KCLAR-KCPMAHOMES15-18","l5":[4,5],"l10":[8,10],"season":[8,11],"vs_opp":[0,0],"opp":null,"avg":22.0,"hist":0.6666666666666666,"sim":0.6922685704548567,"blend":0.6845879993183996,"cost":0.79,"edge":-0.10541200068160039,"pays":6.33,"chance":0.785,"tag":"Pricey: his games say 67%, Kalshi 78%","tag_kind":"pricey","status":"","factors":"on the road -2%, vs tough D -3%","splits":"on the road 9/12, vs tough D 4/8"},{"label":"Parkinson 2+ rec YES","player":"Colby Parkinson","side":"YES","ticker":"KXNFLREC-26DEC03KCLAR-LARCPARKINSON84-2","l5":[5,5],"l10":[7,10],"season":[6,9],"vs_opp":[0,0],"opp":null,"avg":2.4,"hist":0.7970821157878427,"sim":0.8281000256538391,"blend":0.8187946526940402,"cost":0.78,"edge":0.038794652694040144,"pays":6.41,"chance":0.775,"tag":"Fair price","tag_kind":"fair","status":"","factors":"at home +1%, vs soft D +5%","splits":"at home 10/13, vs soft D 10/11"},{"label":"Downs 20+ rec yds YES","player":"Josh Downs","side":"YES","ticker":"KXNFLRECYDSPROT-26DEC03KCLAR-KCJDOWNS2-20","l5":[4,5],"l10":[7,10],"season":[9,12],"vs_opp":[1,1],"opp":null,"avg":39.9,"hist":0.8380876568539318,"sim":0.5391499996185303,"blend":0.6288312967891507,"cost":0.79,"edge":-0.1611687032108493,"pays":6.33,"chance":0.755,"tag":"Fair price","tag_kind":"fair","status":"","factors":"on the road -2%, vs tough D -3%","splits":"on the road 9/14, vs tough D 2/6"},{"label":"Stafford 1+ pass TD YES","player":"Matthew Stafford","side":"YES","ticker":"KXNFLPASSTDS-26DEC03KCLAR-LARMSTAFFORD9-1","l5":[4,5],"l10":[8,10],"season":[8,11],"vs_opp":[0,0],"opp":null,"avg":1.7,"hist":0.8204530921266779,"sim":0.7447500228881836,"blend":0.7674609436597319,"cost":0.74,"edge":0.02746094365973195,"pays":6.76,"chance":0.735,"tag":"Fair price","tag_kind":"fair","status":"","factors":"at home +5%, vs tough D -5%","splits":"at home 12/14, vs tough D 8/9"},{"label":"Worthy 10+ rec yds YES","player":"Xavier Worthy","side":"YES","ticker":"KXNFLRECYDS-26DEC03KCLAR-KCXWORTHY1-10","l5":[3,5],"l10":[8,10],"season":[9,11],"vs_opp":[0,0],"opp":null,"avg":28.7,"hist":0.8333333333333334,"sim":0.7615000009536743,"blend":0.783050000667572,"cost":0.68,"edge":0.10305000066757197,"pays":7.35,"chance":0.675,"tag":"Fair price","tag_kind":"fair","status":"","factors":"on the road -2%, vs tough D -3%","splits":"on the road 9/12, vs tough D 8/8"},{"label":"Allen 3+ rec NO","player":"Cyrus Allen","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCCALLEN13-3","l5":[5,5],"l10":[9,9],"season":[9,9],"vs_opp":[0,0],"opp":null,"avg":1.1,"hist":0.9017476449986599,"sim":0.8226000070571899,"blend":0.8463442984396309,"cost":0.85,"edge":-0.0036557015603690957,"pays":5.88,"chance":0.845,"tag":"Lean: his games say 90% vs 85c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"vs tough D -2%","splits":"on the road 5/5, vs tough D 4/4"},{"label":"Downs 5+ rec NO","player":"Josh Downs","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCJDOWNS2-5","l5":[5,5],"l10":[9,10],"season":[10,12],"vs_opp":[1,1],"opp":null,"avg":3.5,"hist":0.751033520609637,"sim":0.8733000010251999,"blend":0.836620056900531,"cost":0.7,"edge":0.13662005690053103,"pays":7.14,"chance":0.6950000000000001,"tag":"Lean: his games say 75% vs 70c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"vs tough D -2%","splits":"on the road 12/14, vs tough D 6/6"},{"label":"Kelce 5+ rec NO","player":"Travis Kelce","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCTKELCE87-5","l5":[3,5],"l10":[7,10],"season":[8,11],"vs_opp":[0,0],"opp":null,"avg":4.1,"hist":0.6899861098937028,"sim":0.6507500112056732,"blend":0.6625208408120821,"cost":0.6,"edge":0.06252084081208209,"pays":8.33,"chance":0.595,"tag":"Lean: his games say 69% vs 60c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"on the road -1%, vs tough D -2%","splits":"on the road 10/14, vs tough D 6/8"},{"label":"Higbee 4+ rec NO","player":"Tyler Higbee","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARTHIGBEE89-4","l5":[5,5],"l10":[6,10],"season":[6,10],"vs_opp":[0,0],"opp":null,"avg":3.2,"hist":0.6772505681878955,"sim":0.5162000060081482,"blend":0.5645151746620723,"cost":0.57,"edge":-0.005484825337927601,"pays":8.77,"chance":0.565,"tag":"Lean: his games say 68% vs 57c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"at home +1%, vs soft D +5%","splits":"at home 7/10, vs soft D 5/8"},{"label":"Corum 3+ rec NO","player":"Blake Corum","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARBCORUM24-3","l5":[4,5],"l10":[8,10],"season":[9,11],"vs_opp":[0,0],"opp":null,"avg":1.4,"hist":0.737735566883158,"sim":0.4545999765396118,"blend":0.5395406536426757,"cost":0.55,"edge":-0.010459346357324373,"pays":9.09,"chance":0.5449999999999999,"tag":"Lean: his games say 74% vs 55c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"at home +3%, vs tough D -1%","splits":"at home 13/14, vs tough D 6/7"},{"label":"Williams 4+ rec NO","player":"Kyren Williams","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARKWILLIAMS23-4","l5":[4,5],"l10":[6,10],"season":[7,11],"vs_opp":[0,0],"opp":null,"avg":3.8,"hist":0.5982348412458871,"sim":0.4261000156402588,"blend":0.47774046332194725,"cost":0.51,"edge":-0.03225953667805276,"pays":9.8,"chance":0.505,"tag":"Lean: his games say 60% vs 51c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"at home +3%, vs tough D -1%","splits":"at home 11/14, vs tough D 5/7"},{"label":"Smith 1+ rec NO","player":"Xavier Smith","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARXSMITH19-1","l5":[3,5],"l10":[6,10],"season":[3,5],"vs_opp":[0,0],"opp":null,"avg":0.6,"hist":0.446698343268402,"sim":0.4257500171661377,"blend":0.432034514996817,"cost":0.33,"edge":0.10203451499681698,"pays":15.15,"chance":0.32499999999999996,"tag":"Lean: his games say 45% vs 33c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"vs tough D -2%","splits":"at home 5/10, vs tough D 3/6"},{"label":"Mumpfield 3+ rec NO","player":"Konata Mumpfield","side":"NO","ticker":"KXNFLRECPROT-26DEC03KCLAR-LARKMUMPFIELD4-3","l5":[3,5],"l10":[7,10],"season":[7,10],"vs_opp":[0,0],"opp":null,"avg":1.8,"hist":0.7142616964718727,"sim":0.36489999294281006,"blend":0.46970850400152886,"cost":0.31,"edge":0.15970850400152886,"pays":16.13,"chance":0.30500000000000005,"tag":"Lean: his games say 71% vs 31c (receptions held up in backtests)","tag_kind":"lean","status":"","factors":"vs tough D -2%","splits":"at home 7/8, vs tough D 3/4"}],"combos":[{"tier":"SAFE","legs":[{"label":"Allen 3+ rec NO","player":"Cyrus Allen","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCCALLEN13-3","cost":0.85},{"label":"Kelce 5+ rec NO","player":"Travis Kelce","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCTKELCE87-5","cost":0.6}],"blend":0.5038016226017613,"chance":0.5038016226017613,"lift":1.002,"lift_txt":"legs independent","lean":2,"sim":0.5364,"weeks":[7,9],"likely_pays":9.75,"likely_lo":8.67,"likely_hi":10.97,"singles_pays":9.8,"breakeven":10.28,"stake":5.0,"flip":{"by":{"KC by 10+":0.5991663010092145,"close":0.5354563361785949,"LA by 10+":0.4521178637200737,"shootout":0.48492405350260714,"low-scoring":0.5803362417535646},"verdict":"STEADY either way"}},{"tier":"SAFE","legs":[{"label":"Allen 3+ rec NO","player":"Cyrus Allen","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCCALLEN13-3","cost":0.85},{"label":"Downs 5+ rec NO","player":"Josh Downs","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCJDOWNS2-5","cost":0.7}],"blend":0.5872123956212493,"chance":0.5872123956212493,"lift":1.0,"lift_txt":"legs independent","lean":2,"sim":0.7183,"weeks":[9,9],"likely_pays":8.0,"likely_lo":7.11,"likely_hi":9.0,"singles_pays":8.4,"breakeven":8.79,"stake":5.0,"flip":{"by":{"KC by 10+":0.7593242650285212,"close":0.7164313854235063,"LA by 10+":0.6678944137507673,"shootout":0.683291770573566,"low-scoring":0.7473930623536923},"verdict":"STEADY either way"}},{"tier":"MID","legs":[{"label":"Rice 5+ rec YES","player":"Rashee Rice","side":"YES","ticker":"KXNFLREC-26DEC03KCLAR-KCRRICE4-5","cost":0.39},{"label":"Mahomes 18+ completions YES","player":"Patrick Mahomes","side":"YES","ticker":"KXNFLPASSCOMP-26DEC03KCLAR-KCPMAHOMES15-18","cost":0.79}],"blend":0.3555962055221079,"chance":0.3555962055221079,"lift":1.177,"lift_txt":"legs help each other, +18%","lean":1,"sim":0.34245,"weeks":[5,8],"likely_pays":15.92,"likely_lo":14.15,"likely_hi":17.91,"singles_pays":16.23,"breakeven":14.74,"stake":5.0,"flip":{"by":{"KC by 10+":0.27555945590171127,"close":0.34709455022980956,"LA by 10+":0.41866175567833025,"shootout":0.4087508501473589,"low-scoring":0.28218769951053413},"verdict":"STEADY either way"}},{"tier":"MID","legs":[{"label":"Downs 5+ rec NO","player":"Josh Downs","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-KCJDOWNS2-5","cost":0.7},{"label":"Corum 3+ rec NO","player":"Blake Corum","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARBCORUM24-3","cost":0.55}],"blend":0.38215993234596346,"chance":0.38215993234596346,"lift":1.009,"lift_txt":"legs independent","lean":2,"sim":0.40055,"weeks":[7,11],"likely_pays":12.98,"likely_lo":11.54,"likely_hi":14.59,"singles_pays":12.99,"breakeven":13.69,"stake":5.0,"flip":{"by":{"KC by 10+":0.3615620886353664,"close":0.4060242941562705,"LA by 10+":0.43462246777163904,"shootout":0.33847200181364767,"low-scoring":0.448606086401362},"verdict":"STEADY either way"}},{"tier":"LONG","legs":[{"label":"Rice 5+ rec YES","player":"Rashee Rice","side":"YES","ticker":"KXNFLREC-26DEC03KCLAR-KCRRICE4-5","cost":0.39},{"label":"Mahomes 18+ completions YES","player":"Patrick Mahomes","side":"YES","ticker":"KXNFLPASSCOMP-26DEC03KCLAR-KCPMAHOMES15-18","cost":0.79},{"label":"Downs 20+ rec yds YES","player":"Josh Downs","side":"YES","ticker":"KXNFLRECYDSPROT-26DEC03KCLAR-KCJDOWNS2-20","cost":0.79},{"label":"Worthy 10+ rec yds YES","player":"Xavier Worthy","side":"YES","ticker":"KXNFLRECYDS-26DEC03KCLAR-KCXWORTHY1-10","cost":0.68}],"blend":0.2013961577463762,"chance":0.2013961577463762,"lift":1.308,"lift_txt":"legs help each other, +31%","lean":1,"sim":0.15625,"weeks":[4,8],"likely_pays":32.32,"likely_lo":28.73,"likely_hi":36.35,"singles_pays":30.21,"breakeven":26.27,"stake":5.0,"flip":{"by":{"KC by 10+":0.13163668275559456,"close":0.15372619829284306,"LA by 10+":0.20012277470841006,"shootout":0.20902289730219906,"low-scoring":0.11257714407320707},"verdict":"STEADY either way"}},{"tier":"LONG","legs":[{"label":"Higbee 4+ rec NO","player":"Tyler Higbee","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARTHIGBEE89-4","cost":0.57},{"label":"Corum 3+ rec NO","player":"Blake Corum","side":"NO","ticker":"KXNFLREC-26DEC03KCLAR-LARBCORUM24-3","cost":0.55}],"blend":0.3199125074382782,"chance":0.3199125074382782,"lift":1.039,"lift_txt":"legs independent","lean":2,"sim":0.2438,"weeks":[5,10],"likely_pays":17.45,"likely_lo":15.51,"likely_hi":19.62,"singles_pays":15.95,"breakeven":16.38,"stake":5.0,"flip":{"by":{"KC by 10+":0.1709082931110136,"close":0.252790544977019,"LA by 10+":0.31215469613259667,"shootout":0.18884606665155293,"low-scoring":0.2877207916577995},"verdict":"leans LA by 10+"}},{"tier":"ALLYES","legs":[{"label":"Rice 5+ rec YES","player":"Rashee Rice","side":"YES","ticker":"KXNFLREC-26DEC03KCLAR-KCRRICE4-5","cost":0.39},{"label":"Mahomes 18+ completions YES","player":"Patrick Mahomes","side":"YES","ticker":"KXNFLPASSCOMP-26DEC03KCLAR-KCPMAHOMES15-18","cost":0.79},{"label":"Downs 20+ rec yds YES","player":"Josh Downs","side":"YES","ticker":"KXNFLRECYDSPROT-26DEC03KCLAR-KCJDOWNS2-20","cost":0.79},{"label":"Stafford 1+ pass TD YES","player":"Matthew Stafford","side":"YES","ticker":"KXNFLPASSTDS-26DEC03KCLAR-LARMSTAFFORD9-1","cost":0.74}],"blend":0.22322566851175227,"chance":0.22322566851175227,"lift":1.331,"lift_txt":"legs help each other, +33%","lean":1,"sim":0.15555,"weeks":[4,7],"likely_pays":30.51,"likely_lo":27.13,"likely_hi":34.32,"singles_pays":27.76,"breakeven":23.7,"stake":5.0,"flip":{"by":{"KC by 10+":0.09784993418165862,"close":0.1575016414970453,"LA by 10+":0.22897483118477593,"shootout":0.2296531398775788,"low-scoring":0.08746541817407959},"verdict":"leans LA by 10+"}}],"missing":[],"outlook":{"fav":"KC","dog":"LA","headline":"Line: KC by 1.5. In similar 2020-25 games, 58% stayed within one score, KC won by 10+ 22%, LA won 43%. Total 43.5 is about average.","scripts":[{"key":"one_score","label":"One-score game (8 or less)","sim":0.58925,"typical":0.5836065573770491},{"key":"fav_by_10","label":"KC wins by 10+","sim":0.2279,"typical":0.22295081967213115},{"key":"upset","label":"LA wins","sim":0.45275,"typical":0.4344262295081967},{"key":"shootout","label":"Shootout (53.5+ points)","sim":0.22055,"typical":0.1901639344262295},{"key":"low","label":"Low-scoring (33.5 or fewer)","sim":0.23495,"typical":0.23934426229508196}],"typical_n":610,"median_total":43.0,"run_pass":{"LA":{"carries":29.861549377441406,"pass_att":35.550750732421875},"KC":{"carries":23.593700408935547,"pass_att":34.317501068115234}},"teams":{"KC":{"team":"KC","games":11,"proe":3.6451682724186254,"proe_rank":4,"plays":63.09090909090909,"plays_rank":18,"carries":26.818181818181817,"carries_rank":17,"pf":25.545454545454547,"pa":16.0,"one_score":"4 of 11","last3_carries":26.0,"last3_proe":-1.7073316298005903,"notes":["Last 3 games: more run-heavy than their season (-1.7 vs +3.6 pts pass rate over expected)."]},"LA":{"team":"LA","games":11,"proe":7.251210447347838,"proe_rank":2,"plays":68.45454545454545,"plays_rank":4,"carries":30.454545454545453,"carries_rank":4,"pf":24.90909090909091,"pa":18.181818181818183,"one_score":"5 of 11","last3_carries":40.666666666666664,"last3_proe":5.954623129731719,"notes":["Last game: 47 carries, their most in a game since 2020. 39 came with the game within one score and their neutral-situation run rate was 56% (season 40%): a real shift in approach, not just a lead.","2 of their last 3 games were among their run-heaviest since 2020."]}},"run_notes":["LA: the model expects 30 carries, below their last-3 average of 41: it has not fully caught their recent run surge."],"weather":{"bad":false,"text":"Indoors: no weather effect."}}}]};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = v => v == null ? '–' : Math.round(v * 100) + '%';
+const money = v => '$' + Number(v).toFixed(2);
+const store = {get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const main = document.getElementById('main');
+let cur = 0, side = 'YES';
+
+function header(){
+  const t = new Date(DATA.generated_at);
+  let s = 'Updated ' + t.toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit',timeZone:'America/New_York'}) + ' ET';
+  document.getElementById('upd').textContent = s;
+  const tabs = document.getElementById('tabs');
+  tabs.hidden = DATA.games.length < 2;
+  tabs.innerHTML = DATA.games.map((g,i)=>`<button class="tab" data-i="${i}" aria-pressed="${i===cur}">${esc(g.away)} @ ${esc(g.home)}</button>`).join('');
+}
+
+function flipBlock(c){
+  if(!c.flip) return '';
+  const v = c.flip.verdict || '';
+  const cls = v.startsWith('SCRIPT') ? 'bad' : v.startsWith('STEADY') ? 'good' : '';
+  const rows = Object.entries(c.flip.by).filter(([,x])=>x!=null);
+  const max = Math.max(c.blend, ...rows.map(([,x])=>x), .01);
+  const sc = x => Math.min(100, x / max * 100);
+  return `<div class="flip"><div class="fliphead"><span>Game flip</span><span class="verdict ${cls}">${esc(v.replace('SCRIPT BET: needs','Script bet: needs').replace('STEADY either way','Steady either way').replace('leans','Leans'))}</span></div>
+  <div class="bars">${rows.map(([k,x])=>`<span>${esc(k)}</span><div class="bar"><i class="${x < c.blend*0.5?'low':''}" style="width:${sc(x)}%"></i><u style="left:${sc(c.blend)}%"></u></div><span class="num">${pct(x)}</span>`).join('')}</div></div>`;
+}
+
+function docId(g, c){
+  let h = 5381; const s = c.legs.map(l=>l.ticker+':'+l.side).sort().join(',');
+  for(let k=0;k<s.length;k++) h = ((h*33) ^ s.charCodeAt(k)) >>> 0;
+  return `${DATA.date}_${g.matchup}_${h.toString(36)}`.replace(/[^A-Za-z0-9_.-]/g,'');
+}
+function verdict(c, payout, stake){
+  if(!(payout > 0) || !(stake > 0)) return ['', ''];
+  const need = c.breakeven * stake / c.stake;
+  return payout > need ? ['good', `Worth it: Kalshi pays ${money(payout)}, you need more than ${money(need)}.`]
+                       : ['bad', `Pass: Kalshi pays ${money(payout)}, below the ${money(need)} you need.`];
+}
+
+function ticket(c, g, i){
+  const key = docId(g, c);
+  const q = quotes[key] || {};
+  const placed = db ? !!q.placed : !!store.get('placed:'+key);
+  const [vc, vt] = verdict(c, q.payout, q.stake ?? c.stake);
+  const tierName = {SAFE:'Safe',MID:'Mid',LONG:'Long',ALLYES:'All YES'}[c.tier] || c.tier;
+  return `<article class="ticket${placed?' placed':''}" data-key="${esc(key)}">
+  <div class="thead"><span class="tier">${esc(tierName)} · ${c.legs.length} legs</span><span class="chance">${pct(c.chance ?? c.blend)}<small>all hit</small></span></div>
+  ${c.lift_txt?`<div class="lift">${esc(c.lift_txt[0].toUpperCase()+c.lift_txt.slice(1))}</div>`:''}
+  <ul class="legs">${c.legs.map(l=>`<li><span class="side ${l.side}">${l.side}</span><span class="lname">${esc(l.label.replace(/ (YES|NO)$/,''))}</span><span class="lcost">${l.cost.toFixed(2)}</span></li>`).join('')}</ul>
+  <div class="take"><span>Fair payout: take only if Kalshi pays more than</span><b>${money(c.breakeven)}</b></div>
+  <div class="facts">For $${c.stake}. Kalshi will likely quote about ${money(c.likely_pays)} (roughly ${money(c.likely_lo)} to ${money(c.likely_hi)}). All legs hit together ${c.weeks[0]} of ${c.weeks[1]} weeks this season.</div>
+  ${flipBlock(c)}
+  ${db ? `<form class="quote" data-key="${esc(key)}" data-g="${i}" data-c="${g.combos.indexOf(c)}">
+    <label for="q-${esc(key)}">Kalshi's quote for this combo (saved for the pick log)</label>
+    <div class="qrow"><span class="qin stake"><span>$</span><input id="s-${esc(key)}" name="stake" inputmode="decimal" value="${esc(q.stake ?? c.stake)}" aria-label="Stake"></span>
+    <span>pays</span><span class="qin"><span>$</span><input id="q-${esc(key)}" name="payout" inputmode="decimal" placeholder="0.00" value="${q.payout!=null?esc(q.payout):''}" aria-label="Kalshi payout"></span>
+    <button class="qsave" type="submit">Save</button></div>
+    <div class="qmsg ${vc}" aria-live="polite">${esc(vt)}</div></form>` : ''}
+  <div class="acts"><button class="btn copy" data-g="${i}" data-c="${g.combos.indexOf(c)}">Copy legs</button><button class="btn mark${placed?' on':''}" aria-pressed="${placed}" data-g="${i}" data-c="${g.combos.indexOf(c)}">${placed?'Placed':'Mark placed'}</button></div>
+</article>`;
+}
+
+function legRow(l){
+  const h = (k,lab)=>`<div><b>${l[k][1]?l[k][0]+'/'+l[k][1]:'–'}</b><span>${lab}</span></div>`;
+  return `<details class="leg"><summary>
+  <span class="lt">${esc(l.label.replace(/ (YES|NO)$/,''))} ${l.status?`<span class="status">${esc(l.status)}</span>`:''}</span><span class="lp">${pct(l.chance ?? l.blend)}</span>
+  <span class="ls">Costs ${l.cost.toFixed(2)}, $${DATA.stake} pays ${money(l.pays)}<br><span class="tag ${esc(l.tag_kind||'fair')}">${esc(l.tag||'')}</span></span><span class="lr">his games ${pct(l.hist)}</span>
+  </summary><div class="more">
+  <div class="hist">${h('l5','last 5')}${h('l10','last 10')}${h('season','season')}${h('vs_opp','vs opp')}</div>
+  <p>Season average ${esc(l.avg)}.</p>
+  ${l.factors?`<p>Tonight: ${esc(l.factors)}.</p>`:''}
+  ${l.splits?`<p>His games: ${esc(l.splits)}.</p>`:''}
+  </div></details>`;
+}
+
+function outlookBlock(g){
+  const o = g.outlook; if(!o) return '';
+  const rows = o.scripts.map(s=>`<span>${esc(s.label)}<div class="ol-bar"><i style="width:${Math.round(s.typical*100)}%"></i></div></span><span class="v">${pct(s.typical)}</span><span class="v sim">${pct(s.sim)}</span>`).join('');
+  const team = t => {
+    const p = o.teams[t], rp = o.run_pass[t]; if(!p || !p.games) return '';
+    return `<div class="tcard"><h3>${esc(t)}</h3>
+      <div class="tstats"><div><b>${p.proe>=0?'+':''}${p.proe.toFixed(1)}</b><span>pass over exp. (#${p.proe_rank})</span></div>
+      <div><b>${Math.round(p.carries)}</b><span>carries/g (last 3: ${Math.round(p.last3_carries)})</span></div>
+      <div><b>${p.pf.toFixed(1)}-${p.pa.toFixed(1)}</b><span>points for-against</span></div></div>
+      <p class="tonight">${Math.round(p.plays)} plays a game; one-score games ${esc(p.one_score)}. Tonight the model expects ${Math.round(rp.carries)} carries and ${Math.round(rp.pass_att)} passes.</p>
+      ${p.notes.map(n=>`<p>${esc(n)}</p>`).join('')}</div>`;
+  };
+  return `<h2>Game outlook</h2>
+  <p class="ol-head">${esc(o.headline)}</p>
+  <div class="ol-table"><span class="h" style="text-align:left">How it could go</span><span class="h">Real games</span><span class="h">Model</span>${rows}</div>
+  <p class="small">"Real games" = 2020-25 games with a similar line. Real margins cluster on 3 and 7, so trust that column for close-vs-blowout.</p>
+  ${o.run_notes.map(n=>`<div class="flag">${esc(n)}</div>`).join('')}
+  <div class="teams">${team(g.away)}${team(g.home)}</div>
+  ${o.weather?`<p class="small">Weather: ${esc(o.weather.text)}</p>`:''}
+  <p class="small">Team numbers are this season's play-by-play, shown for context: they don't change any chance on this card.</p>`;
+}
+
+function render(){
+  header();
+  const g = DATA.games[cur];
+  if(!g){ main.innerHTML = '<div class="wrap empty">No games left on this date.</div>'; return; }
+  const started = Date.now() > Date.parse(g.kickoff_utc);
+  const ina = g.inactives && g.inactives.posted
+    ? `<div class="pill ok"><b>Inactives posted</b><span>${Object.entries(g.inactives.teams).map(([t,n])=>esc(t)+': '+esc(n.join(', '))).join('<br>')}</span></div>`
+    : `<div class="pill wait"><b>Inactives not posted</b><span>They come out about 90 minutes before kickoff. Re-run the slate then, before betting.</span></div>`;
+  const legs = g.legs.filter(l=>l.side===side);
+  main.innerHTML = `
+  <section class="game"><div class="wrap">
+    <h1 class="match">${esc(g.away)} @ ${esc(g.home)}</h1>
+    <div class="meta"><span>${esc(g.kickoff)}</span><span>${esc(g.line)}</span></div>
+    ${started?'<div class="pill wait"><b>Game has started</b><span>This card was built before kickoff.</span></div>':ina}
+    ${g.notes.map(n=>`<p class="note">${esc(n)}</p>`).join('')}
+  </div></section>
+  <div class="wrap">
+    <p class="intro"><b>How to read this:</b> the % is Kalshi's chance, which is the best forecast we have. The tags say how his past games compare: <b>Lean</b> = receptions where his games beat the price (the one stat that held up in backtests, small edge), <b>Fair</b>, <b>Pricey</b>, or <b>No track record</b> (stats that lost money; never in combos).</p>
+    ${outlookBlock(g)}
+    <h2>Combos</h2>
+    <p class="sub">Steady combos whose legs help each other first. Combos whose legs work against each other are left out; "No track record" stats never go in.</p>
+    <p class="sync" id="sync">${esc(syncMsg)}</p>
+    ${g.combos.length ? g.combos.map(c=>ticket(c,g,cur)).join('') : '<p class="missing">No combo for this game.</p>'}
+    ${g.missing.map(m=>`<p class="missing">${esc(m)}</p>`).join('')}
+    <h2>Single legs</h2>
+    <p class="sub">Chance is Kalshi's price. Tap a leg for the games behind it.</p>
+    <div class="seg" role="group" aria-label="Side"><button data-side="YES" aria-pressed="${side==='YES'}">YES (${g.legs.filter(l=>l.side==='YES').length})</button><button data-side="NO" aria-pressed="${side==='NO'}">NO (${g.legs.filter(l=>l.side==='NO').length})</button></div>
+    ${legs.length ? legs.map(legRow).join('') : '<p class="missing">No legs on this side cleared the bar.</p>'}
+  </div>`;
+}
+
+document.addEventListener('click', async e => {
+  const t = e.target.closest('button'); if(!t) return;
+  if(t.classList.contains('tab')){ cur = +t.dataset.i; render(); return; }
+  if(t.dataset.side){ side = t.dataset.side; render(); return; }
+  if(t.classList.contains('copy')){
+    const c = DATA.games[+t.dataset.g].combos[+t.dataset.c];
+    const txt = c.legs.map(l=>`${l.side==='NO'?'No: ':''}${l.label.replace(/ (YES|NO)$/,'')}`).join('\n');
+    try{ await navigator.clipboard.writeText(txt); t.textContent='Copied'; }catch(err){ t.textContent='Copy blocked'; }
+    setTimeout(()=>{t.textContent='Copy legs'},1600); return;
+  }
+  if(t.classList.contains('mark')){
+    const art = t.closest('.ticket'); const k = art.dataset.key;
+    const g = DATA.games[+t.dataset.g], c = g.combos[+t.dataset.c];
+    const on = t.getAttribute('aria-pressed') !== 'true';
+    art.classList.toggle('placed', on); t.classList.toggle('on', on); t.setAttribute('aria-pressed', on); t.textContent = on?'Placed':'Mark placed';
+    if(db){ const q = quotes[k] || {}; await saveQuote(g, c, k, {payout: q.payout ?? null, stake: q.stake ?? c.stake, placed: on}); }
+    else store.set('placed:'+k, on);
+  }
+});
+
+document.addEventListener('submit', async e => {
+  const f = e.target.closest('form.quote'); if(!f) return;
+  e.preventDefault();
+  const g = DATA.games[+f.dataset.g], c = g.combos[+f.dataset.c], k = f.dataset.key;
+  const num = v => { const x = parseFloat(String(v).replace(/[^0-9.]/g,'')); return x > 0 ? Math.round(x*100)/100 : null; };
+  const payout = num(f.payout.value), stake = num(f.stake.value) ?? c.stake;
+  const msg = f.querySelector('.qmsg');
+  if(payout == null){ msg.className = 'qmsg bad'; msg.textContent = 'Enter the payout Kalshi shows, e.g. 15.78.'; return; }
+  const [vc, vt] = verdict(c, payout, stake);
+  msg.className = 'qmsg ' + vc; msg.textContent = vt + ' Saving...';
+  const placed = !!(quotes[k] && quotes[k].placed);
+  const ok = await saveQuote(g, c, k, {payout, stake, placed});
+  msg.textContent = vt + (ok ? ' Saved.' : ' Not saved: try again.');
+});
+
+// ---- saved quotes (db): one document per combo in "quotes"
+let db = null, quotes = {}, syncMsg = '';
+const writing = {};
+async function saveQuote(g, c, k, v){
+  if(!db || writing[k]) return false;
+  writing[k] = true;
+  const body = {date: DATA.date, matchup: g.matchup, tier: c.tier, stake: v.stake, payout: v.payout, placed: !!v.placed,
+                legs: c.legs.map(l=>({ticker: l.ticker, side: l.side, label: l.label})), saved_at: new Date().toISOString()};
+  try{ await db.doc('quotes/' + k).set(body); quotes[k] = body; return true; }
+  catch(err){ setSync(err && err.code === 'invalid_argument' ? 'Only you can save quotes on this card.' : 'Could not save just now.'); return false; }
+  finally{ writing[k] = false; }
+}
+function setSync(t){ syncMsg = t; const el = document.getElementById('sync'); if(el) el.textContent = t; }
+function patchFromQuotes(){
+  document.querySelectorAll('form.quote').forEach(f => {
+    const q = quotes[f.dataset.key]; if(!q || f.contains(document.activeElement)) return;
+    if(q.payout != null) f.payout.value = q.payout;
+    if(q.stake != null) f.stake.value = q.stake;
+    const c = DATA.games[+f.dataset.g].combos[+f.dataset.c];
+    const [vc, vt] = verdict(c, q.payout, q.stake ?? c.stake); const m = f.querySelector('.qmsg'); m.className = 'qmsg ' + vc; m.textContent = vt;
+    const art = f.closest('.ticket'), b = art.querySelector('.mark');
+    art.classList.toggle('placed', !!q.placed); b.classList.toggle('on', !!q.placed); b.setAttribute('aria-pressed', !!q.placed); b.textContent = q.placed?'Placed':'Mark placed';
+  });
+}
+
+if(DATA) render(); else main.innerHTML = '<div class="wrap empty">No card data.</div>';
+
+if(DATA && window.claude && window.claude.use){
+  window.claude.use('db').then(d => {
+    if(!d) return;
+    db = d; setSync('Loading saved quotes...'); render();
+    const timer = setTimeout(()=>setSync("Saved quotes can't be reached yet; you can still enter new ones."), 10000);
+    db.collection('quotes').where('date', '==', DATA.date).onSnapshot(snap => {
+      if(!snap.metadata.fromCache){ clearTimeout(timer); setSync('Quotes you save here go into the pick log when Claude settles.'); }
+      quotes = {}; snap.docs.forEach(x => { quotes[x.id] = x.data(); });
+      patchFromQuotes();
+    }, err => { clearTimeout(timer); setSync('Saved quotes are unavailable on this view.'); });
+  }).catch(()=>{});
+}
+}
+</script>
+
+</body></html>
