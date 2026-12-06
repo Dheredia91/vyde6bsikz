@@ -1,0 +1,1192 @@
+{
+ "date": "2026-12-07",
+ "stake": 5.0,
+ "generated_at": "2026-12-06T23:01:03.624867+00:00",
+ "has_sim": true,
+ "games": [
+  {
+   "matchup": "DALSEA",
+   "away": "DAL",
+   "home": "SEA",
+   "kickoff": "Mon Dec 07, 08:15 PM ET",
+   "kickoff_utc": "2026-12-08T01:15:00+00:00",
+   "line": "SEA by 7, total 51.5",
+   "inactives": {
+    "posted": false,
+    "teams": {}
+   },
+   "notes": [],
+   "legs": [
+    {
+     "label": "Horton 1+ rec YES",
+     "player": "Tory Horton",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC07DALSEA-SEATHORTON15-1",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      5,
+      6
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.7,
+     "hist": 0.6973751008720708,
+     "sim": 0.5277500152587891,
+     "blend": 0.5786375409427735,
+     "cost": 0.54,
+     "edge": 0.038637540942773496,
+     "pays": 9.26,
+     "chance": 0.535,
+     "tag": "Lean: his games say 70% vs 54c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -2%, vs soft D +4%, first game back -8%, w/o Lock -5%, w/o Price -16%",
+     "splits": "as favorite 6/8, at home 5/8, vs soft D 2/3, first game back 1/1, w/o Lock 8/12, w/o Price 2/3"
+    },
+    {
+     "label": "Flournoy 3+ rec YES",
+     "player": "Ryan Flournoy",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-3",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      7,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 3.5,
+     "hist": 0.7003073020445881,
+     "sim": 0.4814000129699707,
+     "blend": 0.5470721996923559,
+     "cost": 0.48,
+     "edge": 0.0670721996923559,
+     "pays": 10.42,
+     "chance": 0.475,
+     "tag": "Lean: his games say 70% vs 48c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as underdog +2%, vs tough D -2%, first game back -8%, w/o Turpin +7%",
+     "splits": "as underdog 4/8, on the road 7/12, vs tough D 5/9, first game back 1/1, w/o Turpin 4/5"
+    },
+    {
+     "label": "Prescott 1+ pass TD YES",
+     "player": "Dak Prescott",
+     "side": "YES",
+     "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-1",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      10,
+      10
+     ],
+     "season": [
+      12,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.2,
+     "hist": 0.8308811316510042,
+     "sim": 0.833899974822998,
+     "blend": 0.8329943218713999,
+     "cost": 0.83,
+     "edge": 0.0029943218713999187,
+     "pays": 6.02,
+     "chance": 0.8200000000000001,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -4%, on the road -5%, vs tough D -5%, w/o Turpin +12%",
+     "splits": "as underdog 7/9, on the road 11/14, vs tough D 7/9, w/o Turpin 5/5"
+    },
+    {
+     "label": "Barner 2+ rec YES",
+     "player": "AJ Barner",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC07DALSEA-SEAABARNER88-2",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.7,
+     "hist": 0.82095407503914,
+     "sim": 0.7045999765396118,
+     "blend": 0.7395062060894702,
+     "cost": 0.8,
+     "edge": -0.06049379391052989,
+     "pays": 6.25,
+     "chance": 0.795,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "team total > 25 +2%, at home +1%, w/o Lock +9%, w/o Price -1%",
+     "splits": "as favorite 14/20, team total > 25 4/6, at home 10/16, w/o Lock 20/24, w/o Price 3/4"
+    },
+    {
+     "label": "Kupp 2+ rec YES",
+     "player": "Cooper Kupp",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC07DALSEA-SEACKUPP10-2",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.5,
+     "hist": 0.6828592293799155,
+     "sim": 0.555400013923645,
+     "blend": 0.5936377785605261,
+     "cost": 0.73,
+     "edge": -0.13636222143947385,
+     "pays": 6.85,
+     "chance": 0.725,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -2%, vs soft D +4%, after Limited week -7%, w/o Lock +7%, w/o Price -5%",
+     "splits": "as favorite 15/20, team total > 25 6/6, at home 13/16, vs soft D 5/5, after Limited week 5/6, w/o Lock 19/23, w/o Price 3/4"
+    },
+    {
+     "label": "Smith-Njigba 7+ rec YES",
+     "player": "Jaxon Smith-Njigba",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-7",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 7.8,
+     "hist": 0.6131236694939722,
+     "sim": 0.4905500113964081,
+     "blend": 0.5273221088256773,
+     "cost": 0.68,
+     "edge": -0.15267789117432273,
+     "pays": 7.35,
+     "chance": 0.67,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -2%, vs soft D +4%, w/o Price +3%",
+     "splits": "as favorite 12/20, team total > 25 3/6, at home 9/16, vs soft D 5/6, w/o Lock 16/24, w/o Price 2/4"
+    },
+    {
+     "label": "Williams 2+ rec YES",
+     "player": "Javonte Williams",
+     "side": "YES",
+     "ticker": "KXNFLRECPROT-26DEC07DALSEA-DALJWILLIAMS33-2",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.6,
+     "hist": 0.6723564813103821,
+     "sim": 0.6607499718666077,
+     "blend": 0.6642319246997399,
+     "cost": 0.71,
+     "edge": -0.04576807530026006,
+     "pays": 7.04,
+     "chance": 0.6499999999999999,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, on the road -3%, vs tough D -1%, w/o Turpin -3%",
+     "splits": "as underdog 7/9, on the road 8/13, vs tough D 6/7, w/o Turpin 2/5"
+    },
+    {
+     "label": "Lamb 70+ rec yds YES",
+     "player": "CeeDee Lamb",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-70",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 103.5,
+     "hist": 0.7222222222222222,
+     "sim": 0.7111999988555908,
+     "blend": 0.7145066658655802,
+     "cost": 0.63,
+     "edge": 0.0845066658655802,
+     "pays": 7.94,
+     "chance": 0.625,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, on the road -2%, vs tough D -3%, w/o Turpin +5%",
+     "splits": "as underdog 8/8, on the road 7/11, vs tough D 5/7, w/o Turpin 2/3"
+    },
+    {
+     "label": "Shaheed 3+ rec NO",
+     "player": "Rashid Shaheed",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-3",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      7,
+      9
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.9,
+     "hist": 0.8029485640514848,
+     "sim": 0.7479000091552734,
+     "blend": 0.7644145756241368,
+     "cost": 0.62,
+     "edge": 0.14441457562413684,
+     "pays": 8.06,
+     "chance": 0.615,
+     "tag": "Lean: his games say 80% vs 62c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -2%, vs soft D +4%, w/o Lock -27%, w/o Price -2%",
+     "splits": "as favorite 12/15, team total > 25 4/6, at home 9/15, vs soft D 2/6, w/o Lock 14/16, w/o Price 3/4"
+    },
+    {
+     "label": "Smith-Njigba 9+ rec NO",
+     "player": "Jaxon Smith-Njigba",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-9",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      7,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 7.8,
+     "hist": 0.6863389498704656,
+     "sim": 0.7341499924659729,
+     "blend": 0.7198066796873207,
+     "cost": 0.62,
+     "edge": 0.09980667968732071,
+     "pays": 8.06,
+     "chance": 0.61,
+     "tag": "Lean: his games say 69% vs 62c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -2%, vs soft D +4%, w/o Price +3%",
+     "splits": "as favorite 16/20, team total > 25 6/6, at home 13/16, vs soft D 6/6, w/o Lock 17/24, w/o Price 2/4"
+    },
+    {
+     "label": "Horton 25+ rec yds NO",
+     "player": "Tory Horton",
+     "side": "NO",
+     "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEATHORTON15-25",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      4,
+      6
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 19.2,
+     "hist": 0.6919520697043198,
+     "sim": 0.8541499972343445,
+     "blend": 0.805490618975337,
+     "cost": 0.85,
+     "edge": -0.04450938102466295,
+     "pays": 5.88,
+     "chance": 0.84,
+     "tag": "Pricey: his games say 69%, Kalshi 84%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as favorite -1%, at home +2%, vs soft D +6%, first game back -9%, w/o Lock -4%, w/o Price -19%",
+     "splits": "as favorite 4/8, at home 5/8, vs soft D 2/3, first game back 1/1, w/o Lock 7/12, w/o Price 3/3"
+    },
+    {
+     "label": "Flournoy 1+ TD NO",
+     "player": "Ryan Flournoy",
+     "side": "NO",
+     "ticker": "KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-1",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.3,
+     "hist": 0.7606388847918281,
+     "sim": 0.8402000069618225,
+     "blend": 0.8163316703108241,
+     "cost": 0.81,
+     "edge": 0.006331670310824045,
+     "pays": 6.17,
+     "chance": 0.8049999999999999,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -3%, on the road -5%, vs tough D -3%, first game back -21%, w/o Turpin -10%",
+     "splits": "as underdog 6/8, on the road 9/12, vs tough D 7/9, first game back 1/1, w/o Turpin 4/5"
+    },
+    {
+     "label": "Williams 25+ rec yds NO",
+     "player": "Javonte Williams",
+     "side": "NO",
+     "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-25",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      10,
+      10
+     ],
+     "season": [
+      11,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 14.8,
+     "hist": 0.9444444444444444,
+     "sim": 0.7459999918937683,
+     "blend": 0.8055333276589711,
+     "cost": 0.81,
+     "edge": -0.004466672341028932,
+     "pays": 6.17,
+     "chance": 0.8049999999999999,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, on the road -2%, vs tough D -3%, w/o Turpin -16%",
+     "splits": "as underdog 9/9, on the road 12/13, vs tough D 7/7, w/o Turpin 5/5"
+    },
+    {
+     "label": "Prescott 3+ pass TD NO",
+     "player": "Dak Prescott",
+     "side": "NO",
+     "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-3",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.2,
+     "hist": 0.6431883243700145,
+     "sim": 0.8324999958276749,
+     "blend": 0.7757064943903766,
+     "cost": 0.8,
+     "edge": -0.0242935056096234,
+     "pays": 6.25,
+     "chance": 0.7949999999999999,
+     "tag": "Pricey: his games say 64%, Kalshi 80%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as underdog -4%, on the road -5%, vs tough D -5%, w/o Turpin +12%",
+     "splits": "as underdog 7/9, on the road 10/14, vs tough D 6/9, w/o Turpin 2/5"
+    },
+    {
+     "label": "Pickens 7+ rec NO",
+     "player": "George Pickens",
+     "side": "NO",
+     "ticker": "KXNFLRECPROT-26DEC07DALSEA-DALGPICKENS3-7",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      7,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 5.6,
+     "hist": 0.7878356457228127,
+     "sim": 0.5996499955654144,
+     "blend": 0.6561056906126339,
+     "cost": 0.83,
+     "edge": -0.17389430938736605,
+     "pays": 6.02,
+     "chance": 0.77,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, vs tough D -2%, w/o Turpin -8%",
+     "splits": "as underdog 4/9, on the road 10/13, vs tough D 2/8, w/o Turpin 3/4"
+    },
+    {
+     "label": "Spann-Ford 25+ rec yds NO",
+     "player": "Brevyn Spann-Ford",
+     "side": "NO",
+     "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-25",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 14.7,
+     "hist": 0.6536380273146032,
+     "sim": 0.702349990606308,
+     "blend": 0.6877364016187965,
+     "cost": 0.76,
+     "edge": -0.07226359838120355,
+     "pays": 6.58,
+     "chance": 0.75,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -2%, on the road -2%, vs tough D -3%, w/o Turpin +13%",
+     "splits": "as underdog 7/8, on the road 11/14, vs tough D 8/10, w/o Turpin 4/5"
+    }
+   ],
+   "combos": [
+    {
+     "tier": "SAFE",
+     "code": "LXVIBT",
+     "legs": [
+      {
+       "label": "Smith-Njigba 9+ rec NO",
+       "player": "Jaxon Smith-Njigba",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-9",
+       "cost": 0.62
+      },
+      {
+       "label": "Horton 25+ rec yds NO",
+       "player": "Tory Horton",
+       "side": "NO",
+       "ticker": "KXNFLRECYDS-26DEC07DALSEA-SEATHORTON15-25",
+       "cost": 0.85
+      }
+     ],
+     "blend": 0.5132790480795119,
+     "chance": 0.5132790480795119,
+     "lift": 1.002,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.62815,
+     "weeks": [
+      2,
+      6
+     ],
+     "likely_pays": 9.17,
+     "likely_lo": 8.15,
+     "likely_hi": 10.31,
+     "singles_pays": 9.49,
+     "breakeven": 10.09,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.6716906946264745,
+       "close": 0.6126969416126042,
+       "DAL by 10+": 0.5234177215189874,
+       "shootout": 0.5346432264736298,
+       "low-scoring": 0.729010404064844
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "SAFE",
+     "code": "4VUFYX",
+     "legs": [
+      {
+       "label": "Flournoy 1+ TD NO",
+       "player": "Ryan Flournoy",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-1",
+       "cost": 0.81
+      },
+      {
+       "label": "Prescott 3+ pass TD NO",
+       "player": "Dak Prescott",
+       "side": "NO",
+       "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-3",
+       "cost": 0.8
+      },
+      {
+       "label": "Spann-Ford 25+ rec yds NO",
+       "player": "Brevyn Spann-Ford",
+       "side": "NO",
+       "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-25",
+       "cost": 0.76
+      }
+     ],
+     "blend": 0.5037518742258094,
+     "chance": 0.5037518742258094,
+     "lift": 1.05,
+     "lift_txt": "legs independent",
+     "lean": 0,
+     "sim": 0.5156,
+     "weeks": [
+      5,
+      11
+     ],
+     "likely_pays": 10.19,
+     "likely_lo": 9.06,
+     "likely_hi": 11.46,
+     "singles_pays": 10.15,
+     "breakeven": 10.28,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.5887287024901704,
+       "close": 0.48897126969416127,
+       "DAL by 10+": 0.34430379746835443,
+       "shootout": 0.3260082730093071,
+       "low-scoring": 0.6905395596419066
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "45H6U6",
+     "legs": [
+      {
+       "label": "Shaheed 3+ rec NO",
+       "player": "Rashid Shaheed",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-3",
+       "cost": 0.62
+      },
+      {
+       "label": "Smith-Njigba 9+ rec NO",
+       "player": "Jaxon Smith-Njigba",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-9",
+       "cost": 0.62
+      }
+     ],
+     "blend": 0.37988435316222485,
+     "chance": 0.37988435316222485,
+     "lift": 1.013,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.556,
+     "weeks": [
+      5,
+      9
+     ],
+     "likely_pays": 11.81,
+     "likely_lo": 10.5,
+     "likely_hi": 13.28,
+     "singles_pays": 13.01,
+     "breakeven": 13.77,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.6134993446920053,
+       "close": 0.5330861909175162,
+       "DAL by 10+": 0.43481012658227847,
+       "shootout": 0.4576008273009307,
+       "low-scoring": 0.6602951850955723
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "YLA6KS",
+     "legs": [
+      {
+       "label": "Shaheed 3+ rec NO",
+       "player": "Rashid Shaheed",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-3",
+       "cost": 0.62
+      },
+      {
+       "label": "Flournoy 1+ TD NO",
+       "player": "Ryan Flournoy",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-1",
+       "cost": 0.81
+      },
+      {
+       "label": "Prescott 3+ pass TD NO",
+       "player": "Dak Prescott",
+       "side": "NO",
+       "ticker": "KXNFLPASSTDS-26DEC07DALSEA-DALDPRESCOTT4-3",
+       "cost": 0.8
+      }
+     ],
+     "blend": 0.4150412808860341,
+     "chance": 0.4150412808860341,
+     "lift": 1.055,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.55165,
+     "weeks": [
+      4,
+      8
+     ],
+     "likely_pays": 11.45,
+     "likely_lo": 10.18,
+     "likely_hi": 12.88,
+     "singles_pays": 12.45,
+     "breakeven": 12.58,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.654259501965924,
+       "close": 0.5091751621872104,
+       "DAL by 10+": 0.34620253164556963,
+       "shootout": 0.37719751809720786,
+       "low-scoring": 0.7098959593515606
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "CPMPNJ",
+     "legs": [
+      {
+       "label": "Flournoy 3+ rec YES",
+       "player": "Ryan Flournoy",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-3",
+       "cost": 0.48
+      },
+      {
+       "label": "Barner 2+ rec YES",
+       "player": "AJ Barner",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEAABARNER88-2",
+       "cost": 0.8
+      },
+      {
+       "label": "Kupp 2+ rec YES",
+       "player": "Cooper Kupp",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEACKUPP10-2",
+       "cost": 0.73
+      },
+      {
+       "label": "Smith-Njigba 7+ rec YES",
+       "player": "Jaxon Smith-Njigba",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-7",
+       "cost": 0.68
+      }
+     ],
+     "blend": 0.2087108103672996,
+     "chance": 0.2087108103672996,
+     "lift": 1.138,
+     "lift_txt": "legs help each other, +14%",
+     "lean": 1,
+     "sim": 0.10515,
+     "weeks": [
+      2,
+      10
+     ],
+     "likely_pays": 32.34,
+     "likely_lo": 28.76,
+     "likely_hi": 36.38,
+     "singles_pays": 26.23,
+     "breakeven": 25.3,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.0944954128440367,
+       "close": 0.1076923076923077,
+       "DAL by 10+": 0.13924050632911392,
+       "shootout": 0.15305067218200621,
+       "low-scoring": 0.05927897411081539
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "RLEMA4",
+     "legs": [
+      {
+       "label": "Horton 1+ rec YES",
+       "player": "Tory Horton",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEATHORTON15-1",
+       "cost": 0.54
+      },
+      {
+       "label": "Flournoy 3+ rec YES",
+       "player": "Ryan Flournoy",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-3",
+       "cost": 0.48
+      },
+      {
+       "label": "Barner 2+ rec YES",
+       "player": "AJ Barner",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEAABARNER88-2",
+       "cost": 0.8
+      }
+     ],
+     "blend": 0.20963624690409252,
+     "chance": 0.20963624690409252,
+     "lift": 1.038,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.18575,
+     "weeks": [
+      2,
+      6
+     ],
+     "likely_pays": 25.4,
+     "likely_lo": 22.58,
+     "likely_hi": 28.57,
+     "singles_pays": 24.11,
+     "breakeven": 25.19,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.18492791612057666,
+       "close": 0.18804448563484708,
+       "DAL by 10+": 0.17405063291139242,
+       "shootout": 0.22724922440537745,
+       "low-scoring": 0.1338011129929833
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "ALLYES",
+     "code": "XVPWC2",
+     "legs": [
+      {
+       "label": "Kupp 2+ rec YES",
+       "player": "Cooper Kupp",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEACKUPP10-2",
+       "cost": 0.73
+      },
+      {
+       "label": "Smith-Njigba 7+ rec YES",
+       "player": "Jaxon Smith-Njigba",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-7",
+       "cost": 0.68
+      },
+      {
+       "label": "Williams 2+ rec YES",
+       "player": "Javonte Williams",
+       "side": "YES",
+       "ticker": "KXNFLRECPROT-26DEC07DALSEA-DALJWILLIAMS33-2",
+       "cost": 0.71
+      },
+      {
+       "label": "Lamb 70+ rec yds YES",
+       "player": "CeeDee Lamb",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-70",
+       "cost": 0.63
+      }
+     ],
+     "blend": 0.227419301797099,
+     "chance": 0.227419301797099,
+     "lift": 1.152,
+     "lift_txt": "legs help each other, +15%",
+     "lean": 0,
+     "sim": 0.14755,
+     "weeks": [
+      5,
+      11
+     ],
+     "likely_pays": 27.71,
+     "likely_lo": 24.63,
+     "likely_hi": 31.16,
+     "singles_pays": 22.52,
+     "breakeven": 23.22,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.1306684141546527,
+       "close": 0.1531974050046339,
+       "DAL by 10+": 0.19050632911392404,
+       "shootout": 0.22466390899689762,
+       "low-scoring": 0.0815388337769175
+      },
+      "verdict": "STEADY either way"
+     }
+    }
+   ],
+   "missing": [],
+   "outlook": {
+    "fav": "SEA",
+    "dog": "DAL",
+    "headline": "Line: SEA by 7. In similar 2020-25 games, 51% stayed within one score, SEA won by 10+ 39%, DAL won 28%. Total 51.5 is higher than this season's average (44.9).",
+    "scripts": [
+     {
+      "key": "one_score",
+      "label": "One-score game (8 or less)",
+      "sim": 0.5209,
+      "typical": 0.5109649122807017
+     },
+     {
+      "key": "fav_by_10",
+      "label": "SEA wins by 10+",
+      "sim": 0.3815,
+      "typical": 0.3925438596491228
+     },
+     {
+      "key": "upset",
+      "label": "DAL wins",
+      "sim": 0.2946,
+      "typical": 0.28289473684210525
+     },
+     {
+      "key": "shootout",
+      "label": "Shootout (61.5+ points)",
+      "sim": 0.1934,
+      "typical": 0.2412280701754386
+     },
+     {
+      "key": "low",
+      "label": "Low-scoring (41.5 or fewer)",
+      "sim": 0.20665,
+      "typical": 0.17763157894736842
+     }
+    ],
+    "typical_n": 456,
+    "median_total": 51.0,
+    "run_pass": {
+     "SEA": {
+      "carries": 29.80780029296875,
+      "pass_att": 26.872499465942383
+     },
+     "DAL": {
+      "carries": 27.477249145507812,
+      "pass_att": 37.55950164794922
+     }
+    },
+    "teams": {
+     "DAL": {
+      "team": "DAL",
+      "games": 12,
+      "proe": -2.8370145406903986,
+      "proe_rank": 20,
+      "plays": 68.5,
+      "plays_rank": 3,
+      "carries": 27.166666666666668,
+      "carries_rank": 16,
+      "pf": 31.25,
+      "pa": 29.25,
+      "one_score": "8 of 12",
+      "last3_carries": 30.666666666666668,
+      "last3_proe": -9.888952366888205,
+      "notes": [
+       "Last 3 games: more run-heavy than their season (-9.9 vs -2.8 pts pass rate over expected)."
+      ]
+     },
+     "SEA": {
+      "team": "SEA",
+      "games": 11,
+      "proe": -9.265620923194907,
+      "proe_rank": 30,
+      "plays": 63.27272727272727,
+      "plays_rank": 17,
+      "carries": 28.90909090909091,
+      "carries_rank": 7,
+      "pf": 21.818181818181817,
+      "pa": 17.727272727272727,
+      "one_score": "7 of 11",
+      "last3_carries": 31.0,
+      "last3_proe": -12.17481536997689,
+      "notes": []
+     }
+    },
+    "run_notes": [],
+    "weather": {
+     "bad": false,
+     "text": "47F, wind 12 mph, rain 0 mm: no meaningful weather effect"
+    }
+   }
+  }
+ ],
+ "results": {
+  "updated_at": "2026-12-06T23:01:21+00:00",
+  "min_n": 100,
+  "placed": {
+   "n": 9,
+   "combos": 9,
+   "staked": 59.99,
+   "pnl": -59.99,
+   "won": 0,
+   "by_date": [
+    {
+     "date": "2026-11-26",
+     "n": 6,
+     "staked": 39.99,
+     "pnl": -39.99,
+     "won": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 3,
+     "staked": 20.0,
+     "pnl": -20.0,
+     "won": 0
+    }
+   ]
+  },
+  "sources": [
+   {
+    "source": "hit-rate card",
+    "n": 43,
+    "hit": 0.6977,
+    "pred": 0.73,
+    "kalshi": 0.6334,
+    "roi": 0.0262,
+    "vs_kalshi": 3.8082,
+    "verdict": "too early (43/100 picks)"
+   },
+   {
+    "source": "model scan",
+    "n": 150,
+    "hit": 0.2133,
+    "pred": 0.2612,
+    "kalshi": 0.1677,
+    "roi": 0.2106,
+    "vs_kalshi": -2.086,
+    "verdict": "no clear difference yet"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "lean",
+    "side": "YES",
+    "label": "Lean YES",
+    "n": 2,
+    "hit": 0.5,
+    "kalshi": 0.48,
+    "hist": 0.7089,
+    "roi": -0.005,
+    "vs_kalshi": 56.9492,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (2/100 picks)"
+   },
+   {
+    "tag": "lean",
+    "side": "NO",
+    "label": "Lean NO",
+    "n": 6,
+    "hit": 0.8333,
+    "kalshi": 0.4708,
+    "hist": 0.644,
+    "roi": 0.688,
+    "vs_kalshi": -11.671,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (6/100 picks)"
+   },
+   {
+    "tag": "fair",
+    "side": null,
+    "label": "Fair price",
+    "n": 5,
+    "hit": 0.8,
+    "kalshi": 0.785,
+    "hist": 0.8436,
+    "roi": -0.0025,
+    "vs_kalshi": -12.302,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (5/100 picks)"
+   },
+   {
+    "tag": "pricey",
+    "side": null,
+    "label": "Pricey",
+    "n": 3,
+    "hit": 1.0,
+    "kalshi": 0.8083,
+    "hist": 0.6421,
+    "roi": 0.2131,
+    "vs_kalshi": 247.3523,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (3/100 picks)"
+   }
+  ],
+  "combo_tags": [
+   {
+    "tag": "help",
+    "label": "legs help each other",
+    "n": 3,
+    "hit": 0.3333,
+    "chance": 0.3756,
+    "kalshi": 0.3216
+   },
+   {
+    "tag": "indep",
+    "label": "legs independent",
+    "n": 4,
+    "hit": 1.0,
+    "chance": 0.3358,
+    "kalshi": 0.3257
+   }
+  ],
+  "untagged": 45,
+  "open": 0,
+  "first": "2026-11-26",
+  "last": "2026-12-03"
+ }
+}
