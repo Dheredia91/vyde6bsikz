@@ -1,0 +1,1233 @@
+{
+ "date": "2026-12-10",
+ "stake": 5.0,
+ "generated_at": "2026-12-10T21:52:38.455480+00:00",
+ "has_sim": true,
+ "games": [
+  {
+   "matchup": "MINNE",
+   "away": "MIN",
+   "home": "NE",
+   "kickoff": "Thu Dec 10, 08:15 PM ET",
+   "kickoff_utc": "2026-12-11T01:15:00+00:00",
+   "line": "MIN by 4.5, total 40.5",
+   "inactives": {
+    "posted": true,
+    "teams": {
+     "NE": [
+      "Carlton Davis III",
+      "Benton Whitley",
+      "Christian Barmore",
+      "Drake Maye",
+      "Behren Morton",
+      "Dametrious Crownover",
+      "Marcus Bryant",
+      "Karon Prunty"
+     ],
+     "MIN": [
+      "Carson Wentz",
+      "Blake Cashman",
+      "Kyler Murray",
+      "Isaiah Rodgers",
+      "Henry Byrd",
+      "Myles Price",
+      "Max Brosmer"
+     ]
+    }
+   },
+   "notes": [],
+   "legs": [
+    {
+     "label": "Jefferson 50+ rec yds YES",
+     "player": "Justin Jefferson",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 76.9,
+     "hist": 0.6621887969230154,
+     "sim": 0.7902500033378601,
+     "blend": 0.7518316414134066,
+     "cost": 0.83,
+     "edge": -0.07816835858659332,
+     "pays": 6.02,
+     "chance": 0.825,
+     "tag": "Pricey: his games say 66%, Kalshi 82%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "on the road -2%, cold < 35F -5%, vs soft D +5%",
+     "splits": "as favorite 7/8, on the road 8/15, vs soft D 6/12"
+    },
+    {
+     "label": "Addison 2+ rec YES",
+     "player": "Jordan Addison",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC10MINNE-MINJADDISON3-2",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      7,
+      8
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.8,
+     "hist": 0.6402510152017431,
+     "sim": 0.7163000106811523,
+     "blend": 0.6934853120373295,
+     "cost": 0.83,
+     "edge": -0.1365146879626704,
+     "pays": 6.02,
+     "chance": 0.825,
+     "tag": "Pricey: his games say 64%, Kalshi 82%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as favorite -2%, cold < 35F -6%, vs soft D +3%",
+     "splits": "as favorite 5/6, on the road 10/11, vs soft D 8/9"
+    },
+    {
+     "label": "Cousins 17+ completions YES",
+     "player": "Kirk Cousins",
+     "side": "YES",
+     "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-17",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      10,
+      10
+     ],
+     "season": [
+      13,
+      13
+     ],
+     "vs_opp": [
+      1,
+      1
+     ],
+     "opp": null,
+     "avg": 22.8,
+     "hist": 0.8888888888888888,
+     "sim": 0.6886175072676736,
+     "blend": 0.7486989217540381,
+     "cost": 0.81,
+     "edge": -0.06130107824596198,
+     "pays": 6.17,
+     "chance": 0.805,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -3%, on the road -2%",
+     "splits": "as favorite 6/8, on the road 10/12"
+    },
+    {
+     "label": "Douglas 2+ rec YES",
+     "player": "DeMario Douglas",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC10MINNE-NEDDOUGLAS3-2",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 3.2,
+     "hist": 0.7580785094021363,
+     "sim": 0.7193499803543091,
+     "blend": 0.7309685390686572,
+     "cost": 0.76,
+     "edge": -0.02903146093134279,
+     "pays": 6.58,
+     "chance": 0.755,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, cold < 35F -6%, vs tough D -2%, w/o Maye +9%",
+     "splits": "as underdog 6/8, team total < 21 4/4, at home 12/16, cold < 35F 3/8, vs tough D 7/9, w/o Maye 2/2"
+    },
+    {
+     "label": "Raridon 10+ rec yds YES",
+     "player": "Eli Raridon",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC10MINNE-NEERARIDON82-10",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 32.8,
+     "hist": 0.7692307692307693,
+     "sim": 0.6946499943733215,
+     "blend": 0.7170242268305558,
+     "cost": 0.68,
+     "edge": 0.03702422683055573,
+     "pays": 7.35,
+     "chance": 0.675,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -2%, team total < 21 -4%, at home +2%, cold < 35F +3%, vs tough D -3%, w/o Maye +20%",
+     "splits": "as underdog 3/4, team total < 21 2/3, at home 5/5, vs tough D 5/5, w/o Maye 2/2"
+    },
+    {
+     "label": "Hockenson 30+ rec yds YES",
+     "player": "T.J. Hockenson",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-30",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 47.6,
+     "hist": 0.6666666666666666,
+     "sim": 0.5994499921798706,
+     "blend": 0.6196149945259094,
+     "cost": 0.67,
+     "edge": -0.05038500547409064,
+     "pays": 7.46,
+     "chance": 0.665,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite +3%, on the road -2%, cold < 35F +3%, vs tough D -3%",
+     "splits": "as favorite 7/8, on the road 6/14, vs tough D 2/4"
+    },
+    {
+     "label": "DeVito 1+ pass TD YES",
+     "player": "Tommy DeVito",
+     "side": "YES",
+     "ticker": "KXNFLPASSTDS-26DEC10MINNE-NETDEVITO16-1",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      3,
+      5
+     ],
+     "season": [
+      3,
+      5
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.0,
+     "hist": 0.6022271227092426,
+     "sim": 0.7630000114440918,
+     "blend": 0.7147681448236369,
+     "cost": 0.66,
+     "edge": 0.0547681448236369,
+     "pays": 7.58,
+     "chance": 0.655,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -4%, team total < 21 -3%, at home +6%, vs tough D -6%, w/o Maye +20%",
+     "splits": "as underdog 1/2, team total < 21 2/2, at home 1/2, vs tough D 1/2, w/o Maye 2/2"
+    },
+    {
+     "label": "Stevenson 3+ rec YES",
+     "player": "Rhamondre Stevenson",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-3",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.9,
+     "hist": 0.7198739541314184,
+     "sim": 0.48385000228881836,
+     "blend": 0.5546571878415983,
+     "cost": 0.63,
+     "edge": -0.07534281215840166,
+     "pays": 7.94,
+     "chance": 0.625,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, team total < 21 -3%, at home +3%, cold < 35F +2%, vs tough D -2%, w/o Maye +10%",
+     "splits": "as underdog 6/8, team total < 21 4/4, at home 9/15, cold < 35F 5/8, vs tough D 4/7, w/o Maye 2/2"
+    },
+    {
+     "label": "Mason 2+ rec NO",
+     "player": "Jordan Mason",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC10MINNE-MINJMASON27-2",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      9,
+      10
+     ],
+     "season": [
+      7,
+      8
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.5,
+     "hist": 0.8888888888888888,
+     "sim": 0.8030000030994415,
+     "blend": 0.8287666688362756,
+     "cost": 0.76,
+     "edge": 0.06876666883627558,
+     "pays": 6.58,
+     "chance": 0.755,
+     "tag": "Lean: his games say 89% vs 76c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, on the road -3%, cold < 35F +2%",
+     "splits": "as favorite 6/8, on the road 10/12"
+    },
+    {
+     "label": "Jefferson 9+ rec NO",
+     "player": "Justin Jefferson",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-9",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 6.2,
+     "hist": 0.8592740247604934,
+     "sim": 0.738999992609024,
+     "blend": 0.7750822022544648,
+     "cost": 0.7,
+     "edge": 0.07508220225446482,
+     "pays": 7.14,
+     "chance": 0.6950000000000001,
+     "tag": "Lean: his games say 86% vs 70c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, cold < 35F -6%, vs soft D +3%",
+     "splits": "as favorite 7/8, on the road 13/15, vs soft D 11/12"
+    },
+    {
+     "label": "Hockenson 5+ rec NO",
+     "player": "T.J. Hockenson",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC10MINNE-MINTHOCKENSON87-5",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 4.5,
+     "hist": 0.719273466699691,
+     "sim": 0.6021000146865845,
+     "blend": 0.6372520502905163,
+     "cost": 0.57,
+     "edge": 0.0672520502905164,
+     "pays": 8.77,
+     "chance": 0.565,
+     "tag": "Lean: his games say 72% vs 57c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "cold < 35F +3%, vs tough D -2%",
+     "splits": "as favorite 4/8, on the road 11/14, vs tough D 2/4"
+    },
+    {
+     "label": "Addison 4+ rec NO",
+     "player": "Jordan Addison",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC10MINNE-MINJADDISON3-4",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      5,
+      8
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 2.8,
+     "hist": 0.6870607233969496,
+     "sim": 0.6890000104904175,
+     "blend": 0.6884182243623771,
+     "cost": 0.57,
+     "edge": 0.11841822436237714,
+     "pays": 8.77,
+     "chance": 0.565,
+     "tag": "Lean: his games say 69% vs 57c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, cold < 35F -6%, vs soft D +3%",
+     "splits": "as favorite 3/6, on the road 7/11, vs soft D 8/9"
+    },
+    {
+     "label": "Hollins 1+ TD NO",
+     "player": "Mack Hollins",
+     "side": "NO",
+     "ticker": "KXNFLTD-26DEC10MINNE-NEMHOLLINS13-1",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      6,
+      8
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.2,
+     "hist": 0.7324101323074895,
+     "sim": 0.8112500011920929,
+     "blend": 0.7875980405267118,
+     "cost": 0.85,
+     "edge": -0.06240195947328819,
+     "pays": 5.88,
+     "chance": 0.845,
+     "tag": "Pricey: his games say 73%, Kalshi 84%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as underdog -4%, team total < 21 -9%, at home +6%, cold < 35F -2%, vs tough D -3%, w/o Maye +28%",
+     "splits": "as underdog 5/6, team total < 21 2/4, at home 9/12, cold < 35F 4/4, vs tough D 3/5, w/o Maye 1/2"
+    },
+    {
+     "label": "Cousins 27+ completions NO",
+     "player": "Kirk Cousins",
+     "side": "NO",
+     "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-27",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      11,
+      13
+     ],
+     "vs_opp": [
+      1,
+      1
+     ],
+     "opp": null,
+     "avg": 22.8,
+     "hist": 0.8471948061950091,
+     "sim": 0.7605817217406203,
+     "blend": 0.7865656470769369,
+     "cost": 0.85,
+     "edge": -0.0634343529230631,
+     "pays": 5.88,
+     "chance": 0.835,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -3%, on the road -2%",
+     "splits": "as favorite 7/8, on the road 11/12"
+    },
+    {
+     "label": "Henry 1+ TD NO",
+     "player": "Hunter Henry",
+     "side": "NO",
+     "ticker": "KXNFLTD-26DEC10MINNE-NEHHENRY85-1",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.2,
+     "hist": 0.7825585519168666,
+     "sim": 0.8455000072717667,
+     "blend": 0.8266175706652966,
+     "cost": 0.84,
+     "edge": -0.01338242933470335,
+     "pays": 5.95,
+     "chance": 0.835,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -17%, team total < 21 -11%, at home +3%, cold < 35F +14%, vs tough D +2%, w/o Maye +10%",
+     "splits": "as underdog 6/8, team total < 21 3/4, at home 10/17, cold < 35F 5/8, vs tough D 10/14, w/o Maye 1/2"
+    },
+    {
+     "label": "Douglas 5+ rec NO",
+     "player": "DeMario Douglas",
+     "side": "NO",
+     "ticker": "KXNFLRECPROT-26DEC10MINNE-NEDDOUGLAS3-5",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 3.2,
+     "hist": 0.6666666666666666,
+     "sim": 0.8256999999284744,
+     "blend": 0.777989999949932,
+     "cost": 0.84,
+     "edge": -0.06201000005006796,
+     "pays": 5.95,
+     "chance": 0.835,
+     "tag": "Pricey: his games say 67%, Kalshi 84%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as underdog +2%, cold < 35F -6%, vs tough D -2%, w/o Maye +9%",
+     "splits": "as underdog 5/8, team total < 21 1/4, at home 12/16, cold < 35F 8/8, vs tough D 7/9, w/o Maye 1/2"
+    }
+   ],
+   "combos": [
+    {
+     "tier": "SAFE",
+     "code": "TJKUTI",
+     "legs": [
+      {
+       "label": "Mason 2+ rec NO",
+       "player": "Jordan Mason",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINJMASON27-2",
+       "cost": 0.76
+      },
+      {
+       "label": "Jefferson 9+ rec NO",
+       "player": "Justin Jefferson",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-9",
+       "cost": 0.7
+      }
+     ],
+     "blend": 0.5261247571269445,
+     "chance": 0.5261247571269445,
+     "lift": 1.003,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.595,
+     "weeks": [
+      5,
+      8
+     ],
+     "likely_pays": 9.17,
+     "likely_lo": 8.15,
+     "likely_hi": 10.31,
+     "singles_pays": 9.4,
+     "breakeven": 9.85,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.661666394912767,
+       "close": 0.5796578110222681,
+       "NE by 10+": 0.4919499105545617,
+       "shootout": 0.5464184731385485,
+       "low-scoring": 0.6386159760785989
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "SAFE",
+     "code": "K6RLKP",
+     "legs": [
+      {
+       "label": "Jefferson 9+ rec NO",
+       "player": "Justin Jefferson",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINJJEFFERSON18-9",
+       "cost": 0.7
+      },
+      {
+       "label": "Hollins 1+ TD NO",
+       "player": "Mack Hollins",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC10MINNE-NEMHOLLINS13-1",
+       "cost": 0.85
+      },
+      {
+       "label": "Cousins 27+ completions NO",
+       "player": "Kirk Cousins",
+       "side": "NO",
+       "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-27",
+       "cost": 0.85
+      }
+     ],
+     "blend": 0.5389490730279073,
+     "chance": 0.5389490730279073,
+     "lift": 1.099,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.5542,
+     "weeks": [
+      3,
+      7
+     ],
+     "likely_pays": 9.82,
+     "likely_lo": 8.73,
+     "likely_hi": 11.05,
+     "singles_pays": 9.89,
+     "breakeven": 9.61,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.6665579651067993,
+       "close": 0.5272977388014788,
+       "NE by 10+": 0.38595706618962433,
+       "shootout": 0.4319038642789821,
+       "low-scoring": 0.6640324647586502
+      },
+      "verdict": "leans MIN by 10+"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "AZGQTH",
+     "legs": [
+      {
+       "label": "Mason 2+ rec NO",
+       "player": "Jordan Mason",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINJMASON27-2",
+       "cost": 0.76
+      },
+      {
+       "label": "Hockenson 5+ rec NO",
+       "player": "T.J. Hockenson",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINTHOCKENSON87-5",
+       "cost": 0.57
+      },
+      {
+       "label": "Cousins 27+ completions NO",
+       "player": "Kirk Cousins",
+       "side": "NO",
+       "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-27",
+       "cost": 0.85
+      }
+     ],
+     "blend": 0.3965596553546005,
+     "chance": 0.3965596553546005,
+     "lift": 1.113,
+     "lift_txt": "legs help each other, +11%",
+     "lean": 2,
+     "sim": 0.45275,
+     "weeks": [
+      3,
+      7
+     ],
+     "likely_pays": 13.04,
+     "likely_lo": 11.59,
+     "likely_hi": 14.67,
+     "singles_pays": 13.58,
+     "breakeven": 13.16,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.5258437958584705,
+       "close": 0.4334966898804918,
+       "NE by 10+": 0.35241502683363146,
+       "shootout": 0.4040999057492931,
+       "low-scoring": 0.5057667663391713
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "SPH2PI",
+     "legs": [
+      {
+       "label": "Jefferson 50+ rec yds YES",
+       "player": "Justin Jefferson",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
+       "cost": 0.83
+      },
+      {
+       "label": "Addison 2+ rec YES",
+       "player": "Jordan Addison",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINJADDISON3-2",
+       "cost": 0.83
+      },
+      {
+       "label": "Cousins 17+ completions YES",
+       "player": "Kirk Cousins",
+       "side": "YES",
+       "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-17",
+       "cost": 0.81
+      },
+      {
+       "label": "Hockenson 30+ rec yds YES",
+       "player": "T.J. Hockenson",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-30",
+       "cost": 0.67
+      }
+     ],
+     "blend": 0.4495625457083908,
+     "chance": 0.4495625457083908,
+     "lift": 1.234,
+     "lift_txt": "legs help each other, +23%",
+     "lean": 0,
+     "sim": 0.32485,
+     "weeks": [
+      2,
+      7
+     ],
+     "likely_pays": 14.22,
+     "likely_lo": 12.64,
+     "likely_hi": 15.99,
+     "singles_pays": 13.37,
+     "breakeven": 11.59,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.2894179031469102,
+       "close": 0.3333333333333333,
+       "NE by 10+": 0.37790697674418605,
+       "shootout": 0.41423185673892554,
+       "low-scoring": 0.23964117898334045
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "FN444U",
+     "legs": [
+      {
+       "label": "Hockenson 5+ rec NO",
+       "player": "T.J. Hockenson",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINTHOCKENSON87-5",
+       "cost": 0.57
+      },
+      {
+       "label": "Addison 4+ rec NO",
+       "player": "Jordan Addison",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC10MINNE-MINJADDISON3-4",
+       "cost": 0.57
+      },
+      {
+       "label": "Hollins 1+ TD NO",
+       "player": "Mack Hollins",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC10MINNE-NEMHOLLINS13-1",
+       "cost": 0.85
+      },
+      {
+       "label": "Douglas 5+ rec NO",
+       "player": "DeMario Douglas",
+       "side": "NO",
+       "ticker": "KXNFLRECPROT-26DEC10MINNE-NEDDOUGLAS3-5",
+       "cost": 0.84
+      }
+     ],
+     "blend": 0.234449118496234,
+     "chance": 0.234449118496234,
+     "lift": 1.041,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.28925,
+     "weeks": [
+      1,
+      6
+     ],
+     "likely_pays": 20.56,
+     "likely_lo": 18.28,
+     "likely_hi": 23.12,
+     "singles_pays": 21.55,
+     "breakeven": 22.48,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.34061633784444806,
+       "close": 0.2783079700799587,
+       "NE by 10+": 0.20527728085867622,
+       "shootout": 0.21253534401508012,
+       "low-scoring": 0.3744126441691585
+      },
+      "verdict": "leans MIN by 10+"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "DWKP74",
+     "legs": [
+      {
+       "label": "Jefferson 50+ rec yds YES",
+       "player": "Justin Jefferson",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
+       "cost": 0.83
+      },
+      {
+       "label": "Cousins 17+ completions YES",
+       "player": "Kirk Cousins",
+       "side": "YES",
+       "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-17",
+       "cost": 0.81
+      },
+      {
+       "label": "Hockenson 30+ rec yds YES",
+       "player": "T.J. Hockenson",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-30",
+       "cost": 0.67
+      },
+      {
+       "label": "Stevenson 3+ rec YES",
+       "player": "Rhamondre Stevenson",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-3",
+       "cost": 0.63
+      }
+     ],
+     "blend": 0.34239154632405455,
+     "chance": 0.34239154632405455,
+     "lift": 1.24,
+     "lift_txt": "legs help each other, +24%",
+     "lean": 0,
+     "sim": 0.2206,
+     "weeks": [
+      4,
+      9
+     ],
+     "likely_pays": 19.41,
+     "likely_lo": 17.25,
+     "likely_hi": 21.83,
+     "singles_pays": 17.62,
+     "breakeven": 15.3,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.23251263655633458,
+       "close": 0.21846788754191385,
+       "NE by 10+": 0.19901610017889088,
+       "shootout": 0.2853440150801131,
+       "low-scoring": 0.15997436992738145
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "ALLYES",
+     "code": "DWKP74",
+     "legs": [
+      {
+       "label": "Jefferson 50+ rec yds YES",
+       "player": "Justin Jefferson",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
+       "cost": 0.83
+      },
+      {
+       "label": "Cousins 17+ completions YES",
+       "player": "Kirk Cousins",
+       "side": "YES",
+       "ticker": "KXNFLPASSCOMP-26DEC10MINNE-MINKCOUSINS8-17",
+       "cost": 0.81
+      },
+      {
+       "label": "Hockenson 30+ rec yds YES",
+       "player": "T.J. Hockenson",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-30",
+       "cost": 0.67
+      },
+      {
+       "label": "Stevenson 3+ rec YES",
+       "player": "Rhamondre Stevenson",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC10MINNE-NERSTEVENSON38-3",
+       "cost": 0.63
+      }
+     ],
+     "blend": 0.34239154632405455,
+     "chance": 0.34239154632405455,
+     "lift": 1.24,
+     "lift_txt": "legs help each other, +24%",
+     "lean": 0,
+     "sim": 0.2206,
+     "weeks": [
+      4,
+      9
+     ],
+     "likely_pays": 19.41,
+     "likely_lo": 17.25,
+     "likely_hi": 21.83,
+     "singles_pays": 17.62,
+     "breakeven": 15.3,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "MIN by 10+": 0.23251263655633458,
+       "close": 0.21846788754191385,
+       "NE by 10+": 0.19901610017889088,
+       "shootout": 0.2853440150801131,
+       "low-scoring": 0.15997436992738145
+      },
+      "verdict": "STEADY either way"
+     }
+    }
+   ],
+   "missing": [],
+   "outlook": {
+    "fav": "MIN",
+    "dog": "NE",
+    "headline": "Line: MIN by 4.5. In similar 2020-25 games, 58% stayed within one score, MIN won by 10+ 29%, NE won 37%. Total 40.5 is lower than this season's average (44.8).",
+    "scripts": [
+     {
+      "key": "one_score",
+      "label": "One-score game (8 or less)",
+      "sim": 0.56215,
+      "typical": 0.5820029027576198
+     },
+     {
+      "key": "fav_by_10",
+      "label": "MIN wins by 10+",
+      "sim": 0.30665,
+      "typical": 0.29027576197387517
+     },
+     {
+      "key": "upset",
+      "label": "NE wins",
+      "sim": 0.3641,
+      "typical": 0.3671988388969521
+     },
+     {
+      "key": "shootout",
+      "label": "Shootout (50.5+ points)",
+      "sim": 0.2122,
+      "typical": 0.2525399129172714
+     },
+     {
+      "key": "low",
+      "label": "Low-scoring (30.5 or fewer)",
+      "sim": 0.2341,
+      "typical": 0.22351233671988388
+     }
+    ],
+    "typical_n": 689,
+    "median_total": 40.0,
+    "run_pass": {
+     "NE": {
+      "carries": 24.577749252319336,
+      "pass_att": 27.32914924621582
+     },
+     "MIN": {
+      "carries": 27.796899795532227,
+      "pass_att": 33.19390106201172
+     }
+    },
+    "teams": {
+     "MIN": {
+      "team": "MIN",
+      "games": 12,
+      "proe": -1.8135608093471174,
+      "proe_rank": 16,
+      "plays": 61.833333333333336,
+      "plays_rank": 26,
+      "carries": 26.833333333333332,
+      "carries_rank": 17,
+      "pf": 20.333333333333332,
+      "pa": 16.0,
+      "one_score": "5 of 12",
+      "last3_carries": 26.666666666666668,
+      "last3_proe": 3.227904173537327,
+      "notes": [
+       "Last 3 games: more pass-heavy than their season (+3.2 vs -1.8 pts pass rate over expected)."
+      ]
+     },
+     "NE": {
+      "team": "NE",
+      "games": 12,
+      "proe": 0.4751677976286466,
+      "proe_rank": 11,
+      "plays": 63.75,
+      "plays_rank": 15,
+      "carries": 28.333333333333332,
+      "carries_rank": 9,
+      "pf": 23.5,
+      "pa": 23.0,
+      "one_score": "6 of 12",
+      "last3_carries": 28.0,
+      "last3_proe": -1.0921470942320646,
+      "notes": []
+     }
+    },
+    "run_notes": [],
+    "weather": {
+     "bad": true,
+     "text": "34F, wind 6 mph, rain 0 mm: the model shifts 0.5 pts toward the run"
+    }
+   }
+  }
+ ],
+ "results": {
+  "updated_at": "2026-12-10T21:52:50+00:00",
+  "min_n": 100,
+  "placed": {
+   "n": 9,
+   "combos": 9,
+   "staked": 59.99,
+   "pnl": -59.99,
+   "won": 0,
+   "by_date": [
+    {
+     "date": "2026-11-26",
+     "n": 6,
+     "staked": 39.99,
+     "pnl": -39.99,
+     "won": 0
+    },
+    {
+     "date": "2026-11-30",
+     "n": 3,
+     "staked": 20.0,
+     "pnl": -20.0,
+     "won": 0
+    }
+   ]
+  },
+  "sources": [
+   {
+    "source": "hit-rate card",
+    "n": 59,
+    "hit": 0.678,
+    "pred": 0.7195,
+    "kalshi": 0.648,
+    "roi": -0.0041,
+    "vs_kalshi": 2.844,
+    "verdict": "too early (59/100 picks)"
+   },
+   {
+    "source": "model scan",
+    "n": 175,
+    "hit": 0.2,
+    "pred": 0.2532,
+    "kalshi": 0.1644,
+    "roi": 0.1743,
+    "vs_kalshi": -2.4702,
+    "verdict": "no clear difference yet"
+   }
+  ],
+  "tags": [
+   {
+    "tag": "lean",
+    "side": "YES",
+    "label": "Lean YES",
+    "n": 8,
+    "hit": 0.625,
+    "kalshi": 0.5225,
+    "hist": 0.7255,
+    "roi": 0.1471,
+    "vs_kalshi": 6.204,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (8/100 picks)"
+   },
+   {
+    "tag": "lean",
+    "side": "NO",
+    "label": "Lean NO",
+    "n": 8,
+    "hit": 0.625,
+    "kalshi": 0.4969,
+    "hist": 0.6539,
+    "roi": 0.2013,
+    "vs_kalshi": 4.227,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (8/100 picks)"
+   },
+   {
+    "tag": "fair",
+    "side": null,
+    "label": "Fair price",
+    "n": 11,
+    "hit": 0.7273,
+    "kalshi": 0.7723,
+    "hist": 0.8175,
+    "roi": -0.0801,
+    "vs_kalshi": -9.1754,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (11/100 picks)"
+   },
+   {
+    "tag": "pricey",
+    "side": null,
+    "label": "Pricey",
+    "n": 5,
+    "hit": 1.0,
+    "kalshi": 0.817,
+    "hist": 0.631,
+    "roi": 0.2011,
+    "vs_kalshi": 312.8644,
+    "vs_lo": null,
+    "vs_hi": null,
+    "verdict": "too early (5/100 picks)"
+   }
+  ],
+  "combo_tags": [
+   {
+    "tag": "help",
+    "label": "legs help each other",
+    "n": 3,
+    "hit": 0.3333,
+    "chance": 0.3756,
+    "kalshi": 0.3216
+   },
+   {
+    "tag": "indep",
+    "label": "legs independent",
+    "n": 11,
+    "hit": 0.4545,
+    "chance": 0.3471,
+    "kalshi": 0.3374
+   }
+  ],
+  "untagged": 45,
+  "open": 0,
+  "first": "2026-11-26",
+  "last": "2026-12-06"
+ }
+}
