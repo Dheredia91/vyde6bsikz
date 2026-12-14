@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "stake": 5.0,
- "generated_at": "2026-12-14T08:54:33.939744+00:00",
+ "generated_at": "2026-12-14T11:02:18.860900+00:00",
  "has_sim": true,
  "games": [
   {
@@ -41,13 +41,13 @@
      "opp": null,
      "avg": 2.0,
      "hist": 0.840890021366062,
-     "sim": 0.5016999840736389,
-     "blend": 0.6034569952613658,
-     "cost": 0.45,
-     "edge": 0.15345699526136575,
-     "pays": 11.11,
-     "chance": 0.445,
-     "tag": "Lean: his games say 84% vs 45c (receptions held up in backtests)",
+     "sim": 0.5256500244140625,
+     "blend": 0.6202220234996623,
+     "cost": 0.44,
+     "edge": 0.18022202349966226,
+     "pays": 11.36,
+     "chance": 0.435,
+     "tag": "Lean: his games say 84% vs 44c (receptions held up in backtests)",
      "tag_kind": "lean",
      "status": "",
      "factors": "as underdog +2%, rain -3%, vs soft D +3%",
@@ -77,10 +77,10 @@
      "opp": null,
      "avg": 3.6,
      "hist": 0.9124557820509902,
-     "sim": 0.7814000248908997,
-     "blend": 0.8207167520389267,
+     "sim": 0.8011000156402588,
+     "blend": 0.8345067455634783,
      "cost": 0.85,
-     "edge": -0.02928324796107329,
+     "edge": -0.01549325443652172,
      "pays": 5.88,
      "chance": 0.84,
      "tag": "Fair price",
@@ -113,10 +113,10 @@
      "opp": null,
      "avg": 4.0,
      "hist": 0.6567859263401118,
-     "sim": 0.7582499980926514,
-     "blend": 0.7278107765668894,
+     "sim": 0.7940999865531921,
+     "blend": 0.7529057684892679,
      "cost": 0.84,
-     "edge": -0.11218922343311055,
+     "edge": -0.08709423151073203,
      "pays": 5.95,
      "chance": 0.835,
      "tag": "Pricey: his games say 66%, Kalshi 84%",
@@ -149,10 +149,10 @@
      "opp": null,
      "avg": 3.6,
      "hist": 0.8006957584584169,
-     "sim": 0.7782999873161316,
-     "blend": 0.7850187186588171,
+     "sim": 0.8044499754905701,
+     "blend": 0.8033237103809241,
      "cost": 0.84,
-     "edge": -0.05498128134118285,
+     "edge": -0.036676289619075875,
      "pays": 5.95,
      "chance": 0.835,
      "tag": "Fair price",
@@ -185,10 +185,10 @@
      "opp": null,
      "avg": 1.8,
      "hist": 0.7860771402336852,
-     "sim": 0.7158499956130981,
-     "blend": 0.7369181389992743,
+     "sim": 0.7160999774932861,
+     "blend": 0.7370931263154058,
      "cost": 0.79,
-     "edge": -0.05308186100072576,
+     "edge": -0.052906873684594236,
      "pays": 6.33,
      "chance": 0.78,
      "tag": "Fair price",
@@ -221,10 +221,10 @@
      "opp": null,
      "avg": 3.0,
      "hist": 0.7227480406749394,
-     "sim": 0.6783499717712402,
-     "blend": 0.6916693924423499,
+     "sim": 0.699150025844574,
+     "blend": 0.7062294302936836,
      "cost": 0.75,
-     "edge": -0.05833060755765007,
+     "edge": -0.04377056970631643,
      "pays": 6.67,
      "chance": 0.745,
      "tag": "Fair price",
@@ -257,10 +257,10 @@
      "opp": null,
      "avg": 3.1,
      "hist": 0.8092265308359523,
-     "sim": 0.67535001039505,
-     "blend": 0.7155129665273207,
+     "sim": 0.6944000124931335,
+     "blend": 0.7288479679959792,
      "cost": 0.69,
-     "edge": 0.025512966527320713,
+     "edge": 0.03884796799597923,
      "pays": 7.25,
      "chance": 0.685,
      "tag": "Fair price",
@@ -293,10 +293,10 @@
      "opp": null,
      "avg": 16.9,
      "hist": 0.5833333333333334,
-     "sim": 0.4564000070095062,
-     "blend": 0.49448000490665434,
+     "sim": 0.4729999899864197,
+     "blend": 0.5060999929904938,
      "cost": 0.49,
-     "edge": 0.004480004906654345,
+     "edge": 0.016099992990493806,
      "pays": 10.2,
      "chance": 0.485,
      "tag": "Fair price",
@@ -329,10 +329,10 @@
      "opp": null,
      "avg": 1.8,
      "hist": 0.7059579994612921,
-     "sim": 0.7675999999046326,
-     "blend": 0.7491073997716304,
+     "sim": 0.7409999966621399,
+     "blend": 0.7304873975018855,
      "cost": 0.6,
-     "edge": 0.14910739977163046,
+     "edge": 0.13048739750188554,
      "pays": 8.33,
      "chance": 0.595,
      "tag": "Lean: his games say 71% vs 60c (receptions held up in backtests)",
@@ -340,42 +340,6 @@
      "status": "",
      "factors": "as favorite -2%, rain -3%, vs tough D -2%, w/o Washington +18%",
      "splits": "as favorite 7/8, at home 5/6, rain 1/1, vs tough D 1/1, w/o Tuten 1/2, w/o Washington 1/2"
-    },
-    {
-     "label": "Warren 40+ rec yds NO",
-     "player": "Jaylen Warren",
-     "side": "NO",
-     "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-40",
-     "l5": [
-      5,
-      5
-     ],
-     "l10": [
-      8,
-      10
-     ],
-     "season": [
-      10,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 28.8,
-     "hist": 0.8888888888888888,
-     "sim": 0.8682499974966049,
-     "blend": 0.8744416649142901,
-     "cost": 0.85,
-     "edge": 0.024441664914290118,
-     "pays": 5.88,
-     "chance": 0.845,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as underdog +2%, team total < 21 -3%, on the road -2%, vs tough D -4%",
-     "splits": "as underdog 11/13, team total < 21 11/13, on the road 13/14, rain 0/1, vs tough D 8/8, w/o Dowdle 1/3"
     },
     {
      "label": "Abdullah 1+ TD NO",
@@ -414,6 +378,42 @@
      "splits": "as favorite 12/13, at home 12/13, rain 2/2, w/o Tuten 2/2, w/o Washington 2/2"
     },
     {
+     "label": "Freiermuth 40+ rec yds NO",
+     "player": "Pat Freiermuth",
+     "side": "NO",
+     "ticker": "KXNFLRECYDSPROT-26DEC14PITJAC-PITPFREIERMUTH88-40",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      9,
+      10
+     ],
+     "season": [
+      10,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 28.2,
+     "hist": 0.8333333333333334,
+     "sim": 0.8247500061988831,
+     "blend": 0.8273250043392181,
+     "cost": 0.84,
+     "edge": -0.012674995660781896,
+     "pays": 5.95,
+     "chance": 0.815,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -2%, team total < 21 -4%, on the road -2%, vs tough D -3%",
+     "splits": "as underdog 11/12, team total < 21 10/12, on the road 12/14, rain 0/1, vs tough D 4/6, w/o Dowdle 2/3"
+    },
+    {
      "label": "Strange 1+ TD NO",
      "player": "Brenton Strange",
      "side": "NO",
@@ -450,42 +450,6 @@
      "splits": "as favorite 9/13, at home 11/13, rain 3/3, vs tough D 4/5, first game back 1/1, w/o Tuten 2/3, w/o Washington 2/2"
     },
     {
-     "label": "Freiermuth 40+ rec yds NO",
-     "player": "Pat Freiermuth",
-     "side": "NO",
-     "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-40",
-     "l5": [
-      5,
-      5
-     ],
-     "l10": [
-      9,
-      10
-     ],
-     "season": [
-      10,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 28.2,
-     "hist": 0.8333333333333334,
-     "sim": 0.8456999957561493,
-     "blend": 0.8419899970293044,
-     "cost": 0.81,
-     "edge": 0.031989997029304384,
-     "pays": 6.17,
-     "chance": 0.8049999999999999,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as underdog -2%, team total < 21 -4%, on the road -2%, vs tough D -3%",
-     "splits": "as underdog 11/12, team total < 21 10/12, on the road 12/14, rain 0/1, vs tough D 4/6, w/o Dowdle 2/3"
-    },
-    {
      "label": "Washington 30+ rec yds NO",
      "player": "Darnell Washington",
      "side": "NO",
@@ -509,10 +473,10 @@
      "opp": null,
      "avg": 30.5,
      "hist": 0.6741935740324695,
-     "sim": 0.7881499975919724,
-     "blend": 0.7539630705241214,
+     "sim": 0.7614499926567078,
+     "blend": 0.7352730670694363,
      "cost": 0.81,
-     "edge": -0.05603692947587868,
+     "edge": -0.07472693293056376,
      "pays": 6.17,
      "chance": 0.8,
      "tag": "Pricey: his games say 67%, Kalshi 80%",
@@ -581,10 +545,10 @@
      "opp": null,
      "avg": 2.0,
      "hist": 0.46020219373413973,
-     "sim": 0.7240999937057495,
-     "blend": 0.6449306537142666,
+     "sim": 0.7025499939918518,
+     "blend": 0.6298456539145382,
      "cost": 0.79,
-     "edge": -0.14506934628573342,
+     "edge": -0.16015434608546186,
      "pays": 6.33,
      "chance": 0.785,
      "tag": "Pricey: his games say 46%, Kalshi 78%",
@@ -592,65 +556,55 @@
      "status": "",
      "factors": "as underdog +2%, rain -3%, vs soft D +3%",
      "splits": "as underdog 4/8, team total < 21 5/7, on the road 2/9, rain 0/1, vs soft D 2/4, w/o Dowdle 2/2"
+    },
+    {
+     "label": "Bernard 40+ rec yds NO",
+     "player": "Germie Bernard",
+     "side": "NO",
+     "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-40",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      7,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 35.4,
+     "hist": 0.6153846153846154,
+     "sim": 0.6520000100135803,
+     "blend": 0.6410153916248909,
+     "cost": 0.79,
+     "edge": -0.14898460837510918,
+     "pays": 6.33,
+     "chance": 0.785,
+     "tag": "Pricey: his games say 62%, Kalshi 78%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as underdog +2%, on the road -2%, rain -9%, vs soft D +5%",
+     "splits": "as underdog 3/4, team total < 21 4/7, on the road 4/6, rain 0/1, vs soft D 2/3, w/o Dowdle 2/3"
     }
    ],
    "combos": [
     {
      "tier": "SAFE",
-     "code": "MXZS5H",
+     "code": "YRBHGB",
      "legs": [
       {
-       "label": "Cameron 4+ rec NO",
-       "player": "Josh Cameron",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC14PITJAC-JACJCAMERON19-4",
-       "cost": 0.6
-      },
-      {
-       "label": "Warren 40+ rec yds NO",
-       "player": "Jaylen Warren",
-       "side": "NO",
-       "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-40",
-       "cost": 0.85
-      }
-     ],
-     "blend": 0.5040810693735505,
-     "chance": 0.5040810693735505,
-     "lift": 1.003,
-     "lift_txt": "legs independent",
-     "lean": 1,
-     "sim": 0.6682,
-     "weeks": [
-      8,
-      11
-     ],
-     "likely_pays": 9.11,
-     "likely_lo": 8.1,
-     "likely_hi": 10.25,
-     "singles_pays": 9.8,
-     "breakeven": 10.28,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "JAX by 10+": 0.6921870544625036,
-       "close": 0.6609638122536725,
-       "PIT by 10+": 0.6201975850713501,
-       "shootout": 0.5920496894409938,
-       "low-scoring": 0.7270627755616208
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "SAFE",
-     "code": "USQYY2",
-     "legs": [
-      {
-       "label": "Metcalf 2+ rec YES",
-       "player": "DK Metcalf",
+       "label": "Strange 2+ rec YES",
+       "player": "Brenton Strange",
        "side": "YES",
-       "ticker": "KXNFLREC-26DEC14PITJAC-PITDMETCALF4-2",
-       "cost": 0.85
+       "ticker": "KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-2",
+       "cost": 0.84
       },
       {
        "label": "Lawrence 1+ pass TD YES",
@@ -667,36 +621,142 @@
        "cost": 0.75
       }
      ],
-     "blend": 0.5010584123736334,
-     "chance": 0.5010584123736334,
-     "lift": 1.026,
+     "blend": 0.500209118091558,
+     "chance": 0.500209118091558,
+     "lift": 1.031,
      "lift_txt": "legs independent",
      "lean": 0,
-     "sim": 0.3895,
+     "sim": 0.4152,
      "weeks": [
-      6,
-      11
+      7,
+      10
      ],
-     "likely_pays": 10.98,
-     "likely_lo": 9.76,
-     "likely_hi": 12.35,
-     "singles_pays": 9.93,
-     "breakeven": 10.34,
+     "likely_pays": 10.81,
+     "likely_lo": 9.61,
+     "likely_hi": 12.16,
+     "singles_pays": 10.05,
+     "breakeven": 10.36,
      "stake": 5.0,
      "flip": {
       "by": {
-       "JAX by 10+": 0.5041345879669233,
-       "close": 0.34647079899677535,
-       "PIT by 10+": 0.21185510428100987,
-       "shootout": 0.5212422360248448,
-       "low-scoring": 0.2454335502834348
+       "JAX by 10+": 0.5099800399201597,
+       "close": 0.3858831959871014,
+       "PIT by 10+": 0.22996706915477497,
+       "shootout": 0.5406211180124224,
+       "low-scoring": 0.2662187696829729
+      },
+      "verdict": "leans JAX by 10+"
+     }
+    },
+    {
+     "tier": "SAFE",
+     "code": "EMJSI7",
+     "legs": [
+      {
+       "label": "Washington 30+ rec yds NO",
+       "player": "Darnell Washington",
+       "side": "NO",
+       "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-30",
+       "cost": 0.81
+      },
+      {
+       "label": "Metcalf 1+ TD NO",
+       "player": "DK Metcalf",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC14PITJAC-PITDMETCALF4-1",
+       "cost": 0.8
+      },
+      {
+       "label": "Bernard 40+ rec yds NO",
+       "player": "Germie Bernard",
+       "side": "NO",
+       "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-40",
+       "cost": 0.79
+      }
+     ],
+     "blend": 0.5135073081196323,
+     "chance": 0.5135073081196323,
+     "lift": 1.029,
+     "lift_txt": "legs independent",
+     "lean": 0,
+     "sim": 0.407,
+     "weeks": [
+      3,
+      10
+     ],
+     "likely_pays": 10.66,
+     "likely_lo": 9.48,
+     "likely_hi": 11.99,
+     "singles_pays": 9.77,
+     "breakeven": 10.09,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "JAX by 10+": 0.45124037639007697,
+       "close": 0.39636331064134717,
+       "PIT by 10+": 0.3018660812294182,
+       "shootout": 0.2678260869565217,
+       "low-scoring": 0.558891454965358
       },
       "verdict": "leans JAX by 10+"
      }
     },
     {
      "tier": "MID",
-     "code": "Z26DGT",
+     "code": "3YMRPG",
+     "legs": [
+      {
+       "label": "Cameron 4+ rec NO",
+       "player": "Josh Cameron",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC14PITJAC-JACJCAMERON19-4",
+       "cost": 0.6
+      },
+      {
+       "label": "Metcalf 1+ TD NO",
+       "player": "DK Metcalf",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC14PITJAC-PITDMETCALF4-1",
+       "cost": 0.8
+      },
+      {
+       "label": "Bernard 40+ rec yds NO",
+       "player": "Germie Bernard",
+       "side": "NO",
+       "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-40",
+       "cost": 0.79
+      }
+     ],
+     "blend": 0.38233633515637666,
+     "chance": 0.38233633515637666,
+     "lift": 1.03,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.3965,
+     "weeks": [
+      4,
+      10
+     ],
+     "likely_pays": 13.2,
+     "likely_lo": 11.73,
+     "likely_hi": 14.84,
+     "singles_pays": 13.19,
+     "breakeven": 13.68,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "JAX by 10+": 0.44853150841174794,
+       "close": 0.38570404872805447,
+       "PIT by 10+": 0.2623490669593853,
+       "shootout": 0.27627329192546585,
+       "low-scoring": 0.5265588914549654
+      },
+      "verdict": "leans JAX by 10+"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "G4I7S4",
      "legs": [
       {
        "label": "Cameron 4+ rec NO",
@@ -709,47 +769,47 @@
        "label": "Freiermuth 40+ rec yds NO",
        "player": "Pat Freiermuth",
        "side": "NO",
-       "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-40",
-       "cost": 0.81
+       "ticker": "KXNFLRECYDSPROT-26DEC14PITJAC-PITPFREIERMUTH88-40",
+       "cost": 0.84
       },
       {
-       "label": "Metcalf 1+ TD NO",
-       "player": "DK Metcalf",
+       "label": "Washington 30+ rec yds NO",
+       "player": "Darnell Washington",
        "side": "NO",
-       "ticker": "KXNFLTD-26DEC14PITJAC-PITDMETCALF4-1",
-       "cost": 0.8
+       "ticker": "KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-30",
+       "cost": 0.81
       }
      ],
-     "blend": 0.387767414156573,
-     "chance": 0.387767414156573,
-     "lift": 1.018,
+     "blend": 0.3952741315365081,
+     "chance": 0.3952741315365081,
+     "lift": 1.019,
      "lift_txt": "legs independent",
      "lean": 1,
-     "sim": 0.5269,
+     "sim": 0.47415,
      "weeks": [
-      6,
-      11
+      5,
+      10
      ],
-     "likely_pays": 11.88,
-     "likely_lo": 10.56,
-     "likely_hi": 13.37,
-     "singles_pays": 12.86,
-     "breakeven": 13.46,
+     "likely_pays": 12.12,
+     "likely_lo": 10.77,
+     "likely_hi": 13.63,
+     "singles_pays": 12.25,
+     "breakeven": 13.21,
      "stake": 5.0,
      "flip": {
       "by": {
-       "JAX by 10+": 0.6000855431993156,
-       "close": 0.5059118595485489,
-       "PIT by 10+": 0.3737650933040615,
-       "shootout": 0.39304347826086955,
-       "low-scoring": 0.6441318496745748
+       "JAX by 10+": 0.5065583119475335,
+       "close": 0.4647079899677535,
+       "PIT by 10+": 0.407244785949506,
+       "shootout": 0.37788819875776397,
+       "low-scoring": 0.5670795716985093
       },
-      "verdict": "leans JAX by 10+"
+      "verdict": "STEADY either way"
      }
     },
     {
-     "tier": "MID",
-     "code": "2PMKG2",
+     "tier": "LONG",
+     "code": "DISZ7T",
      "legs": [
       {
        "label": "Metcalf 2+ rec YES",
@@ -773,56 +833,56 @@
        "cost": 0.75
       },
       {
-       "label": "Freiermuth 2+ rec YES",
-       "player": "Pat Freiermuth",
+       "label": "Boerkircher 10+ rec yds YES",
+       "player": "Nate Boerkircher",
        "side": "YES",
-       "ticker": "KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-2",
-       "cost": 0.69
+       "ticker": "KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-10",
+       "cost": 0.49
       }
      ],
-     "blend": 0.35444778983175,
-     "chance": 0.35444778983175,
-     "lift": 1.06,
+     "blend": 0.2543221413354396,
+     "chance": 0.2543221413354396,
+     "lift": 1.074,
      "lift_txt": "legs independent",
      "lean": 0,
-     "sim": 0.27165,
+     "sim": 0.2038,
      "weeks": [
-      6,
-      11
+      3,
+      9
      ],
-     "likely_pays": 15.94,
-     "likely_lo": 14.17,
-     "likely_hi": 17.93,
-     "singles_pays": 14.39,
-     "breakeven": 14.78,
+     "likely_pays": 22.12,
+     "likely_lo": 19.66,
+     "likely_hi": 24.88,
+     "singles_pays": 20.26,
+     "breakeven": 20.72,
      "stake": 5.0,
      "flip": {
       "by": {
-       "JAX by 10+": 0.3644140290846878,
-       "close": 0.2333393049086349,
-       "PIT by 10+": 0.14928649835345773,
-       "shootout": 0.37440993788819876,
-       "low-scoring": 0.16082301070753727
+       "JAX by 10+": 0.27003136583974907,
+       "close": 0.1785202436402723,
+       "PIT by 10+": 0.10373216245883644,
+       "shootout": 0.29440993788819875,
+       "low-scoring": 0.1125341171530548
       },
       "verdict": "leans JAX by 10+"
      }
     },
     {
      "tier": "LONG",
-     "code": "ZNQ4EA",
+     "code": "J4V2BU",
      "legs": [
+      {
+       "label": "Metcalf 2+ rec YES",
+       "player": "DK Metcalf",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC14PITJAC-PITDMETCALF4-2",
+       "cost": 0.85
+      },
       {
        "label": "Meyers 3+ rec YES",
        "player": "Jakobi Meyers",
        "side": "YES",
        "ticker": "KXNFLREC-26DEC14PITJAC-JACJMEYERS3-3",
-       "cost": 0.84
-      },
-      {
-       "label": "Strange 2+ rec YES",
-       "player": "Brenton Strange",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-2",
        "cost": 0.84
       },
       {
@@ -840,90 +900,44 @@
        "cost": 0.49
       }
      ],
-     "blend": 0.24067616120391308,
-     "chance": 0.24067616120391308,
-     "lift": 1.039,
+     "blend": 0.24261875991206522,
+     "chance": 0.24261875991206522,
+     "lift": 1.041,
      "lift_txt": "legs independent",
      "lean": 0,
-     "sim": 0.189,
-     "weeks": [
-      2,
-      8
-     ],
-     "likely_pays": 22.98,
-     "likely_lo": 20.43,
-     "likely_hi": 25.85,
-     "singles_pays": 20.96,
-     "breakeven": 21.94,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "JAX by 10+": 0.18676931850584544,
-       "close": 0.18792547474023646,
-       "PIT by 10+": 0.20417124039517015,
-       "shootout": 0.2427329192546584,
-       "low-scoring": 0.14276716355238295
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "LONG",
-     "code": "YCVH3E",
-     "legs": [
-      {
-       "label": "Meyers 3+ rec YES",
-       "player": "Jakobi Meyers",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC14PITJAC-JACJMEYERS3-3",
-       "cost": 0.84
-      },
-      {
-       "label": "Strange 2+ rec YES",
-       "player": "Brenton Strange",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-2",
-       "cost": 0.84
-      },
-      {
-       "label": "Boerkircher 10+ rec yds YES",
-       "player": "Nate Boerkircher",
-       "side": "YES",
-       "ticker": "KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-10",
-       "cost": 0.49
-      }
-     ],
-     "blend": 0.3441269140159122,
-     "chance": 0.3441269140159122,
-     "lift": 1.018,
-     "lift_txt": "legs independent",
-     "lean": 0,
-     "sim": 0.2741,
+     "sim": 0.21755,
      "weeks": [
       3,
       9
      ],
-     "likely_pays": 15.77,
-     "likely_lo": 14.02,
-     "likely_hi": 17.74,
-     "singles_pays": 14.46,
-     "breakeven": 15.23,
+     "likely_pays": 21.92,
+     "likely_lo": 19.48,
+     "likely_hi": 24.65,
+     "singles_pays": 20.71,
+     "breakeven": 21.76,
      "stake": 5.0,
      "flip": {
       "by": {
-       "JAX by 10+": 0.25434844596521244,
-       "close": 0.2780365460408456,
-       "PIT by 10+": 0.3260153677277717,
-       "shootout": 0.3341614906832298,
-       "low-scoring": 0.2181398278395969
+       "JAX by 10+": 0.23167949814656402,
+       "close": 0.21013973486205662,
+       "PIT by 10+": 0.20856201975850713,
+       "shootout": 0.26260869565217393,
+       "low-scoring": 0.1698509342851144
       },
       "verdict": "STEADY either way"
      }
     },
     {
      "tier": "ALLYES",
-     "code": "TQ3RY7",
+     "code": "DISZ7T",
      "legs": [
+      {
+       "label": "Metcalf 2+ rec YES",
+       "player": "DK Metcalf",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC14PITJAC-PITDMETCALF4-2",
+       "cost": 0.85
+      },
       {
        "label": "Lawrence 1+ pass TD YES",
        "player": "Trevor Lawrence",
@@ -939,13 +953,6 @@
        "cost": 0.75
       },
       {
-       "label": "Freiermuth 2+ rec YES",
-       "player": "Pat Freiermuth",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-2",
-       "cost": 0.69
-      },
-      {
        "label": "Boerkircher 10+ rec yds YES",
        "player": "Nate Boerkircher",
        "side": "YES",
@@ -953,29 +960,29 @@
        "cost": 0.49
       }
      ],
-     "blend": 0.21108083164423264,
-     "chance": 0.21108083164423264,
-     "lift": 1.093,
+     "blend": 0.2543221413354396,
+     "chance": 0.2543221413354396,
+     "lift": 1.074,
      "lift_txt": "legs independent",
      "lean": 0,
-     "sim": 0.16365,
+     "sim": 0.2038,
      "weeks": [
       3,
       9
      ],
-     "likely_pays": 27.25,
-     "likely_lo": 24.23,
-     "likely_hi": 30.65,
-     "singles_pays": 24.96,
-     "breakeven": 25.01,
+     "likely_pays": 22.12,
+     "likely_lo": 19.66,
+     "likely_hi": 24.88,
+     "singles_pays": 20.26,
+     "breakeven": 20.72,
      "stake": 5.0,
      "flip": {
       "by": {
-       "JAX by 10+": 0.21385799828913601,
-       "close": 0.14304908634897887,
-       "PIT by 10+": 0.09659714599341383,
-       "shootout": 0.22906832298136645,
-       "low-scoring": 0.08880957379802645
+       "JAX by 10+": 0.27003136583974907,
+       "close": 0.1785202436402723,
+       "PIT by 10+": 0.10373216245883644,
+       "shootout": 0.29440993788819875,
+       "low-scoring": 0.1125341171530548
       },
       "verdict": "leans JAX by 10+"
      }
@@ -1022,12 +1029,12 @@
     "median_total": 37.0,
     "run_pass": {
      "JAX": {
-      "carries": 26.054750442504883,
-      "pass_att": 30.425750732421875
+      "carries": 25.121700286865234,
+      "pass_att": 31.309900283813477
      },
      "PIT": {
-      "carries": 26.59345054626465,
-      "pass_att": 32.161800384521484
+      "carries": 25.58289909362793,
+      "pass_att": 33.064048767089844
      }
     },
     "teams": {
@@ -1071,13 +1078,13 @@
     "run_notes": [],
     "weather": {
      "bad": true,
-     "text": "66F, wind 4 mph, rain 16 mm: the model shifts 2.8 pts toward the run"
+     "text": "66F, wind 6 mph, rain 4 mm: the model shifts 1.2 pts toward the run"
     }
    }
   }
  ],
  "results": {
-  "updated_at": "2026-12-14T08:54:52+00:00",
+  "updated_at": "2026-12-14T11:02:45+00:00",
   "min_n": 100,
   "placed": {
    "n": 9,
