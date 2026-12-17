@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
  "stake": 5.0,
- "generated_at": "2026-12-17T18:52:37.596116+00:00",
+ "generated_at": "2026-12-17T23:58:03.515986+00:00",
  "has_sim": true,
  "games": [
   {
@@ -15,10 +15,12 @@
     "posted": true,
     "teams": {
      "LAC": [
-      "Denzel Perryman",
+      "Jake Browning",
       "Daiyan Henley",
+      "Kyu Blu Kelly",
       "DJ Uiagalelei",
       "Kimani Vidal",
+      "Isas Waxter",
       "Tre Harris",
       "Jaleel McLaughlin",
       "Travis Burke",
@@ -29,6 +31,7 @@
       "Brandin Cooks",
       "Khalid Kareem",
       "Mac Jones",
+      "Deommodore Lenoir",
       "Kurtis Rourke",
       "Jacob Cowing",
       "Ephesians Prysock",
@@ -36,7 +39,9 @@
      ]
     }
    },
-   "notes": [],
+   "notes": [
+    "SF defense missing starters: Deommodore Lenoir (info only)"
+   ],
    "legs": [
     {
      "label": "McConkey 30+ rec yds YES",
@@ -100,10 +105,10 @@
      "hist": 0.8333333333333334,
      "sim": 0.711650013923645,
      "blend": 0.7481550097465515,
-     "cost": 0.85,
-     "edge": -0.10184499025344851,
-     "pays": 5.88,
-     "chance": 0.84,
+     "cost": 0.83,
+     "edge": -0.08184499025344849,
+     "pays": 6.02,
+     "chance": 0.81,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
@@ -136,51 +141,15 @@
      "hist": 0.8625706273937054,
      "sim": 0.6481500267982483,
      "blend": 0.7124762069768854,
-     "cost": 0.77,
-     "edge": -0.05752379302311461,
-     "pays": 6.49,
-     "chance": 0.765,
+     "cost": 0.78,
+     "edge": -0.06752379302311462,
+     "pays": 6.41,
+     "chance": 0.775,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
      "factors": "team total > 25 +2%, w/o Jones +3%",
      "splits": "as favorite 14/14, team total > 25 13/13, on the road 10/12, w/o Jones 12/14"
-    },
-    {
-     "label": "Herbert 1+ pass TD YES",
-     "player": "Justin Herbert",
-     "side": "YES",
-     "ticker": "KXNFLPASSTDS-26DEC17SFLAC-LACJHERBERT10-1",
-     "l5": [
-      3,
-      5
-     ],
-     "l10": [
-      6,
-      10
-     ],
-     "season": [
-      8,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 0.9,
-     "hist": 0.654012060091521,
-     "sim": 0.7121000289916992,
-     "blend": 0.6946736383216457,
-     "cost": 0.76,
-     "edge": -0.06532636167835426,
-     "pays": 6.58,
-     "chance": 0.755,
-     "tag": "Pricey: his games say 65%, Kalshi 76%",
-     "tag_kind": "pricey",
-     "status": "",
-     "factors": "as underdog -5%, team total < 21 -3%, at home +5%, w/o Vidal +11%, w/o Harris +1%",
-     "splits": "as underdog 7/12, team total < 21 6/10, at home 14/14, w/o Vidal 6/7, w/o Harris 2/3"
     },
     {
      "label": "Njoku 2+ rec YES",
@@ -219,6 +188,42 @@
      "splits": "as underdog 10/12, team total < 21 10/13, at home 6/10, after Limited week 1/1, w/o Vidal 3/3, w/o Harris 1/1"
     },
     {
+     "label": "Herbert 1+ pass TD YES",
+     "player": "Justin Herbert",
+     "side": "YES",
+     "ticker": "KXNFLPASSTDS-26DEC17SFLAC-LACJHERBERT10-1",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      8,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.9,
+     "hist": 0.654012060091521,
+     "sim": 0.7121000289916992,
+     "blend": 0.6946736383216457,
+     "cost": 0.76,
+     "edge": -0.06532636167835426,
+     "pays": 6.58,
+     "chance": 0.75,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -5%, team total < 21 -3%, at home +5%, w/o Vidal +11%, w/o Harris +1%",
+     "splits": "as underdog 7/12, team total < 21 6/10, at home 14/14, w/o Vidal 6/7, w/o Harris 2/3"
+    },
+    {
      "label": "McCaffrey 3+ rec YES",
      "player": "Christian McCaffrey",
      "side": "YES",
@@ -244,10 +249,10 @@
      "hist": 0.7891368657114368,
      "sim": 0.6190500259399414,
      "blend": 0.67007607787139,
-     "cost": 0.74,
-     "edge": -0.06992392212860998,
-     "pays": 6.76,
-     "chance": 0.73,
+     "cost": 0.73,
+     "edge": -0.059923922128609974,
+     "pays": 6.85,
+     "chance": 0.725,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
@@ -352,23 +357,23 @@
      "hist": 0.7801851830470494,
      "sim": 0.7046000063419342,
      "blend": 0.7272755593534688,
-     "cost": 0.56,
-     "edge": 0.16727555935346872,
-     "pays": 8.93,
-     "chance": 0.5549999999999999,
-     "tag": "Lean: his games say 78% vs 56c (receptions held up in backtests)",
+     "cost": 0.57,
+     "edge": 0.15727555935346882,
+     "pays": 8.77,
+     "chance": 0.565,
+     "tag": "Lean: his games say 78% vs 57c (receptions held up in backtests)",
      "tag_kind": "lean",
      "status": "",
      "factors": "as underdog +2%, w/o Vidal +10%",
      "splits": "as underdog 7/10, team total < 21 6/8, at home 10/13, w/o Vidal 4/7, w/o Harris 2/3"
     },
     {
-     "label": "Gadsden 3+ rec NO",
-     "player": "Oronde Gadsden",
+     "label": "Johnston 3+ rec NO",
+     "player": "Quentin Johnston",
      "side": "NO",
-     "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
+     "ticker": "KXNFLREC-26DEC17SFLAC-LACQJOHNSTON1-3",
      "l5": [
-      5,
+      4,
       5
      ],
      "l10": [
@@ -384,19 +389,19 @@
       0
      ],
      "opp": null,
-     "avg": 1.8,
-     "hist": 0.7264535501150822,
-     "sim": 0.8398499935865402,
-     "blend": 0.8058310605451028,
-     "cost": 0.85,
-     "edge": -0.044168939454897194,
-     "pays": 5.88,
-     "chance": 0.845,
-     "tag": "Pricey: his games say 73%, Kalshi 84%",
-     "tag_kind": "pricey",
+     "avg": 1.9,
+     "hist": 0.4553417960523654,
+     "sim": 0.5739499926567078,
+     "blend": 0.538367533675405,
+     "cost": 0.39,
+     "edge": 0.148367533675405,
+     "pays": 12.82,
+     "chance": 0.385,
+     "tag": "Lean: his games say 46% vs 39c (receptions held up in backtests)",
+     "tag_kind": "lean",
      "status": "",
-     "factors": "w/o Vidal -4%, w/o Harris -7%",
-     "splits": "as underdog 8/13, team total < 21 8/12, at home 8/13, w/o Vidal 3/5, w/o Harris 2/3"
+     "factors": "as underdog +2%, w/o Vidal +16%, w/o Harris +3%",
+     "splits": "as underdog 6/11, team total < 21 7/9, at home 7/13, w/o Vidal 2/7, w/o Harris 1/3"
     },
     {
      "label": "Allen 6+ rec NO",
@@ -424,10 +429,10 @@
      "hist": 0.6652841553236436,
      "sim": 0.851500004529953,
      "blend": 0.7956352497680601,
-     "cost": 0.84,
-     "edge": -0.044364750231939865,
-     "pays": 5.95,
-     "chance": 0.835,
+     "cost": 0.85,
+     "edge": -0.05436475023193987,
+     "pays": 5.88,
+     "chance": 0.845,
      "tag": "Pricey: his games say 67%, Kalshi 84%",
      "tag_kind": "pricey",
      "status": "",
@@ -435,20 +440,20 @@
      "splits": "as favorite 11/13, team total > 25 4/6, on the road 12/15, w/o Jones 2/3"
     },
     {
-     "label": "Kolar 25+ rec yds NO",
+     "label": "Kolar 3+ rec NO",
      "player": "Charlie Kolar",
      "side": "NO",
-     "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACCKOLAR88-25",
+     "ticker": "KXNFLREC-26DEC17SFLAC-LACCKOLAR88-3",
      "l5": [
       5,
       5
      ],
      "l10": [
-      8,
+      6,
       10
      ],
      "season": [
-      9,
+      7,
       11
      ],
      "vs_opp": [
@@ -456,19 +461,19 @@
       0
      ],
      "opp": null,
-     "avg": 15.2,
-     "hist": 0.8888888888888888,
-     "sim": 0.7582499980926514,
-     "blend": 0.7974416653315226,
-     "cost": 0.84,
-     "edge": -0.04255833466847736,
-     "pays": 5.95,
-     "chance": 0.835,
+     "avg": 1.6,
+     "hist": 0.7643222580952675,
+     "sim": 0.731249988079071,
+     "blend": 0.74117166908393,
+     "cost": 0.85,
+     "edge": -0.10882833091607003,
+     "pays": 5.88,
+     "chance": 0.84,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "as underdog -2%, team total < 21 -4%, at home +2%, w/o Vidal -17%, w/o Harris +2%",
-     "splits": "as underdog 7/9, team total < 21 9/11, at home 12/14, w/o Vidal 3/3, w/o Harris 2/2"
+     "factors": "w/o Vidal -12%, w/o Harris +14%",
+     "splits": "as underdog 6/9, team total < 21 8/11, at home 11/14, w/o Vidal 3/3, w/o Harris 1/2"
     },
     {
      "label": "Purdy 4+ pass TD NO",
@@ -496,15 +501,51 @@
      "hist": 0.8092570579344432,
      "sim": 0.816200003027916,
      "blend": 0.8141171194998742,
-     "cost": 0.83,
-     "edge": -0.015882880500125762,
-     "pays": 6.02,
-     "chance": 0.825,
+     "cost": 0.84,
+     "edge": -0.02588288050012577,
+     "pays": 5.95,
+     "chance": 0.835,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
      "factors": "as favorite +4%, team total > 25 +9%, on the road -5%",
      "splits": "as favorite 13/16, team total > 25 11/14, on the road 9/11, w/o Jones 14/16"
+    },
+    {
+     "label": "Gadsden 3+ rec NO",
+     "player": "Oronde Gadsden",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      9,
+      12
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.8,
+     "hist": 0.7264535501150822,
+     "sim": 0.8398499935865402,
+     "blend": 0.8058310605451028,
+     "cost": 0.84,
+     "edge": -0.034168939454897185,
+     "pays": 5.95,
+     "chance": 0.8300000000000001,
+     "tag": "Pricey: his games say 73%, Kalshi 83%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "w/o Vidal -4%, w/o Harris -7%",
+     "splits": "as underdog 8/13, team total < 21 8/12, at home 8/13, w/o Vidal 3/5, w/o Harris 2/3"
     },
     {
      "label": "Njoku 1+ TD NO",
@@ -543,42 +584,6 @@
      "splits": "as underdog 10/12, team total < 21 9/13, at home 8/10, after Limited week 1/1, w/o Vidal 3/3, w/o Harris 1/1"
     },
     {
-     "label": "Johnston 1+ TD NO",
-     "player": "Quentin Johnston",
-     "side": "NO",
-     "ticker": "KXNFLTD-26DEC17SFLAC-LACQJOHNSTON1-1",
-     "l5": [
-      4,
-      5
-     ],
-     "l10": [
-      8,
-      10
-     ],
-     "season": [
-      10,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 0.2,
-     "hist": 0.7943904057849844,
-     "sim": 0.8107499927282333,
-     "blend": 0.8058421166452586,
-     "cost": 0.76,
-     "edge": 0.04584211664525861,
-     "pays": 6.58,
-     "chance": 0.755,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as underdog -4%, team total < 21 -9%, at home +5%, w/o Vidal +23%, w/o Harris -4%",
-     "splits": "as underdog 8/11, team total < 21 7/9, at home 9/13, w/o Vidal 4/7, w/o Harris 2/3"
-    },
-    {
      "label": "Black 1+ TD NO",
      "player": "Kaelon Black",
      "side": "NO",
@@ -604,10 +609,10 @@
      "hist": 0.718086562354561,
      "sim": 0.7338500022888184,
      "blend": 0.7291209703085412,
-     "cost": 0.76,
-     "edge": -0.030879029691458837,
-     "pays": 6.58,
-     "chance": 0.755,
+     "cost": 0.73,
+     "edge": -0.0008790296914588103,
+     "pays": 6.85,
+     "chance": 0.725,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
@@ -632,7 +637,7 @@
        "player": "George Kittle",
        "side": "YES",
        "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
-       "cost": 0.77
+       "cost": 0.78
       },
       {
        "label": "Herbert 1+ pass TD YES",
@@ -642,8 +647,8 @@
        "cost": 0.76
       }
      ],
-     "blend": 0.5080525999251765,
-     "chance": 0.5080525999251765,
+     "blend": 0.5112852421010411,
+     "chance": 0.5112852421010411,
      "lift": 1.047,
      "lift_txt": "legs independent",
      "lean": 0,
@@ -652,11 +657,11 @@
       4,
       8
      ],
-     "likely_pays": 11.37,
-     "likely_lo": 10.1,
-     "likely_hi": 12.78,
-     "singles_pays": 10.05,
-     "breakeven": 10.2,
+     "likely_pays": 11.32,
+     "likely_lo": 10.06,
+     "likely_hi": 12.73,
+     "singles_pays": 9.92,
+     "breakeven": 10.13,
      "stake": 5.0,
      "flip": {
       "by": {
@@ -671,226 +676,7 @@
     },
     {
      "tier": "SAFE",
-     "code": "CIYA6Q",
-     "legs": [
-      {
-       "label": "Johnston 15+ rec yds YES",
-       "player": "Quentin Johnston",
-       "side": "YES",
-       "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACQJOHNSTON1-15",
-       "cost": 0.85
-      },
-      {
-       "label": "Kittle 3+ rec YES",
-       "player": "George Kittle",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
-       "cost": 0.77
-      },
-      {
-       "label": "Herbert 1+ pass TD YES",
-       "player": "Justin Herbert",
-       "side": "YES",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-LACJHERBERT10-1",
-       "cost": 0.76
-      }
-     ],
-     "blend": 0.5064176829168878,
-     "chance": 0.5064176829168878,
-     "lift": 1.044,
-     "lift_txt": "legs independent",
-     "lean": 0,
-     "sim": 0.34285,
-     "weeks": [
-      4,
-      10
-     ],
-     "likely_pays": 11.47,
-     "likely_lo": 10.19,
-     "likely_hi": 12.9,
-     "singles_pays": 10.05,
-     "breakeven": 10.23,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.28455114822546973,
-       "close": 0.3861175971131395,
-       "LAC by 10+": 0.4939879759519038,
-       "shootout": 0.4772055719712959,
-       "low-scoring": 0.20965189873417722
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "MID",
-     "code": "PMPE5C",
-     "legs": [
-      {
-       "label": "McConkey 6+ rec NO",
-       "player": "Ladd McConkey",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
-       "cost": 0.56
-      },
-      {
-       "label": "Kolar 25+ rec yds NO",
-       "player": "Charlie Kolar",
-       "side": "NO",
-       "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACCKOLAR88-25",
-       "cost": 0.84
-      },
-      {
-       "label": "Purdy 4+ pass TD NO",
-       "player": "Brock Purdy",
-       "side": "NO",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
-       "cost": 0.83
-      }
-     ],
-     "blend": 0.3994966423045978,
-     "chance": 0.3994966423045978,
-     "lift": 1.045,
-     "lift_txt": "legs independent",
-     "lean": 1,
-     "sim": 0.45565,
-     "weeks": [
-      4,
-      6
-     ],
-     "likely_pays": 12.39,
-     "likely_lo": 11.02,
-     "likely_hi": 13.94,
-     "singles_pays": 12.81,
-     "breakeven": 13.07,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.36002087682672235,
-       "close": 0.5356612184249628,
-       "LAC by 10+": 0.6182364729458918,
-       "shootout": 0.27163360067539044,
-       "low-scoring": 0.6180775316455697
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "MID",
-     "code": "2EIPTI",
-     "legs": [
-      {
-       "label": "McConkey 6+ rec NO",
-       "player": "Ladd McConkey",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
-       "cost": 0.56
-      },
-      {
-       "label": "Gadsden 3+ rec NO",
-       "player": "Oronde Gadsden",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
-       "cost": 0.85
-      },
-      {
-       "label": "Purdy 4+ pass TD NO",
-       "player": "Brock Purdy",
-       "side": "NO",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
-       "cost": 0.83
-      }
-     ],
-     "blend": 0.40297104181825494,
-     "chance": 0.40297104181825494,
-     "lift": 1.042,
-     "lift_txt": "legs independent",
-     "lean": 1,
-     "sim": 0.50305,
-     "weeks": [
-      2,
-      7
-     ],
-     "likely_pays": 11.92,
-     "likely_lo": 10.6,
-     "likely_hi": 13.41,
-     "singles_pays": 12.66,
-     "breakeven": 12.95,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.3913361169102296,
-       "close": 0.5921248142644874,
-       "LAC by 10+": 0.7344689378757515,
-       "shootout": 0.31680033769523,
-       "low-scoring": 0.6526898734177216
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "LONG",
-     "code": "WQM4UQ",
-     "legs": [
-      {
-       "label": "Johnston 15+ rec yds YES",
-       "player": "Quentin Johnston",
-       "side": "YES",
-       "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACQJOHNSTON1-15",
-       "cost": 0.85
-      },
-      {
-       "label": "Njoku 2+ rec YES",
-       "player": "David Njoku",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACDNJOKU83-2",
-       "cost": 0.76
-      },
-      {
-       "label": "McCaffrey 3+ rec YES",
-       "player": "Christian McCaffrey",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFCMCCAFFREY23-3",
-       "cost": 0.74
-      },
-      {
-       "label": "Allen 3+ rec YES",
-       "player": "Keenan Allen",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-3",
-       "cost": 0.68
-      }
-     ],
-     "blend": 0.3363869859374788,
-     "chance": 0.3363869859374788,
-     "lift": 1.076,
-     "lift_txt": "legs independent",
-     "lean": 0,
-     "sim": 0.16555,
-     "weeks": [
-      3,
-      6
-     ],
-     "likely_pays": 19.45,
-     "likely_lo": 17.29,
-     "likely_hi": 21.88,
-     "singles_pays": 15.38,
-     "breakeven": 15.61,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.16127348643006262,
-       "close": 0.16790490341753342,
-       "LAC by 10+": 0.1843687374749499,
-       "shootout": 0.22794428028704095,
-       "low-scoring": 0.11748417721518987
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "LONG",
-     "code": "SMSATO",
+     "code": "RQ7GHO",
      "legs": [
       {
        "label": "McConkey 30+ rec yds YES",
@@ -900,50 +686,269 @@
        "cost": 0.85
       },
       {
+       "label": "Kittle 3+ rec YES",
+       "player": "George Kittle",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
+       "cost": 0.78
+      },
+      {
        "label": "Njoku 2+ rec YES",
        "player": "David Njoku",
        "side": "YES",
        "ticker": "KXNFLREC-26DEC17SFLAC-LACDNJOKU83-2",
        "cost": 0.76
-      },
-      {
-       "label": "McCaffrey 3+ rec YES",
-       "player": "Christian McCaffrey",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFCMCCAFFREY23-3",
-       "cost": 0.74
-      },
-      {
-       "label": "Allen 3+ rec YES",
-       "player": "Keenan Allen",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-3",
-       "cost": 0.68
       }
      ],
-     "blend": 0.33583166527726804,
-     "chance": 0.33583166527726804,
-     "lift": 1.075,
+     "blend": 0.5089829907848132,
+     "chance": 0.5089829907848132,
+     "lift": 1.036,
      "lift_txt": "legs independent",
      "lean": 0,
-     "sim": 0.16955,
+     "sim": 0.29425,
      "weeks": [
       3,
       6
      ],
-     "likely_pays": 19.31,
-     "likely_lo": 17.17,
-     "likely_hi": 21.72,
-     "singles_pays": 15.38,
-     "breakeven": 15.63,
+     "likely_pays": 11.91,
+     "likely_lo": 10.59,
+     "likely_hi": 13.4,
+     "singles_pays": 9.92,
+     "breakeven": 10.18,
      "stake": 5.0,
      "flip": {
       "by": {
-       "SF by 10+": 0.16325678496868476,
-       "close": 0.1733177669284653,
-       "LAC by 10+": 0.19438877755511022,
-       "shootout": 0.2389193752638244,
-       "low-scoring": 0.11768196202531646
+       "SF by 10+": 0.31012526096033405,
+       "close": 0.28019528762470813,
+       "LAC by 10+": 0.2745490981963928,
+       "shootout": 0.37610806247361755,
+       "low-scoring": 0.22409018987341772
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "EYACRS",
+     "legs": [
+      {
+       "label": "McConkey 6+ rec NO",
+       "player": "Ladd McConkey",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
+       "cost": 0.57
+      },
+      {
+       "label": "Allen 6+ rec NO",
+       "player": "Keenan Allen",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-6",
+       "cost": 0.85
+      },
+      {
+       "label": "Kolar 3+ rec NO",
+       "player": "Charlie Kolar",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACCKOLAR88-3",
+       "cost": 0.85
+      },
+      {
+       "label": "Purdy 4+ pass TD NO",
+       "player": "Brock Purdy",
+       "side": "NO",
+       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
+       "cost": 0.84
+      }
+     ],
+     "blend": 0.35414120669651594,
+     "chance": 0.35414120669651594,
+     "lift": 1.058,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.3787,
+     "weeks": [
+      1,
+      6
+     ],
+     "likely_pays": 14.38,
+     "likely_lo": 12.78,
+     "likely_hi": 16.17,
+     "singles_pays": 14.45,
+     "breakeven": 14.8,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SF by 10+": 0.2967640918580376,
+       "close": 0.44650817236255574,
+       "LAC by 10+": 0.5250501002004008,
+       "shootout": 0.22245673279864922,
+       "low-scoring": 0.5146360759493671
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "QXBL4Z",
+     "legs": [
+      {
+       "label": "McConkey 6+ rec NO",
+       "player": "Ladd McConkey",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
+       "cost": 0.57
+      },
+      {
+       "label": "Kolar 3+ rec NO",
+       "player": "Charlie Kolar",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACCKOLAR88-3",
+       "cost": 0.85
+      },
+      {
+       "label": "Purdy 4+ pass TD NO",
+       "player": "Brock Purdy",
+       "side": "NO",
+       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
+       "cost": 0.84
+      }
+     ],
+     "blend": 0.41646857722243713,
+     "chance": 0.41646857722243713,
+     "lift": 1.051,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.44195,
+     "weeks": [
+      2,
+      6
+     ],
+     "likely_pays": 12.2,
+     "likely_lo": 10.85,
+     "likely_hi": 13.72,
+     "singles_pays": 12.29,
+     "breakeven": 12.53,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SF by 10+": 0.33423799582463465,
+       "close": 0.5296115474421567,
+       "LAC by 10+": 0.6482965931863728,
+       "shootout": 0.2712114816378219,
+       "low-scoring": 0.5840585443037974
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "LPS62A",
+     "legs": [
+      {
+       "label": "Johnston 3+ rec NO",
+       "player": "Quentin Johnston",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACQJOHNSTON1-3",
+       "cost": 0.39
+      },
+      {
+       "label": "Allen 6+ rec NO",
+       "player": "Keenan Allen",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-6",
+       "cost": 0.85
+      },
+      {
+       "label": "Gadsden 3+ rec NO",
+       "player": "Oronde Gadsden",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
+       "cost": 0.84
+      },
+      {
+       "label": "Black 1+ TD NO",
+       "player": "Kaelon Black",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC17SFLAC-SFKBLACK26-1",
+       "cost": 0.73
+      }
+     ],
+     "blend": 0.20316775115087282,
+     "chance": 0.20316775115087282,
+     "lift": 1.038,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.3126,
+     "weeks": [
+      3,
+      9
+     ],
+     "likely_pays": 22.12,
+     "likely_lo": 19.66,
+     "likely_hi": 24.88,
+     "singles_pays": 24.6,
+     "breakeven": 26.04,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SF by 10+": 0.2640918580375783,
+       "close": 0.3514115898959881,
+       "LAC by 10+": 0.4118236472945892,
+       "shootout": 0.21274799493457155,
+       "low-scoring": 0.40249208860759494
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "RJKHDM",
+     "legs": [
+      {
+       "label": "Johnston 3+ rec NO",
+       "player": "Quentin Johnston",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACQJOHNSTON1-3",
+       "cost": 0.39
+      },
+      {
+       "label": "Gadsden 3+ rec NO",
+       "player": "Oronde Gadsden",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
+       "cost": 0.84
+      },
+      {
+       "label": "Black 1+ TD NO",
+       "player": "Kaelon Black",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC17SFLAC-SFKBLACK26-1",
+       "cost": 0.73
+      }
+     ],
+     "blend": 0.23770621885199622,
+     "chance": 0.23770621885199622,
+     "lift": 1.026,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.36295,
+     "weeks": [
+      5,
+      10
+     ],
+     "likely_pays": 18.8,
+     "likely_lo": 16.71,
+     "likely_hi": 21.15,
+     "singles_pays": 20.91,
+     "breakeven": 22.17,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SF by 10+": 0.2965553235908142,
+       "close": 0.414243260454256,
+       "LAC by 10+": 0.5160320641282565,
+       "shootout": 0.2610806247361756,
+       "low-scoring": 0.4537183544303797
       },
       "verdict": "STEADY either way"
      }
@@ -971,7 +976,7 @@
        "player": "Christian McCaffrey",
        "side": "YES",
        "ticker": "KXNFLREC-26DEC17SFLAC-SFCMCCAFFREY23-3",
-       "cost": 0.74
+       "cost": 0.73
       },
       {
        "label": "Allen 3+ rec YES",
@@ -981,8 +986,8 @@
        "cost": 0.68
       }
      ],
-     "blend": 0.348091637083661,
-     "chance": 0.348091637083661,
+     "blend": 0.34341799449195437,
+     "chance": 0.34341799449195437,
      "lift": 1.114,
      "lift_txt": "legs help each other, +11%",
      "lean": 0,
@@ -991,11 +996,11 @@
       3,
       7
      ],
-     "likely_pays": 18.12,
-     "likely_lo": 16.11,
-     "likely_hi": 20.38,
-     "singles_pays": 15.38,
-     "breakeven": 15.05,
+     "likely_pays": 18.29,
+     "likely_lo": 16.26,
+     "likely_hi": 20.58,
+     "singles_pays": 15.59,
+     "breakeven": 15.26,
      "stake": 5.0,
      "flip": {
       "by": {
@@ -1101,7 +1106,7 @@
   }
  ],
  "results": {
-  "updated_at": "2026-12-17T18:52:47+00:00",
+  "updated_at": "2026-12-17T23:58:23+00:00",
   "min_n": 100,
   "placed": {
    "n": 9,
