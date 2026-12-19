@@ -1,63 +1,58 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-19",
  "stake": 5.0,
- "generated_at": "2026-12-17T23:58:03.515986+00:00",
+ "generated_at": "2026-12-19T18:10:14.602989+00:00",
  "has_sim": true,
  "games": [
   {
-   "matchup": "SFLAC",
-   "away": "SF",
-   "home": "LAC",
-   "kickoff": "Thu Dec 17, 08:15 PM ET",
-   "kickoff_utc": "2026-12-18T01:15:00+00:00",
-   "line": "SF by 10, total 50.5",
+   "matchup": "SEAPHI",
+   "away": "SEA",
+   "home": "PHI",
+   "kickoff": "Sat Dec 19, 05:00 PM ET",
+   "kickoff_utc": "2026-12-19T22:00:00+00:00",
+   "line": "SEA by 11.5, total 39.5",
    "inactives": {
     "posted": true,
     "teams": {
-     "LAC": [
-      "Jake Browning",
-      "Daiyan Henley",
-      "Kyu Blu Kelly",
-      "DJ Uiagalelei",
-      "Kimani Vidal",
-      "Isas Waxter",
-      "Tre Harris",
-      "Jaleel McLaughlin",
-      "Travis Burke",
-      "Jacob Spomer",
-      "Alex Harkey"
+     "PHI": [
+      "Jonathan Jones",
+      "Dallas Goedert",
+      "Riq Woolen",
+      "Kelee Ringo",
+      "Jeremiah Trotter Jr.",
+      "Ajani Cornelius"
      ],
-     "SF": [
-      "Brandin Cooks",
-      "Khalid Kareem",
-      "Mac Jones",
-      "Deommodore Lenoir",
-      "Kurtis Rourke",
-      "Jacob Cowing",
-      "Ephesians Prysock",
-      "Enrique Cruz Jr."
+     "SEA": [
+      "Bobby Hart",
+      "Nick Mullens",
+      "Jarran Reed",
+      "Abraham Lucas",
+      "Olu Oluwatimi",
+      "Chase Lundt",
+      "Nehemiah Pritchett",
+      "Deven Eastern"
      ]
     }
    },
    "notes": [
-    "SF defense missing starters: Deommodore Lenoir (info only)"
+    "PHI defense missing starters: Riq Woolen (info only)"
    ],
    "legs": [
     {
-     "label": "McConkey 30+ rec yds YES",
-     "player": "Ladd McConkey",
+     "label": "Darnold 1+ pass TD YES",
+     "player": "Sam Darnold",
      "side": "YES",
-     "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30",
+     "ticker": "KXNFLPASSTDS-26DEC19SEAPHI-SEASDARNOLD14-1",
      "l5": [
-      5,
+      4,
       5
      ],
      "l10": [
-      8,
+      7,
       10
      ],
      "season": [
-      8,
+      7,
       10
      ],
      "vs_opp": [
@@ -65,61 +60,61 @@
       0
      ],
      "opp": null,
-     "avg": 53.3,
-     "hist": 0.7222222222222222,
-     "sim": 0.7300500273704529,
-     "blend": 0.7277016858259837,
-     "cost": 0.85,
-     "edge": -0.12229831417401626,
-     "pays": 5.88,
-     "chance": 0.84,
-     "tag": "Pricey: his games say 72%, Kalshi 84%",
-     "tag_kind": "pricey",
+     "avg": 1.7,
+     "hist": 0.7893684454009853,
+     "sim": 0.8794999718666077,
+     "blend": 0.8524605139269209,
+     "cost": 0.79,
+     "edge": 0.06246051392692087,
+     "pays": 6.33,
+     "chance": 0.785,
+     "tag": "Fair price",
+     "tag_kind": "fair",
      "status": "",
-     "factors": "as underdog +1%, at home +1%, w/o Vidal +13%, w/o Harris -6%",
-     "splits": "as underdog 7/10, team total < 21 4/8, at home 12/13, w/o Vidal 7/7, w/o Harris 2/3"
+     "factors": "as favorite +4%, team total > 25 +9%, on the road -5%, vs soft D +10%",
+     "splits": "as favorite 15/19, team total > 25 4/7, on the road 10/13, vs soft D 5/6"
     },
     {
-     "label": "Johnston 15+ rec yds YES",
-     "player": "Quentin Johnston",
+     "label": "Barner 2+ rec YES",
+     "player": "AJ Barner",
      "side": "YES",
-     "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACQJOHNSTON1-15",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEAABARNER88-2",
      "l5": [
       3,
       5
      ],
      "l10": [
-      8,
+      7,
       10
      ],
      "season": [
       9,
-      12
+      13
      ],
      "vs_opp": [
       0,
       0
      ],
      "opp": null,
-     "avg": 37.7,
-     "hist": 0.8333333333333334,
-     "sim": 0.711650013923645,
-     "blend": 0.7481550097465515,
-     "cost": 0.83,
-     "edge": -0.08184499025344849,
-     "pays": 6.02,
-     "chance": 0.81,
+     "avg": 2.5,
+     "hist": 0.7096122181575399,
+     "sim": 0.6420000195503235,
+     "blend": 0.6622836791324884,
+     "cost": 0.69,
+     "edge": -0.027716320867511524,
+     "pays": 7.25,
+     "chance": 0.685,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "as underdog +1%, at home +1%, w/o Vidal +26%, w/o Harris +18%",
-     "splits": "as underdog 10/11, team total < 21 7/9, at home 10/13, w/o Vidal 7/7, w/o Harris 3/3"
+     "factors": "team total > 25 +2%, vs tough D -2%",
+     "splits": "as favorite 14/22, team total > 25 4/7, on the road 14/15, vs tough D 2/3"
     },
     {
-     "label": "Kittle 3+ rec YES",
-     "player": "George Kittle",
+     "label": "Lemon 3+ rec YES",
+     "player": "Makai Lemon",
      "side": "YES",
-     "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-PHIMLEMON9-3",
      "l5": [
       4,
       5
@@ -137,27 +132,315 @@
       0
      ],
      "opp": null,
-     "avg": 4.2,
-     "hist": 0.8625706273937054,
-     "sim": 0.6481500267982483,
-     "blend": 0.7124762069768854,
-     "cost": 0.78,
-     "edge": -0.06752379302311462,
-     "pays": 6.41,
-     "chance": 0.775,
+     "avg": 3.8,
+     "hist": 0.7660621318331456,
+     "sim": 0.6239500045776367,
+     "blend": 0.6665836427542894,
+     "cost": 0.64,
+     "edge": 0.02658364275428937,
+     "pays": 7.81,
+     "chance": 0.635,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "team total > 25 +2%, w/o Jones +3%",
-     "splits": "as favorite 14/14, team total > 25 13/13, on the road 10/12, w/o Jones 12/14"
+     "factors": "as underdog +2%, vs tough D -2%",
+     "splits": "as underdog 7/8, team total < 21 7/8, at home 6/7, vs tough D 1/1"
     },
     {
-     "label": "Njoku 2+ rec YES",
-     "player": "David Njoku",
+     "label": "Charbonnet 2+ rec YES",
+     "player": "Zach Charbonnet",
      "side": "YES",
-     "ticker": "KXNFLREC-26DEC17SFLAC-LACDNJOKU83-2",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEAZCHARBONNET26-2",
      "l5": [
       3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      4,
+      6
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.8,
+     "hist": 0.4697479517654707,
+     "sim": 0.4846999943256378,
+     "blend": 0.48021438155758767,
+     "cost": 0.62,
+     "edge": -0.13978561844241233,
+     "pays": 8.06,
+     "chance": 0.61,
+     "tag": "Pricey: his games say 47%, Kalshi 61%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as favorite -2%, on the road -3%, when Questionable -5%",
+     "splits": "as favorite 6/14, team total > 25 2/7, on the road 6/11, when Questionable 1/1"
+    },
+    {
+     "label": "Smith 5+ rec YES",
+     "player": "DeVonta Smith",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-PHIDSMITH6-5",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      5,
+      8
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 5.8,
+     "hist": 0.6284265310830518,
+     "sim": 0.5080500245094299,
+     "blend": 0.5441629764815165,
+     "cost": 0.58,
+     "edge": -0.0358370235184835,
+     "pays": 8.62,
+     "chance": 0.575,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, vs tough D -2%",
+     "splits": "as underdog 3/4, team total < 21 3/4, at home 7/13, vs tough D 3/5"
+    },
+    {
+     "label": "Shaheed 2+ rec YES",
+     "player": "Rashid Shaheed",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEARSHAHEED22-2",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      7,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.9,
+     "hist": 0.5287069024322233,
+     "sim": 0.5489500164985657,
+     "blend": 0.5428770822786629,
+     "cost": 0.57,
+     "edge": -0.027122917721337014,
+     "pays": 8.77,
+     "chance": 0.56,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -1%, vs soft D +4%",
+     "splits": "as favorite 9/17, team total > 25 3/7, on the road 10/15, vs soft D 5/7"
+    },
+    {
+     "label": "Smith-Njigba 1+ TD YES",
+     "player": "Jaxon Smith-Njigba",
+     "side": "YES",
+     "ticker": "KXNFLTD-26DEC19SEAPHI-SEAJSMITHNJIGBA11-1",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      9,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.1,
+     "hist": 0.544024916254611,
+     "sim": 0.5999500155448914,
+     "blend": 0.5831724857578072,
+     "cost": 0.55,
+     "edge": 0.03317248575780718,
+     "pays": 9.09,
+     "chance": 0.545,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite +4%, team total > 25 +6%, on the road -5%, vs soft D +3%",
+     "splits": "as favorite 15/22, team total > 25 4/7, on the road 7/15, vs soft D 3/7"
+    },
+    {
+     "label": "Kupp 15+ rec yds YES",
+     "player": "Cooper Kupp",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC19SEAPHI-SEACKUPP10-15",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      6,
+      10
+     ],
+     "season": [
+      9,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 24.9,
+     "hist": 0.7777777777777778,
+     "sim": 0.46604999899864197,
+     "blend": 0.5595683326323827,
+     "cost": 0.54,
+     "edge": 0.019568332632382668,
+     "pays": 9.26,
+     "chance": 0.535,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "on the road -1%, vs soft D +6%",
+     "splits": "as favorite 17/22, team total > 25 6/7, on the road 13/14, vs soft D 5/6"
+    },
+    {
+     "label": "Wilson 2+ rec NO",
+     "player": "Emanuel Wilson",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEAEWILSON23-2",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      7,
+      9
+     ],
+     "vs_opp": [
+      1,
+      1
+     ],
+     "opp": null,
+     "avg": 0.8,
+     "hist": 0.8497676340654873,
+     "sim": 0.7632499933242798,
+     "blend": 0.789205285546642,
+     "cost": 0.75,
+     "edge": 0.039205285546642044,
+     "pays": 6.67,
+     "chance": 0.745,
+     "tag": "Lean: his games say 85% vs 75c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, on the road -3%",
+     "splits": "as favorite 13/18, team total > 25 6/7, on the road 11/13"
+    },
+    {
+     "label": "Smith-Njigba 9+ rec NO",
+     "player": "Jaxon Smith-Njigba",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEAJSMITHNJIGBA11-9",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 7.3,
+     "hist": 0.780806715158887,
+     "sim": 0.8250499963760376,
+     "blend": 0.8117770120108923,
+     "cost": 0.73,
+     "edge": 0.08177701201089227,
+     "pays": 6.85,
+     "chance": 0.725,
+     "tag": "Lean: his games say 78% vs 73c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -1%, vs soft D +4%",
+     "splits": "as favorite 18/22, team total > 25 7/7, on the road 10/15, vs soft D 7/7"
+    },
+    {
+     "label": "Shaheed 3+ rec NO",
+     "player": "Rashid Shaheed",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEARSHAHEED22-3",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      9,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.9,
+     "hist": 0.8016836886555544,
+     "sim": 0.6881499886512756,
+     "blend": 0.7222100986525593,
+     "cost": 0.72,
+     "edge": 0.002210098652559278,
+     "pays": 6.94,
+     "chance": 0.71,
+     "tag": "Lean: his games say 80% vs 72c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -1%, vs soft D +4%",
+     "splits": "as favorite 14/17, team total > 25 5/7, on the road 8/15, vs soft D 3/7"
+    },
+    {
+     "label": "Charbonnet 3+ rec NO",
+     "player": "Zach Charbonnet",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-SEAZCHARBONNET26-3",
+     "l5": [
+      4,
       5
      ],
      "l10": [
@@ -169,31 +452,730 @@
       6
      ],
      "vs_opp": [
-      1,
-      1
+      0,
+      0
      ],
      "opp": null,
-     "avg": 2.5,
-     "hist": 0.7502303034313214,
-     "sim": 0.6004999876022339,
-     "blend": 0.6454190823509601,
-     "cost": 0.76,
-     "edge": -0.11458091764903988,
-     "pays": 6.58,
-     "chance": 0.755,
+     "avg": 1.8,
+     "hist": 0.7785789491820506,
+     "sim": 0.7361499965190887,
+     "blend": 0.7488786823179773,
+     "cost": 0.64,
+     "edge": 0.10887868231797726,
+     "pays": 7.81,
+     "chance": 0.635,
+     "tag": "Lean: his games say 78% vs 64c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, on the road -3%, when Questionable -5%",
+     "splits": "as favorite 13/14, team total > 25 7/7, on the road 9/11, when Questionable 1/1"
+    },
+    {
+     "label": "Barkley 2+ rec NO",
+     "player": "Saquon Barkley",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-PHISBARKLEY26-2",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      9,
+      10
+     ],
+     "season": [
+      10,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.8,
+     "hist": 0.7399814212905628,
+     "sim": 0.7857999950647354,
+     "blend": 0.7720544229324836,
+     "cost": 0.64,
+     "edge": 0.1320544229324836,
+     "pays": 7.81,
+     "chance": 0.635,
+     "tag": "Lean: his games say 74% vs 64c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as underdog +2%, team total < 21 -3%, at home +3%, vs tough D -2%",
+     "splits": "as underdog 6/7, team total < 21 5/6, at home 7/14, vs tough D 3/5"
+    },
+    {
+     "label": "Stowers 2+ rec NO",
+     "player": "Eli Stowers",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19SEAPHI-PHIESTOWERS87-2",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      3,
+      5
+     ],
+     "season": [
+      3,
+      5
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.2,
+     "hist": 0.5714285714285714,
+     "sim": 0.6645500063896179,
+     "blend": 0.636613575901304,
+     "cost": 0.51,
+     "edge": 0.12661357590130395,
+     "pays": 9.8,
+     "chance": 0.505,
+     "tag": "Lean: his games say 57% vs 51c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "vs tough D -2%",
+     "splits": "as underdog 2/3, team total < 21 2/3, at home 3/3"
+    },
+    {
+     "label": "Darnold 23+ completions NO",
+     "player": "Sam Darnold",
+     "side": "NO",
+     "ticker": "KXNFLPASSCOMP-26DEC19SEAPHI-SEASDARNOLD14-23",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      8,
+      10
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 17.0,
+     "hist": 0.7777777777777778,
+     "sim": 0.8220237815321532,
+     "blend": 0.8087499804058405,
+     "cost": 0.85,
+     "edge": -0.041250019594159526,
+     "pays": 5.88,
+     "chance": 0.84,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "w/o Vidal +11%, w/o Harris -3%",
-     "splits": "as underdog 10/12, team total < 21 10/13, at home 6/10, after Limited week 1/1, w/o Vidal 3/3, w/o Harris 1/1"
+     "factors": "as favorite -3%, team total > 25 -2%, on the road -2%, vs soft D +4%",
+     "splits": "as favorite 17/19, team total > 25 7/7, on the road 10/13, vs soft D 5/6"
     },
     {
-     "label": "Herbert 1+ pass TD YES",
-     "player": "Justin Herbert",
+     "label": "Milton 1+ TD NO",
+     "player": "Joe Milton III",
+     "side": "NO",
+     "ticker": "KXNFLTD-26DEC19SEAPHI-PHIJMILTON10-1",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      9
+     ],
+     "season": [
+      4,
+      5
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.2,
+     "hist": 0.8295624307177409,
+     "sim": 0.9263999983668327,
+     "blend": 0.8973487280721051,
+     "cost": 0.84,
+     "edge": 0.057348728072105115,
+     "pays": 5.95,
+     "chance": 0.835,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog -6%, team total < 21 -4%, at home +8%, vs tough D -15%",
+     "splits": "as underdog 3/4, team total < 21 2/3, at home 4/4, vs tough D 3/3"
+    }
+   ],
+   "combos": [
+    {
+     "tier": "SAFE",
+     "code": "CE63WB",
+     "legs": [
+      {
+       "label": "Smith-Njigba 9+ rec NO",
+       "player": "Jaxon Smith-Njigba",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEAJSMITHNJIGBA11-9",
+       "cost": 0.73
+      },
+      {
+       "label": "Shaheed 3+ rec NO",
+       "player": "Rashid Shaheed",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEARSHAHEED22-3",
+       "cost": 0.72
+      }
+     ],
+     "blend": 0.5181878210177896,
+     "chance": 0.5181878210177896,
+     "lift": 1.007,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.57155,
+     "weeks": [
+      7,
+      11
+     ],
+     "likely_pays": 9.41,
+     "likely_lo": 8.36,
+     "likely_hi": 10.58,
+     "singles_pays": 9.51,
+     "breakeven": 10.0,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.6146797657283204,
+       "close": 0.5347383047707271,
+       "PHI by 10+": 0.39331619537275064,
+       "shootout": 0.5119664446089317,
+       "low-scoring": 0.6147644242882339
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    },
+    {
+     "tier": "SAFE",
+     "code": "KHQGSK",
+     "legs": [
+      {
+       "label": "Wilson 2+ rec NO",
+       "player": "Emanuel Wilson",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEAEWILSON23-2",
+       "cost": 0.75
+      },
+      {
+       "label": "Smith-Njigba 9+ rec NO",
+       "player": "Jaxon Smith-Njigba",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEAJSMITHNJIGBA11-9",
+       "cost": 0.73
+      }
+     ],
+     "blend": 0.5422097714829459,
+     "chance": 0.5422097714829459,
+     "lift": 1.004,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.63215,
+     "weeks": [
+      3,
+      9
+     ],
+     "likely_pays": 8.82,
+     "likely_lo": 7.84,
+     "likely_hi": 9.92,
+     "singles_pays": 9.13,
+     "breakeven": 9.55,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.6687133950500661,
+       "close": 0.6006252894858731,
+       "PHI by 10+": 0.4845758354755784,
+       "shootout": 0.5845053047125586,
+       "low-scoring": 0.673469387755102
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "TRU7ZG",
+     "legs": [
+      {
+       "label": "Wilson 2+ rec NO",
+       "player": "Emanuel Wilson",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEAEWILSON23-2",
+       "cost": 0.75
+      },
+      {
+       "label": "Shaheed 3+ rec NO",
+       "player": "Rashid Shaheed",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEARSHAHEED22-3",
+       "cost": 0.72
+      },
+      {
+       "label": "Darnold 23+ completions NO",
+       "player": "Sam Darnold",
+       "side": "NO",
+       "ticker": "KXNFLPASSCOMP-26DEC19SEAPHI-SEASDARNOLD14-23",
+       "cost": 0.85
+      }
+     ],
+     "blend": 0.470429729220689,
+     "chance": 0.470429729220689,
+     "lift": 1.059,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.50185,
+     "weeks": [
+      4,
+      8
+     ],
+     "likely_pays": 10.84,
+     "likely_lo": 9.64,
+     "likely_hi": 12.19,
+     "singles_pays": 10.89,
+     "breakeven": 11.05,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.5396750425089741,
+       "close": 0.46699861046780916,
+       "PHI by 10+": 0.3740359897172236,
+       "shootout": 0.4468295090056748,
+       "low-scoring": 0.54522549760645
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "HJD6XV",
+     "legs": [
+      {
+       "label": "Darnold 1+ pass TD YES",
+       "player": "Sam Darnold",
+       "side": "YES",
+       "ticker": "KXNFLPASSTDS-26DEC19SEAPHI-SEASDARNOLD14-1",
+       "cost": 0.79
+      },
+      {
+       "label": "Smith-Njigba 1+ TD YES",
+       "player": "Jaxon Smith-Njigba",
+       "side": "YES",
+       "ticker": "KXNFLTD-26DEC19SEAPHI-SEAJSMITHNJIGBA11-1",
+       "cost": 0.55
+      }
+     ],
+     "blend": 0.48319794841724784,
+     "chance": 0.48319794841724784,
+     "lift": 1.129,
+     "lift_txt": "legs help each other, +13%",
+     "lean": 0,
+     "sim": 0.59595,
+     "weeks": [
+      6,
+      10
+     ],
+     "likely_pays": 10.55,
+     "likely_lo": 9.38,
+     "likely_hi": 11.87,
+     "singles_pays": 11.51,
+     "breakeven": 10.76,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.6770262610995654,
+       "close": 0.5173691523853636,
+       "PHI by 10+": 0.36503856041131105,
+       "shootout": 0.7295830249198125,
+       "low-scoring": 0.42605190224237843
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "UQSETY",
+     "legs": [
+      {
+       "label": "Darnold 1+ pass TD YES",
+       "player": "Sam Darnold",
+       "side": "YES",
+       "ticker": "KXNFLPASSTDS-26DEC19SEAPHI-SEASDARNOLD14-1",
+       "cost": 0.79
+      },
+      {
+       "label": "Smith-Njigba 1+ TD YES",
+       "player": "Jaxon Smith-Njigba",
+       "side": "YES",
+       "ticker": "KXNFLTD-26DEC19SEAPHI-SEAJSMITHNJIGBA11-1",
+       "cost": 0.55
+      },
+      {
+       "label": "Barkley 2+ rec NO",
+       "player": "Saquon Barkley",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-PHISBARKLEY26-2",
+       "cost": 0.64
+      }
+     ],
+     "blend": 0.30355630554940694,
+     "chance": 0.30355630554940694,
+     "lift": 1.117,
+     "lift_txt": "legs help each other, +12%",
+     "lean": 1,
+     "sim": 0.4633,
+     "weeks": [
+      4,
+      8
+     ],
+     "likely_pays": 15.62,
+     "likely_lo": 13.89,
+     "likely_hi": 17.57,
+     "singles_pays": 17.98,
+     "breakeven": 17.29,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.52049877196297,
+       "close": 0.4074803149606299,
+       "PHI by 10+": 0.3046272493573265,
+       "shootout": 0.5593387614113002,
+       "low-scoring": 0.3396321491559587
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "GOJBAO",
+     "legs": [
+      {
+       "label": "Barner 2+ rec YES",
+       "player": "AJ Barner",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEAABARNER88-2",
+       "cost": 0.69
+      },
+      {
+       "label": "Smith 5+ rec YES",
+       "player": "DeVonta Smith",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-PHIDSMITH6-5",
+       "cost": 0.58
+      },
+      {
+       "label": "Barkley 2+ rec NO",
+       "player": "Saquon Barkley",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-PHISBARKLEY26-2",
+       "cost": 0.64
+      }
+     ],
+     "blend": 0.2563531781618519,
+     "chance": 0.2563531781618519,
+     "lift": 1.025,
+     "lift_txt": "legs independent",
+     "lean": 1,
+     "sim": 0.2627,
+     "weeks": [
+      2,
+      6
+     ],
+     "likely_pays": 19.69,
+     "likely_lo": 17.51,
+     "likely_hi": 22.15,
+     "singles_pays": 19.52,
+     "breakeven": 20.6,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.27158511241262046,
+       "close": 0.25532654006484484,
+       "PHI by 10+": 0.2236503856041131,
+       "shootout": 0.29558351838144586,
+       "low-scoring": 0.22776518014613253
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "ALLYES",
+     "code": "B5R3TZ",
+     "legs": [
+      {
+       "label": "Darnold 1+ pass TD YES",
+       "player": "Sam Darnold",
+       "side": "YES",
+       "ticker": "KXNFLPASSTDS-26DEC19SEAPHI-SEASDARNOLD14-1",
+       "cost": 0.79
+      },
+      {
+       "label": "Barner 2+ rec YES",
+       "player": "AJ Barner",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-SEAABARNER88-2",
+       "cost": 0.69
+      },
+      {
+       "label": "Smith 5+ rec YES",
+       "player": "DeVonta Smith",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC19SEAPHI-PHIDSMITH6-5",
+       "cost": 0.58
+      },
+      {
+       "label": "Smith-Njigba 1+ TD YES",
+       "player": "Jaxon Smith-Njigba",
+       "side": "YES",
+       "ticker": "KXNFLTD-26DEC19SEAPHI-SEAJSMITHNJIGBA11-1",
+       "cost": 0.55
+      }
+     ],
+     "blend": 0.200619964106052,
+     "chance": 0.200619964106052,
+     "lift": 1.191,
+     "lift_txt": "legs help each other, +19%",
+     "lean": 0,
+     "sim": 0.2049,
+     "weeks": [
+      2,
+      6
+     ],
+     "likely_pays": 27.94,
+     "likely_lo": 24.84,
+     "likely_hi": 31.43,
+     "singles_pays": 28.75,
+     "breakeven": 26.32,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "SEA by 10+": 0.24069525788777632,
+       "close": 0.16929133858267717,
+       "PHI by 10+": 0.11311053984575835,
+       "shootout": 0.2839871699975327,
+       "low-scoring": 0.1146384479717813
+      },
+      "verdict": "leans SEA by 10+"
+     }
+    }
+   ],
+   "missing": [],
+   "outlook": {
+    "fav": "SEA",
+    "dog": "PHI",
+    "headline": "Line: SEA by 11.5. In similar 2020-25 games, 35% stayed within one score, SEA won by 10+ 59%, PHI won 16%. Total 39.5 is lower than this season's average (44.9): both offenses run fewer plays than average.",
+    "scripts": [
+     {
+      "key": "one_score",
+      "label": "One-score game (8 or less)",
+      "sim": 0.4157,
+      "typical": 0.3492063492063492
+     },
+     {
+      "key": "fav_by_10",
+      "label": "SEA wins by 10+",
+      "sim": 0.5293,
+      "typical": 0.5873015873015873
+     },
+     {
+      "key": "upset",
+      "label": "PHI wins",
+      "sim": 0.1859,
+      "typical": 0.15873015873015872
+     },
+     {
+      "key": "shootout",
+      "label": "Shootout (49.5+ points)",
+      "sim": 0.20265,
+      "typical": 0.24603174603174602
+     },
+     {
+      "key": "low",
+      "label": "Low-scoring (29.5 or fewer)",
+      "sim": 0.19845,
+      "typical": 0.21428571428571427
+     }
+    ],
+    "typical_n": 126,
+    "median_total": 39.0,
+    "run_pass": {
+     "PHI": {
+      "carries": 20.289600372314453,
+      "pass_att": 28.330799102783203
+     },
+     "SEA": {
+      "carries": 33.332401275634766,
+      "pass_att": 24.84469985961914
+     }
+    },
+    "teams": {
+     "SEA": {
+      "team": "SEA",
+      "games": 13,
+      "proe": -10.829081447329129,
+      "proe_rank": 30,
+      "plays": 61.84615384615385,
+      "plays_rank": 25,
+      "carries": 29.923076923076923,
+      "carries_rank": 4,
+      "pf": 24.153846153846153,
+      "pa": 16.53846153846154,
+      "one_score": "7 of 13",
+      "last3_carries": 32.0,
+      "last3_proe": -17.787046389642104,
+      "notes": [
+       "Last 3 games: more run-heavy than their season (-17.8 vs -10.8 pts pass rate over expected)."
+      ]
+     },
+     "PHI": {
+      "team": "PHI",
+      "games": 13,
+      "proe": -3.609289618048557,
+      "proe_rank": 22,
+      "plays": 59.76923076923077,
+      "plays_rank": 32,
+      "carries": 22.846153846153847,
+      "carries_rank": 30,
+      "pf": 18.76923076923077,
+      "pa": 26.23076923076923,
+      "one_score": "8 of 13",
+      "last3_carries": 19.0,
+      "last3_proe": 0.32445672185892094,
+      "notes": []
+     }
+    },
+    "run_notes": [],
+    "weather": {
+     "bad": false,
+     "text": "36F, wind 5 mph, rain 0 mm: no meaningful weather effect"
+    }
+   }
+  },
+  {
+   "matchup": "CHIBUF",
+   "away": "CHI",
+   "home": "BUF",
+   "kickoff": "Sat Dec 19, 08:20 PM ET",
+   "kickoff_utc": "2026-12-20T01:20:00+00:00",
+   "line": "BUF by 3, total 56.5",
+   "inactives": {
+    "posted": true,
+    "teams": {
+     "BUF": [
+      "Kyle Allen",
+      "Greg Rousseau",
+      "Landon Jackson",
+      "Skyler Bell",
+      "Jude Bowry",
+      "Jalon Kilgore"
+     ],
+     "CHI": [
+      "Case Keenum",
+      "D'Andre Swift",
+      "Jordan McFadden",
+      "Shemar Turner",
+      "Tyson Bagent",
+      "Colston Loveland",
+      "Keyshaun Elliott"
+     ]
+    }
+   },
+   "notes": [],
+   "legs": [
+    {
+     "label": "Burden 3+ rec YES",
+     "player": "Luther Burden III",
      "side": "YES",
-     "ticker": "KXNFLPASSTDS-26DEC17SFLAC-LACJHERBERT10-1",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-CHILBURDEN10-3",
      "l5": [
       3,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      11,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 4.7,
+     "hist": 0.8510217737522654,
+     "sim": 0.82669997215271,
+     "blend": 0.8339965126325766,
+     "cost": 0.84,
+     "edge": -0.006003487367423399,
+     "pays": 5.95,
+     "chance": 0.83,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as underdog +2%, team total > 25 -1%, cold < 35F -6%, w/o Swift -5%",
+     "splits": "as underdog 8/9, team total > 25 7/9, on the road 10/14, cold < 35F 6/6, w/o Swift 0/1"
+    },
+    {
+     "label": "Allen 16+ completions YES",
+     "player": "Josh Allen",
+     "side": "YES",
+     "ticker": "KXNFLPASSCOMP-26DEC19CHIBUF-BUFJALLEN17-16",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      10,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 19.2,
+     "hist": 0.7577683404690608,
+     "sim": 0.7471553182494156,
+     "blend": 0.7503392249153091,
+     "cost": 0.84,
+     "edge": -0.08966077508469084,
+     "pays": 5.95,
+     "chance": 0.825,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -3%, team total > 25 -2%, at home +2%",
+     "splits": "as favorite 16/23, team total > 25 16/22, at home 13/14, cold < 35F 3/5"
+    },
+    {
+     "label": "Raymond 10+ rec yds YES",
+     "player": "Kalif Raymond",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIKRAYMOND14-10",
+     "l5": [
+      4,
       5
      ],
      "l10": [
@@ -201,115 +1183,7 @@
       10
      ],
      "season": [
-      8,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 0.9,
-     "hist": 0.654012060091521,
-     "sim": 0.7121000289916992,
-     "blend": 0.6946736383216457,
-     "cost": 0.76,
-     "edge": -0.06532636167835426,
-     "pays": 6.58,
-     "chance": 0.75,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as underdog -5%, team total < 21 -3%, at home +5%, w/o Vidal +11%, w/o Harris +1%",
-     "splits": "as underdog 7/12, team total < 21 6/10, at home 14/14, w/o Vidal 6/7, w/o Harris 2/3"
-    },
-    {
-     "label": "McCaffrey 3+ rec YES",
-     "player": "Christian McCaffrey",
-     "side": "YES",
-     "ticker": "KXNFLREC-26DEC17SFLAC-SFCMCCAFFREY23-3",
-     "l5": [
-      4,
-      5
-     ],
-     "l10": [
-      8,
-      10
-     ],
-     "season": [
-      11,
-      13
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 4.2,
-     "hist": 0.7891368657114368,
-     "sim": 0.6190500259399414,
-     "blend": 0.67007607787139,
-     "cost": 0.73,
-     "edge": -0.059923922128609974,
-     "pays": 6.85,
-     "chance": 0.725,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as favorite -2%, on the road -3%, vs soft D +2%, w/o Jones -2%",
-     "splits": "as favorite 14/17, team total > 25 12/14, on the road 16/16, vs soft D 3/4, w/o Jones 15/16"
-    },
-    {
-     "label": "Purdy 2+ pass TD YES",
-     "player": "Brock Purdy",
-     "side": "YES",
-     "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-2",
-     "l5": [
-      5,
-      5
-     ],
-     "l10": [
-      8,
-      10
-     ],
-     "season": [
-      10,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 2.4,
-     "hist": 0.5955262857294848,
-     "sim": 0.7214999794960022,
-     "blend": 0.6837078713660469,
-     "cost": 0.7,
-     "edge": -0.016292128633953018,
-     "pays": 7.14,
-     "chance": 0.695,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as favorite +4%, team total > 25 +9%, on the road -5%",
-     "splits": "as favorite 13/16, team total > 25 11/14, on the road 8/11, w/o Jones 12/16"
-    },
-    {
-     "label": "Allen 3+ rec YES",
-     "player": "Keenan Allen",
-     "side": "YES",
-     "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-3",
-     "l5": [
-      4,
-      5
-     ],
-     "l10": [
       9,
-      10
-     ],
-     "season": [
-      11,
       13
      ],
      "vs_opp": [
@@ -317,135 +1191,27 @@
       0
      ],
      "opp": null,
-     "avg": 4.6,
-     "hist": 0.7118152829336972,
-     "sim": 0.5813500285148621,
-     "blend": 0.6204896048405126,
-     "cost": 0.68,
-     "edge": -0.05951039515948742,
-     "pays": 7.35,
-     "chance": 0.675,
+     "avg": 29.8,
+     "hist": 0.792415802715055,
+     "sim": 0.7862499952316284,
+     "blend": 0.7880997374766563,
+     "cost": 0.82,
+     "edge": -0.03190026252334366,
+     "pays": 6.1,
+     "chance": 0.8049999999999999,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "as favorite -2%, team total > 25 -1%, w/o Jones +2%",
-     "splits": "as favorite 11/13, team total > 25 5/6, on the road 13/15, w/o Jones 3/3"
+     "factors": "as underdog +1%, on the road -1%, cold < 35F -5%, w/o Swift +14%",
+     "splits": "as underdog 4/5, team total > 25 13/17, on the road 9/15, cold < 35F 1/1, w/o Swift 1/1"
     },
     {
-     "label": "McConkey 6+ rec NO",
-     "player": "Ladd McConkey",
-     "side": "NO",
-     "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
-     "l5": [
-      3,
-      5
-     ],
-     "l10": [
-      8,
-      10
-     ],
-     "season": [
-      8,
-      10
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 3.6,
-     "hist": 0.7801851830470494,
-     "sim": 0.7046000063419342,
-     "blend": 0.7272755593534688,
-     "cost": 0.57,
-     "edge": 0.15727555935346882,
-     "pays": 8.77,
-     "chance": 0.565,
-     "tag": "Lean: his games say 78% vs 57c (receptions held up in backtests)",
-     "tag_kind": "lean",
-     "status": "",
-     "factors": "as underdog +2%, w/o Vidal +10%",
-     "splits": "as underdog 7/10, team total < 21 6/8, at home 10/13, w/o Vidal 4/7, w/o Harris 2/3"
-    },
-    {
-     "label": "Johnston 3+ rec NO",
-     "player": "Quentin Johnston",
-     "side": "NO",
-     "ticker": "KXNFLREC-26DEC17SFLAC-LACQJOHNSTON1-3",
+     "label": "Moore 30+ rec yds YES",
+     "player": "DJ Moore",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFDMOORE2-30",
      "l5": [
       4,
-      5
-     ],
-     "l10": [
-      7,
-      10
-     ],
-     "season": [
-      9,
-      12
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 1.9,
-     "hist": 0.4553417960523654,
-     "sim": 0.5739499926567078,
-     "blend": 0.538367533675405,
-     "cost": 0.39,
-     "edge": 0.148367533675405,
-     "pays": 12.82,
-     "chance": 0.385,
-     "tag": "Lean: his games say 46% vs 39c (receptions held up in backtests)",
-     "tag_kind": "lean",
-     "status": "",
-     "factors": "as underdog +2%, w/o Vidal +16%, w/o Harris +3%",
-     "splits": "as underdog 6/11, team total < 21 7/9, at home 7/13, w/o Vidal 2/7, w/o Harris 1/3"
-    },
-    {
-     "label": "Allen 6+ rec NO",
-     "player": "Keenan Allen",
-     "side": "NO",
-     "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-6",
-     "l5": [
-      4,
-      5
-     ],
-     "l10": [
-      7,
-      10
-     ],
-     "season": [
-      8,
-      13
-     ],
-     "vs_opp": [
-      0,
-      0
-     ],
-     "opp": null,
-     "avg": 4.6,
-     "hist": 0.6652841553236436,
-     "sim": 0.851500004529953,
-     "blend": 0.7956352497680601,
-     "cost": 0.85,
-     "edge": -0.05436475023193987,
-     "pays": 5.88,
-     "chance": 0.845,
-     "tag": "Pricey: his games say 67%, Kalshi 84%",
-     "tag_kind": "pricey",
-     "status": "",
-     "factors": "as favorite -2%, team total > 25 -1%, w/o Jones +2%",
-     "splits": "as favorite 11/13, team total > 25 4/6, on the road 12/15, w/o Jones 2/3"
-    },
-    {
-     "label": "Kolar 3+ rec NO",
-     "player": "Charlie Kolar",
-     "side": "NO",
-     "ticker": "KXNFLREC-26DEC17SFLAC-LACCKOLAR88-3",
-     "l5": [
-      5,
       5
      ],
      "l10": [
@@ -461,35 +1227,107 @@
       0
      ],
      "opp": null,
-     "avg": 1.6,
-     "hist": 0.7643222580952675,
-     "sim": 0.731249988079071,
-     "blend": 0.74117166908393,
-     "cost": 0.85,
-     "edge": -0.10882833091607003,
-     "pays": 5.88,
-     "chance": 0.84,
+     "avg": 55.8,
+     "hist": 0.7222222222222222,
+     "sim": 0.7016000151634216,
+     "blend": 0.7077866772810617,
+     "cost": 0.82,
+     "edge": -0.11221332271893825,
+     "pays": 6.1,
+     "chance": 0.8,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "w/o Vidal -12%, w/o Harris +14%",
-     "splits": "as underdog 6/9, team total < 21 8/11, at home 11/14, w/o Vidal 3/3, w/o Harris 1/2"
+     "factors": "at home +1%, cold < 35F -5%, after Limited week -5%",
+     "splits": "as favorite 9/15, team total > 25 7/10, at home 10/16, cold < 35F 4/7, after Limited week 0/2"
     },
     {
-     "label": "Purdy 4+ pass TD NO",
-     "player": "Brock Purdy",
-     "side": "NO",
-     "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
+     "label": "Cook 1+ TD YES",
+     "player": "James Cook III",
+     "side": "YES",
+     "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJCOOK4-1",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      10,
+      10
+     ],
+     "season": [
+      12,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.1,
+     "hist": 0.6061523377238848,
+     "sim": 0.7218000292778015,
+     "blend": 0.6871057218116265,
+     "cost": 0.66,
+     "edge": 0.027105721811626515,
+     "pays": 7.58,
+     "chance": 0.655,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite +15%, team total > 25 +19%, at home +5%, cold < 35F -1%",
+     "splits": "as favorite 17/24, team total > 25 17/23, at home 10/15, cold < 35F 2/6"
+    },
+    {
+     "label": "Shakir 4+ rec YES",
+     "player": "Khalil Shakir",
+     "side": "YES",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-BUFKSHAKIR10-4",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 4.2,
+     "hist": 0.651828906397211,
+     "sim": 0.6229000091552734,
+     "blend": 0.6315786783278547,
+     "cost": 0.66,
+     "edge": -0.028421321672145283,
+     "pays": 7.58,
+     "chance": 0.65,
+     "tag": "Fair price",
+     "tag_kind": "fair",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -1%, cold < 35F -6%",
+     "splits": "as favorite 14/23, team total > 25 14/22, at home 9/14, cold < 35F 3/5"
+    },
+    {
+     "label": "Coleman 10+ rec yds YES",
+     "player": "Keon Coleman",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFKCOLEMAN0-10",
      "l5": [
       4,
       5
      ],
      "l10": [
-      8,
+      7,
       10
      ],
      "season": [
-      10,
+      8,
       12
      ],
      "vs_opp": [
@@ -497,27 +1335,99 @@
       0
      ],
      "opp": null,
-     "avg": 2.4,
-     "hist": 0.8092570579344432,
-     "sim": 0.816200003027916,
-     "blend": 0.8141171194998742,
-     "cost": 0.84,
-     "edge": -0.02588288050012577,
-     "pays": 5.95,
-     "chance": 0.835,
+     "avg": 28.9,
+     "hist": 0.8333333333333334,
+     "sim": 0.6840500235557556,
+     "blend": 0.7288350164890289,
+     "cost": 0.66,
+     "edge": 0.0688350164890289,
+     "pays": 7.58,
+     "chance": 0.645,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "as favorite +4%, team total > 25 +9%, on the road -5%",
-     "splits": "as favorite 13/16, team total > 25 11/14, on the road 9/11, w/o Jones 14/16"
+     "factors": "at home +1%, cold < 35F -5%",
+     "splits": "as favorite 16/19, team total > 25 17/19, at home 11/13, cold < 35F 3/4"
     },
     {
-     "label": "Gadsden 3+ rec NO",
-     "player": "Oronde Gadsden",
-     "side": "NO",
-     "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
+     "label": "Odunze 50+ rec yds YES",
+     "player": "Rome Odunze",
+     "side": "YES",
+     "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-50",
      "l5": [
-      5,
+      4,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 65.5,
+     "hist": 0.40930697228806967,
+     "sim": 0.5705500245094299,
+     "blend": 0.5221771088430218,
+     "cost": 0.65,
+     "edge": -0.1278228911569782,
+     "pays": 7.69,
+     "chance": 0.645,
+     "tag": "Pricey: his games say 41%, Kalshi 64%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as underdog +1%, on the road -1%, cold < 35F -5%, w/o Swift -9%",
+     "splits": "as underdog 2/7, team total > 25 5/9, on the road 7/13, cold < 35F 1/3, w/o Swift 1/2"
+    },
+    {
+     "label": "Thomas 2+ rec NO",
+     "player": "Zavion Thomas",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-CHIZTHOMAS13-2",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.0,
+     "hist": 0.731940781306955,
+     "sim": 0.6118499934673309,
+     "blend": 0.6478772298192181,
+     "cost": 0.67,
+     "edge": -0.022122770180781903,
+     "pays": 7.46,
+     "chance": 0.665,
+     "tag": "Lean: his games say 73% vs 67c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as underdog +2%, team total > 25 -1%, cold < 35F -6%, first game back -9%",
+     "splits": "as underdog 2/2, team total > 25 4/6, on the road 3/4"
+    },
+    {
+     "label": "Burden 6+ rec NO",
+     "player": "Luther Burden III",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-CHILBURDEN10-6",
+     "l5": [
+      4,
       5
      ],
      "l10": [
@@ -526,68 +1436,32 @@
      ],
      "season": [
       9,
-      12
+      13
      ],
      "vs_opp": [
       0,
       0
      ],
      "opp": null,
-     "avg": 1.8,
-     "hist": 0.7264535501150822,
-     "sim": 0.8398499935865402,
-     "blend": 0.8058310605451028,
-     "cost": 0.84,
-     "edge": -0.034168939454897185,
-     "pays": 5.95,
-     "chance": 0.8300000000000001,
-     "tag": "Pricey: his games say 73%, Kalshi 83%",
-     "tag_kind": "pricey",
+     "avg": 4.7,
+     "hist": 0.7222222222222222,
+     "sim": 0.6250500082969666,
+     "blend": 0.6542016724745432,
+     "cost": 0.63,
+     "edge": 0.02420167247454319,
+     "pays": 7.94,
+     "chance": 0.625,
+     "tag": "Lean: his games say 72% vs 63c (receptions held up in backtests)",
+     "tag_kind": "lean",
      "status": "",
-     "factors": "w/o Vidal -4%, w/o Harris -7%",
-     "splits": "as underdog 8/13, team total < 21 8/12, at home 8/13, w/o Vidal 3/5, w/o Harris 2/3"
+     "factors": "as underdog +2%, team total > 25 -1%, cold < 35F -6%, w/o Swift -5%",
+     "splits": "as underdog 6/9, team total > 25 7/9, on the road 11/14, cold < 35F 5/6, w/o Swift 1/1"
     },
     {
-     "label": "Njoku 1+ TD NO",
-     "player": "David Njoku",
+     "label": "Odunze 5+ rec NO",
+     "player": "Rome Odunze",
      "side": "NO",
-     "ticker": "KXNFLTD-26DEC17SFLAC-LACDNJOKU83-1",
-     "l5": [
-      5,
-      5
-     ],
-     "l10": [
-      8,
-      10
-     ],
-     "season": [
-      6,
-      6
-     ],
-     "vs_opp": [
-      1,
-      1
-     ],
-     "opp": null,
-     "avg": 0.0,
-     "hist": 0.8169086542860634,
-     "sim": 0.8902499973773956,
-     "blend": 0.8682475944499959,
-     "cost": 0.82,
-     "edge": 0.048247594449995934,
-     "pays": 6.1,
-     "chance": 0.815,
-     "tag": "Fair price",
-     "tag_kind": "fair",
-     "status": "",
-     "factors": "as underdog -18%, team total < 21 -11%, at home +4%, w/o Vidal -27%, w/o Harris -11%",
-     "splits": "as underdog 10/12, team total < 21 9/13, at home 8/10, after Limited week 1/1, w/o Vidal 3/3, w/o Harris 1/1"
-    },
-    {
-     "label": "Black 1+ TD NO",
-     "player": "Kaelon Black",
-     "side": "NO",
-     "ticker": "KXNFLTD-26DEC17SFLAC-SFKBLACK26-1",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-CHIRODUNZE15-5",
      "l5": [
       3,
       5
@@ -605,410 +1479,562 @@
       0
      ],
      "opp": null,
+     "avg": 3.9,
+     "hist": 0.8746161160890256,
+     "sim": 0.5295000076293945,
+     "blend": 0.6330348401672838,
+     "cost": 0.56,
+     "edge": 0.07303484016728379,
+     "pays": 8.93,
+     "chance": 0.5549999999999999,
+     "tag": "Lean: his games say 87% vs 56c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as underdog +2%, team total > 25 -1%, cold < 35F -6%, w/o Swift -9%",
+     "splits": "as underdog 6/7, team total > 25 8/9, on the road 10/13, cold < 35F 2/3, w/o Swift 2/2"
+    },
+    {
+     "label": "Moore 5+ rec NO",
+     "player": "DJ Moore",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-BUFDMOORE2-5",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      7,
+      10
+     ],
+     "season": [
+      7,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 4.0,
+     "hist": 0.7383749499058614,
+     "sim": 0.5995000004768372,
+     "blend": 0.6411624853055444,
+     "cost": 0.55,
+     "edge": 0.09116248530554438,
+     "pays": 9.09,
+     "chance": 0.5449999999999999,
+     "tag": "Lean: his games say 74% vs 55c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "as favorite -2%, team total > 25 -1%, cold < 35F -6%, after Limited week -7%",
+     "splits": "as favorite 12/15, team total > 25 7/10, at home 10/16, cold < 35F 4/7, after Limited week 2/2"
+    },
+    {
+     "label": "Roush 2+ rec NO",
+     "player": "Sam Roush",
+     "side": "NO",
+     "ticker": "KXNFLREC-26DEC19CHIBUF-CHISROUSH87-2",
+     "l5": [
+      3,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      8,
+      10
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 1.2,
+     "hist": 0.7182422817502299,
+     "sim": 0.5799500048160553,
+     "blend": 0.6214376878963077,
+     "cost": 0.33,
+     "edge": 0.2914376878963077,
+     "pays": 15.15,
+     "chance": 0.31499999999999995,
+     "tag": "Lean: his games say 72% vs 33c (receptions held up in backtests)",
+     "tag_kind": "lean",
+     "status": "",
+     "factors": "team total > 25 +2%, cold < 35F +3%, w/o Swift -2%",
+     "splits": "as underdog 1/1, team total > 25 4/6, on the road 3/4, w/o Swift 1/1"
+    },
+    {
+     "label": "Williams 1+ TD NO",
+     "player": "Caleb Williams",
+     "side": "NO",
+     "ticker": "KXNFLTD-26DEC19CHIBUF-CHICWILLIAMS18-1",
+     "l5": [
+      5,
+      5
+     ],
+     "l10": [
+      9,
+      10
+     ],
+     "season": [
+      9,
+      10
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
      "avg": 0.2,
-     "hist": 0.718086562354561,
-     "sim": 0.7338500022888184,
-     "blend": 0.7291209703085412,
-     "cost": 0.73,
-     "edge": -0.0008790296914588103,
-     "pays": 6.85,
-     "chance": 0.725,
+     "hist": 0.8393371743794287,
+     "sim": 0.8894999995827675,
+     "blend": 0.8744511520217658,
+     "cost": 0.84,
+     "edge": 0.03445115202176585,
+     "pays": 5.95,
+     "chance": 0.835,
      "tag": "Fair price",
      "tag_kind": "fair",
      "status": "",
-     "factors": "as favorite +15%, team total > 25 +19%, on the road -5%, vs soft D +13%, w/o Jones +24%",
-     "splits": "as favorite 7/9, team total > 25 6/9, on the road 3/5, vs soft D 2/3, w/o Jones 6/9"
+     "factors": "as underdog -6%, team total > 25 +16%, on the road -8%, vs tough D -15%, w/o Swift +28%",
+     "splits": "as underdog 7/8, team total > 25 8/10, on the road 11/14, cold < 35F 6/7, vs tough D 6/6, w/o Swift 1/2"
+    },
+    {
+     "label": "Johnson 40+ rush+rec yds NO",
+     "player": "Ty Johnson",
+     "side": "NO",
+     "ticker": "KXNFLRRYDS-26DEC19CHIBUF-BUFTJOHNSON26-40",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      8,
+      10
+     ],
+     "season": [
+      8,
+      11
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 28.4,
+     "hist": 0.5555555555555556,
+     "sim": 0.7993000000715256,
+     "blend": 0.7261766667167345,
+     "cost": 0.83,
+     "edge": -0.10382333328326543,
+     "pays": 6.02,
+     "chance": 0.8,
+     "tag": "Pricey: his games say 56%, Kalshi 80%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "as favorite +5%, team total > 25 +6%, at home +2%, cold < 35F +4%",
+     "splits": "as favorite 17/23, team total > 25 17/22, at home 9/14, cold < 35F 4/5"
+    },
+    {
+     "label": "Allen 2+ TD NO",
+     "player": "Josh Allen",
+     "side": "NO",
+     "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJALLEN17-2",
+     "l5": [
+      4,
+      5
+     ],
+     "l10": [
+      9,
+      10
+     ],
+     "season": [
+      9,
+      13
+     ],
+     "vs_opp": [
+      0,
+      0
+     ],
+     "opp": null,
+     "avg": 0.9,
+     "hist": 0.6478754648349756,
+     "sim": 0.9529500007629395,
+     "blend": 0.8614276399845503,
+     "cost": 0.78,
+     "edge": 0.08142763998455027,
+     "pays": 6.41,
+     "chance": 0.775,
+     "tag": "Pricey: his games say 65%, Kalshi 78%",
+     "tag_kind": "pricey",
+     "status": "",
+     "factors": "team total > 25 +16%, at home +8%",
+     "splits": "as favorite 17/23, team total > 25 16/22, at home 8/14, cold < 35F 5/5"
     }
    ],
    "combos": [
     {
      "tier": "SAFE",
-     "code": "QKVYE6",
+     "code": "OGML52",
      "legs": [
       {
-       "label": "McConkey 30+ rec yds YES",
-       "player": "Ladd McConkey",
-       "side": "YES",
-       "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30",
-       "cost": 0.85
+       "label": "Burden 6+ rec NO",
+       "player": "Luther Burden III",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-CHILBURDEN10-6",
+       "cost": 0.63
       },
       {
-       "label": "Kittle 3+ rec YES",
-       "player": "George Kittle",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
-       "cost": 0.78
-      },
-      {
-       "label": "Herbert 1+ pass TD YES",
-       "player": "Justin Herbert",
-       "side": "YES",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-LACJHERBERT10-1",
-       "cost": 0.76
+       "label": "Johnson 40+ rush+rec yds NO",
+       "player": "Ty Johnson",
+       "side": "NO",
+       "ticker": "KXNFLRRYDS-26DEC19CHIBUF-BUFTJOHNSON26-40",
+       "cost": 0.83
       }
      ],
-     "blend": 0.5112852421010411,
-     "chance": 0.5112852421010411,
-     "lift": 1.047,
+     "blend": 0.5052517104774493,
+     "chance": 0.5052517104774493,
+     "lift": 1.011,
      "lift_txt": "legs independent",
-     "lean": 0,
-     "sim": 0.35285,
+     "lean": 1,
+     "sim": 0.50485,
      "weeks": [
       4,
-      8
+      10
      ],
-     "likely_pays": 11.32,
-     "likely_lo": 10.06,
-     "likely_hi": 12.73,
-     "singles_pays": 9.92,
-     "breakeven": 10.13,
+     "likely_pays": 9.97,
+     "likely_lo": 8.86,
+     "likely_hi": 11.21,
+     "singles_pays": 9.56,
+     "breakeven": 10.25,
      "stake": 5.0,
      "flip": {
       "by": {
-       "SF by 10+": 0.29363256784968683,
-       "close": 0.39895988112927194,
-       "LAC by 10+": 0.48597194388777554,
-       "shootout": 0.5101308569016463,
-       "low-scoring": 0.205498417721519
+       "BUF by 10+": 0.4460756634669678,
+       "close": 0.5159512276599298,
+       "CHI by 10+": 0.5709546627349797,
+       "shootout": 0.4234433857744294,
+       "low-scoring": 0.587553940495117
       },
       "verdict": "STEADY either way"
      }
     },
     {
      "tier": "SAFE",
-     "code": "RQ7GHO",
+     "code": "C5X5L6",
      "legs": [
       {
-       "label": "McConkey 30+ rec yds YES",
-       "player": "Ladd McConkey",
-       "side": "YES",
-       "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30",
-       "cost": 0.85
+       "label": "Thomas 2+ rec NO",
+       "player": "Zavion Thomas",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-CHIZTHOMAS13-2",
+       "cost": 0.67
       },
       {
-       "label": "Kittle 3+ rec YES",
-       "player": "George Kittle",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFGKITTLE85-3",
-       "cost": 0.78
-      },
-      {
-       "label": "Njoku 2+ rec YES",
-       "player": "David Njoku",
-       "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACDNJOKU83-2",
-       "cost": 0.76
+       "label": "Johnson 40+ rush+rec yds NO",
+       "player": "Ty Johnson",
+       "side": "NO",
+       "ticker": "KXNFLRRYDS-26DEC19CHIBUF-BUFTJOHNSON26-40",
+       "cost": 0.83
       }
      ],
-     "blend": 0.5089829907848132,
-     "chance": 0.5089829907848132,
-     "lift": 1.036,
-     "lift_txt": "legs independent",
-     "lean": 0,
-     "sim": 0.29425,
-     "weeks": [
-      3,
-      6
-     ],
-     "likely_pays": 11.91,
-     "likely_lo": 10.59,
-     "likely_hi": 13.4,
-     "singles_pays": 9.92,
-     "breakeven": 10.18,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.31012526096033405,
-       "close": 0.28019528762470813,
-       "LAC by 10+": 0.2745490981963928,
-       "shootout": 0.37610806247361755,
-       "low-scoring": 0.22409018987341772
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "MID",
-     "code": "EYACRS",
-     "legs": [
-      {
-       "label": "McConkey 6+ rec NO",
-       "player": "Ladd McConkey",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
-       "cost": 0.57
-      },
-      {
-       "label": "Allen 6+ rec NO",
-       "player": "Keenan Allen",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-6",
-       "cost": 0.85
-      },
-      {
-       "label": "Kolar 3+ rec NO",
-       "player": "Charlie Kolar",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACCKOLAR88-3",
-       "cost": 0.85
-      },
-      {
-       "label": "Purdy 4+ pass TD NO",
-       "player": "Brock Purdy",
-       "side": "NO",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
-       "cost": 0.84
-      }
-     ],
-     "blend": 0.35414120669651594,
-     "chance": 0.35414120669651594,
-     "lift": 1.058,
+     "blend": 0.5373284610059789,
+     "chance": 0.5373284610059789,
+     "lift": 1.01,
      "lift_txt": "legs independent",
      "lean": 1,
-     "sim": 0.3787,
+     "sim": 0.49395,
      "weeks": [
-      1,
-      6
-     ],
-     "likely_pays": 14.38,
-     "likely_lo": 12.78,
-     "likely_hi": 16.17,
-     "singles_pays": 14.45,
-     "breakeven": 14.8,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.2967640918580376,
-       "close": 0.44650817236255574,
-       "LAC by 10+": 0.5250501002004008,
-       "shootout": 0.22245673279864922,
-       "low-scoring": 0.5146360759493671
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "MID",
-     "code": "QXBL4Z",
-     "legs": [
-      {
-       "label": "McConkey 6+ rec NO",
-       "player": "Ladd McConkey",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACLMCCONKEY15-6",
-       "cost": 0.57
-      },
-      {
-       "label": "Kolar 3+ rec NO",
-       "player": "Charlie Kolar",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACCKOLAR88-3",
-       "cost": 0.85
-      },
-      {
-       "label": "Purdy 4+ pass TD NO",
-       "player": "Brock Purdy",
-       "side": "NO",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-SFBPURDY13-4",
-       "cost": 0.84
-      }
-     ],
-     "blend": 0.41646857722243713,
-     "chance": 0.41646857722243713,
-     "lift": 1.051,
-     "lift_txt": "legs independent",
-     "lean": 1,
-     "sim": 0.44195,
-     "weeks": [
-      2,
-      6
-     ],
-     "likely_pays": 12.2,
-     "likely_lo": 10.85,
-     "likely_hi": 13.72,
-     "singles_pays": 12.29,
-     "breakeven": 12.53,
-     "stake": 5.0,
-     "flip": {
-      "by": {
-       "SF by 10+": 0.33423799582463465,
-       "close": 0.5296115474421567,
-       "LAC by 10+": 0.6482965931863728,
-       "shootout": 0.2712114816378219,
-       "low-scoring": 0.5840585443037974
-      },
-      "verdict": "STEADY either way"
-     }
-    },
-    {
-     "tier": "LONG",
-     "code": "LPS62A",
-     "legs": [
-      {
-       "label": "Johnston 3+ rec NO",
-       "player": "Quentin Johnston",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACQJOHNSTON1-3",
-       "cost": 0.39
-      },
-      {
-       "label": "Allen 6+ rec NO",
-       "player": "Keenan Allen",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-6",
-       "cost": 0.85
-      },
-      {
-       "label": "Gadsden 3+ rec NO",
-       "player": "Oronde Gadsden",
-       "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
-       "cost": 0.84
-      },
-      {
-       "label": "Black 1+ TD NO",
-       "player": "Kaelon Black",
-       "side": "NO",
-       "ticker": "KXNFLTD-26DEC17SFLAC-SFKBLACK26-1",
-       "cost": 0.73
-      }
-     ],
-     "blend": 0.20316775115087282,
-     "chance": 0.20316775115087282,
-     "lift": 1.038,
-     "lift_txt": "legs independent",
-     "lean": 1,
-     "sim": 0.3126,
-     "weeks": [
-      3,
+      4,
       9
      ],
-     "likely_pays": 22.12,
-     "likely_lo": 19.66,
-     "likely_hi": 24.88,
-     "singles_pays": 24.6,
-     "breakeven": 26.04,
+     "likely_pays": 9.62,
+     "likely_lo": 8.55,
+     "likely_hi": 10.82,
+     "singles_pays": 8.99,
+     "breakeven": 9.64,
      "stake": 5.0,
      "flip": {
       "by": {
-       "SF by 10+": 0.2640918580375783,
-       "close": 0.3514115898959881,
-       "LAC by 10+": 0.4118236472945892,
-       "shootout": 0.21274799493457155,
-       "low-scoring": 0.40249208860759494
+       "BUF by 10+": 0.4648974214191606,
+       "close": 0.5008351428094204,
+       "CHI by 10+": 0.5204570586067084,
+       "shootout": 0.42964768446709506,
+       "low-scoring": 0.5578014989779696
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "7O2PS6",
+     "legs": [
+      {
+       "label": "Thomas 2+ rec NO",
+       "player": "Zavion Thomas",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-CHIZTHOMAS13-2",
+       "cost": 0.67
+      },
+      {
+       "label": "Moore 5+ rec NO",
+       "player": "DJ Moore",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-BUFDMOORE2-5",
+       "cost": 0.55
+      }
+     ],
+     "blend": 0.3679047152079758,
+     "chance": 0.3679047152079758,
+     "lift": 1.015,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.37235,
+     "weeks": [
+      5,
+      8
+     ],
+     "likely_pays": 13.68,
+     "likely_lo": 12.16,
+     "likely_hi": 15.39,
+     "singles_pays": 13.57,
+     "breakeven": 14.22,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "BUF by 10+": 0.37907020515716167,
+       "close": 0.37715049273425755,
+       "CHI by 10+": 0.3380022115739034,
+       "shootout": 0.3073343673831154,
+       "low-scoring": 0.4356120826709062
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "MID",
+     "code": "HM4QDM",
+     "legs": [
+      {
+       "label": "Burden 6+ rec NO",
+       "player": "Luther Burden III",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-CHILBURDEN10-6",
+       "cost": 0.63
+      },
+      {
+       "label": "Odunze 5+ rec NO",
+       "player": "Rome Odunze",
+       "side": "NO",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-CHIRODUNZE15-5",
+       "cost": 0.56
+      }
+     ],
+     "blend": 0.35084303737287414,
+     "chance": 0.35084303737287414,
+     "lift": 1.011,
+     "lift_txt": "legs independent",
+     "lean": 2,
+     "sim": 0.33475,
+     "weeks": [
+      6,
+      13
+     ],
+     "likely_pays": 14.57,
+     "likely_lo": 12.96,
+     "likely_hi": 16.39,
+     "singles_pays": 14.17,
+     "breakeven": 14.94,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "BUF by 10+": 0.26124600037643514,
+       "close": 0.34666778019041256,
+       "CHI by 10+": 0.4260965720604497,
+       "shootout": 0.26789275426545534,
+       "low-scoring": 0.39563933681580743
       },
       "verdict": "STEADY either way"
      }
     },
     {
      "tier": "LONG",
-     "code": "RJKHDM",
+     "code": "WKGI7C",
      "legs": [
       {
-       "label": "Johnston 3+ rec NO",
-       "player": "Quentin Johnston",
+       "label": "Odunze 5+ rec NO",
+       "player": "Rome Odunze",
        "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACQJOHNSTON1-3",
-       "cost": 0.39
+       "ticker": "KXNFLREC-26DEC19CHIBUF-CHIRODUNZE15-5",
+       "cost": 0.56
       },
       {
-       "label": "Gadsden 3+ rec NO",
-       "player": "Oronde Gadsden",
+       "label": "Moore 5+ rec NO",
+       "player": "DJ Moore",
        "side": "NO",
-       "ticker": "KXNFLREC-26DEC17SFLAC-LACOGADSDEN86-3",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-BUFDMOORE2-5",
+       "cost": 0.55
+      },
+      {
+       "label": "Williams 1+ TD NO",
+       "player": "Caleb Williams",
+       "side": "NO",
+       "ticker": "KXNFLTD-26DEC19CHIBUF-CHICWILLIAMS18-1",
        "cost": 0.84
       },
       {
-       "label": "Black 1+ TD NO",
-       "player": "Kaelon Black",
+       "label": "Allen 2+ TD NO",
+       "player": "Josh Allen",
        "side": "NO",
-       "ticker": "KXNFLTD-26DEC17SFLAC-SFKBLACK26-1",
-       "cost": 0.73
+       "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJALLEN17-2",
+       "cost": 0.78
       }
      ],
-     "blend": 0.23770621885199622,
-     "chance": 0.23770621885199622,
-     "lift": 1.026,
+     "blend": 0.20245087168516973,
+     "chance": 0.20245087168516973,
+     "lift": 1.034,
      "lift_txt": "legs independent",
-     "lean": 1,
-     "sim": 0.36295,
+     "lean": 2,
+     "sim": 0.2783,
      "weeks": [
-      5,
-      10
+      2,
+      8
      ],
-     "likely_pays": 18.8,
-     "likely_lo": 16.71,
-     "likely_hi": 21.15,
-     "singles_pays": 20.91,
-     "breakeven": 22.17,
+     "likely_pays": 22.92,
+     "likely_lo": 20.38,
+     "likely_hi": 25.79,
+     "singles_pays": 24.78,
+     "breakeven": 26.13,
      "stake": 5.0,
      "flip": {
       "by": {
-       "SF by 10+": 0.2965553235908142,
-       "close": 0.414243260454256,
-       "LAC by 10+": 0.5160320641282565,
-       "shootout": 0.2610806247361756,
-       "low-scoring": 0.4537183544303797
+       "BUF by 10+": 0.26143421795595706,
+       "close": 0.2890429263404042,
+       "CHI by 10+": 0.26391448580906746,
+       "shootout": 0.20119654331929981,
+       "low-scoring": 0.34998864410629116
+      },
+      "verdict": "STEADY either way"
+     }
+    },
+    {
+     "tier": "LONG",
+     "code": "N6Z74I",
+     "legs": [
+      {
+       "label": "Allen 16+ completions YES",
+       "player": "Josh Allen",
+       "side": "YES",
+       "ticker": "KXNFLPASSCOMP-26DEC19CHIBUF-BUFJALLEN17-16",
+       "cost": 0.84
+      },
+      {
+       "label": "Moore 30+ rec yds YES",
+       "player": "DJ Moore",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFDMOORE2-30",
+       "cost": 0.82
+      },
+      {
+       "label": "Shakir 4+ rec YES",
+       "player": "Khalil Shakir",
+       "side": "YES",
+       "ticker": "KXNFLREC-26DEC19CHIBUF-BUFKSHAKIR10-4",
+       "cost": 0.66
+      },
+      {
+       "label": "Odunze 50+ rec yds YES",
+       "player": "Rome Odunze",
+       "side": "YES",
+       "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-50",
+       "cost": 0.65
+      }
+     ],
+     "blend": 0.32897091539126455,
+     "chance": 0.32897091539126455,
+     "lift": 1.189,
+     "lift_txt": "legs help each other, +19%",
+     "lean": 0,
+     "sim": 0.24965,
+     "weeks": [
+      4,
+      10
+     ],
+     "likely_pays": 18.65,
+     "likely_lo": 16.58,
+     "likely_hi": 20.98,
+     "singles_pays": 16.92,
+     "breakeven": 15.96,
+     "stake": 5.0,
+     "flip": {
+      "by": {
+       "BUF by 10+": 0.22379070205157162,
+       "close": 0.24954067145481879,
+       "CHI by 10+": 0.3007740508661998,
+       "shootout": 0.33481054730777754,
+       "low-scoring": 0.16784010901657961
       },
       "verdict": "STEADY either way"
      }
     },
     {
      "tier": "ALLYES",
-     "code": "QJS6BZ",
+     "code": "N6Z74I",
      "legs": [
       {
-       "label": "McConkey 30+ rec yds YES",
-       "player": "Ladd McConkey",
+       "label": "Allen 16+ completions YES",
+       "player": "Josh Allen",
        "side": "YES",
-       "ticker": "KXNFLRECYDS-26DEC17SFLAC-LACLMCCONKEY15-30",
-       "cost": 0.85
+       "ticker": "KXNFLPASSCOMP-26DEC19CHIBUF-BUFJALLEN17-16",
+       "cost": 0.84
       },
       {
-       "label": "Herbert 1+ pass TD YES",
-       "player": "Justin Herbert",
+       "label": "Moore 30+ rec yds YES",
+       "player": "DJ Moore",
        "side": "YES",
-       "ticker": "KXNFLPASSTDS-26DEC17SFLAC-LACJHERBERT10-1",
-       "cost": 0.76
+       "ticker": "KXNFLRECYDS-26DEC19CHIBUF-BUFDMOORE2-30",
+       "cost": 0.82
       },
       {
-       "label": "McCaffrey 3+ rec YES",
-       "player": "Christian McCaffrey",
+       "label": "Shakir 4+ rec YES",
+       "player": "Khalil Shakir",
        "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFCMCCAFFREY23-3",
-       "cost": 0.73
+       "ticker": "KXNFLREC-26DEC19CHIBUF-BUFKSHAKIR10-4",
+       "cost": 0.66
       },
       {
-       "label": "Allen 3+ rec YES",
-       "player": "Keenan Allen",
+       "label": "Odunze 50+ rec yds YES",
+       "player": "Rome Odunze",
        "side": "YES",
-       "ticker": "KXNFLREC-26DEC17SFLAC-SFKALLEN10-3",
-       "cost": 0.68
+       "ticker": "KXNFLRECYDS-26DEC19CHIBUF-CHIRODUNZE15-50",
+       "cost": 0.65
       }
      ],
-     "blend": 0.34341799449195437,
-     "chance": 0.34341799449195437,
-     "lift": 1.114,
-     "lift_txt": "legs help each other, +11%",
+     "blend": 0.32897091539126455,
+     "chance": 0.32897091539126455,
+     "lift": 1.189,
+     "lift_txt": "legs help each other, +19%",
      "lean": 0,
-     "sim": 0.2084,
+     "sim": 0.24965,
      "weeks": [
-      3,
-      7
+      4,
+      10
      ],
-     "likely_pays": 18.29,
-     "likely_lo": 16.26,
-     "likely_hi": 20.58,
-     "singles_pays": 15.59,
-     "breakeven": 15.26,
+     "likely_pays": 18.65,
+     "likely_lo": 16.58,
+     "likely_hi": 20.98,
+     "singles_pays": 16.92,
+     "breakeven": 15.96,
      "stake": 5.0,
      "flip": {
       "by": {
-       "SF by 10+": 0.16148225469728603,
-       "close": 0.24156230099766504,
-       "LAC by 10+": 0.3456913827655311,
-       "shootout": 0.3184888138455044,
-       "low-scoring": 0.10858386075949367
+       "BUF by 10+": 0.22379070205157162,
+       "close": 0.24954067145481879,
+       "CHI by 10+": 0.3007740508661998,
+       "shootout": 0.33481054730777754,
+       "low-scoring": 0.16784010901657961
       },
       "verdict": "STEADY either way"
      }
@@ -1016,97 +2042,97 @@
    ],
    "missing": [],
    "outlook": {
-    "fav": "SF",
-    "dog": "LAC",
-    "headline": "Line: SF by 10. In similar 2020-25 games, 46% stayed within one score, SF won by 10+ 48%, LAC won 19%. Total 50.5 is higher than this season's average (44.9).",
+    "fav": "BUF",
+    "dog": "CHI",
+    "headline": "Line: BUF by 3. In similar 2020-25 games, 60% stayed within one score, BUF won by 10+ 25%, CHI won 40%. Total 56.5 is higher than this season's average (44.9): both offenses run more plays than average.",
     "scripts": [
      {
       "key": "one_score",
       "label": "One-score game (8 or less)",
-      "sim": 0.45405,
-      "typical": 0.4567901234567901
+      "sim": 0.579,
+      "typical": 0.599250936329588
      },
      {
       "key": "fav_by_10",
-      "label": "SF wins by 10+",
-      "sim": 0.479,
-      "typical": 0.48148148148148145
+      "label": "BUF wins by 10+",
+      "sim": 0.26565,
+      "typical": 0.2459425717852684
      },
      {
       "key": "upset",
-      "label": "LAC wins",
-      "sim": 0.21935,
-      "typical": 0.18518518518518517
+      "label": "CHI wins",
+      "sim": 0.4079,
+      "typical": 0.3995006242197253
      },
      {
       "key": "shootout",
-      "label": "Shootout (60.5+ points)",
-      "sim": 0.2369,
-      "typical": 0.25925925925925924
+      "label": "Shootout (66.5+ points)",
+      "sim": 0.22565,
+      "typical": 0.23470661672908863
      },
      {
       "key": "low",
-      "label": "Low-scoring (40.5 or fewer)",
-      "sim": 0.2528,
-      "typical": 0.19753086419753085
+      "label": "Low-scoring (46.5 or fewer)",
+      "sim": 0.22015,
+      "typical": 0.21972534332084895
      }
     ],
-    "typical_n": 162,
-    "median_total": 50.0,
+    "typical_n": 801,
+    "median_total": 57.0,
     "run_pass": {
-     "LAC": {
-      "carries": 26.436800003051758,
-      "pass_att": 27.118249893188477
+     "BUF": {
+      "carries": 31.566450119018555,
+      "pass_att": 32.8390998840332
      },
-     "SF": {
-      "carries": 29.315650939941406,
-      "pass_att": 30.211549758911133
+     "CHI": {
+      "carries": 25.955799102783203,
+      "pass_att": 32.28390121459961
      }
     },
     "teams": {
-     "SF": {
-      "team": "SF",
+     "CHI": {
+      "team": "CHI",
       "games": 13,
-      "proe": 3.7741926019008027,
-      "proe_rank": 5,
-      "plays": 62.15384615384615,
-      "plays_rank": 21,
-      "carries": 28.76923076923077,
-      "carries_rank": 8,
-      "pf": 30.46153846153846,
-      "pa": 19.846153846153847,
-      "one_score": "5 of 13",
-      "last3_carries": 28.666666666666668,
-      "last3_proe": 7.064178698454742,
+      "proe": 1.351229030355079,
+      "proe_rank": 9,
+      "plays": 70.23076923076923,
+      "plays_rank": 1,
+      "carries": 32.23076923076923,
+      "carries_rank": 1,
+      "pf": 27.46153846153846,
+      "pa": 20.307692307692307,
+      "one_score": "7 of 13",
+      "last3_carries": 27.666666666666668,
+      "last3_proe": 5.060823737461677,
       "notes": []
      },
-     "LAC": {
-      "team": "LAC",
+     "BUF": {
+      "team": "BUF",
       "games": 13,
-      "proe": -11.84408800179291,
-      "proe_rank": 31,
-      "plays": 63.84615384615385,
-      "plays_rank": 16,
-      "carries": 28.384615384615383,
-      "carries_rank": 9,
-      "pf": 17.76923076923077,
-      "pa": 26.076923076923077,
-      "one_score": "6 of 13",
-      "last3_carries": 27.0,
-      "last3_proe": -11.567670405830867,
+      "proe": -3.405109431002513,
+      "proe_rank": 20,
+      "plays": 66.6923076923077,
+      "plays_rank": 5,
+      "carries": 32.07692307692308,
+      "carries_rank": 2,
+      "pf": 30.0,
+      "pa": 21.615384615384617,
+      "one_score": "8 of 13",
+      "last3_carries": 32.333333333333336,
+      "last3_proe": -2.855037653462999,
       "notes": []
      }
     },
     "run_notes": [],
     "weather": {
-     "bad": false,
-     "text": "Indoors: no weather effect."
+     "bad": true,
+     "text": "31F, wind 9 mph, rain 0 mm"
     }
    }
   }
  ],
  "results": {
-  "updated_at": "2026-12-17T23:58:23+00:00",
+  "updated_at": "2026-12-19T18:10:39+00:00",
   "min_n": 100,
   "placed": {
    "n": 9,
@@ -1134,22 +2160,22 @@
   "sources": [
    {
     "source": "hit-rate card",
-    "n": 59,
-    "hit": 0.678,
-    "pred": 0.7195,
-    "kalshi": 0.648,
-    "roi": -0.0041,
-    "vs_kalshi": 2.844,
-    "verdict": "too early (59/100 picks)"
+    "n": 75,
+    "hit": 0.6933,
+    "pred": 0.7196,
+    "kalshi": 0.6792,
+    "roi": -0.0066,
+    "vs_kalshi": 2.789,
+    "verdict": "too early (75/100 picks)"
    },
    {
     "source": "model scan",
-    "n": 175,
+    "n": 200,
     "hit": 0.2,
-    "pred": 0.2532,
-    "kalshi": 0.1644,
-    "roi": 0.1743,
-    "vs_kalshi": -2.4702,
+    "pred": 0.2585,
+    "kalshi": 0.1672,
+    "roi": 0.1455,
+    "vs_kalshi": -1.1936,
     "verdict": "no clear difference yet"
    }
   ],
@@ -1172,66 +2198,66 @@
     "tag": "lean",
     "side": "NO",
     "label": "Lean NO",
-    "n": 8,
-    "hit": 0.625,
-    "kalshi": 0.4969,
-    "hist": 0.6539,
-    "roi": 0.2013,
-    "vs_kalshi": 4.227,
+    "n": 10,
+    "hit": 0.6,
+    "kalshi": 0.4925,
+    "hist": 0.6467,
+    "roi": 0.1635,
+    "vs_kalshi": 0.3348,
     "vs_lo": null,
     "vs_hi": null,
-    "verdict": "too early (8/100 picks)"
+    "verdict": "too early (10/100 picks)"
    },
    {
     "tag": "fair",
     "side": null,
     "label": "Fair price",
-    "n": 11,
+    "n": 22,
     "hit": 0.7273,
-    "kalshi": 0.7723,
-    "hist": 0.8175,
-    "roi": -0.0801,
-    "vs_kalshi": -9.1754,
+    "kalshi": 0.768,
+    "hist": 0.7862,
+    "roi": -0.0759,
+    "vs_kalshi": -5.0773,
     "vs_lo": null,
     "vs_hi": null,
-    "verdict": "too early (11/100 picks)"
+    "verdict": "too early (22/100 picks)"
    },
    {
     "tag": "pricey",
     "side": null,
     "label": "Pricey",
-    "n": 5,
+    "n": 8,
     "hit": 1.0,
-    "kalshi": 0.817,
-    "hist": 0.631,
-    "roi": 0.2011,
-    "vs_kalshi": 312.8644,
+    "kalshi": 0.825,
+    "hist": 0.6586,
+    "roi": 0.1885,
+    "vs_kalshi": 288.5448,
     "vs_lo": null,
     "vs_hi": null,
-    "verdict": "too early (5/100 picks)"
+    "verdict": "too early (8/100 picks)"
    }
   ],
   "combo_tags": [
    {
     "tag": "help",
     "label": "legs help each other",
-    "n": 3,
-    "hit": 0.3333,
-    "chance": 0.3756,
-    "kalshi": 0.3216
+    "n": 4,
+    "hit": 0.25,
+    "chance": 0.3675,
+    "kalshi": 0.3183
    },
    {
     "tag": "indep",
     "label": "legs independent",
-    "n": 11,
-    "hit": 0.4545,
-    "chance": 0.3471,
-    "kalshi": 0.3374
+    "n": 17,
+    "hit": 0.4118,
+    "chance": 0.3558,
+    "kalshi": 0.3441
    }
   ],
   "untagged": 45,
   "open": 0,
   "first": "2026-11-26",
-  "last": "2026-12-06"
+  "last": "2026-12-17"
  }
 }
